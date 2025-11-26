@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<link rel="dns-prefetch" href="//cdn.jsdelivr.net" />
+	<meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta charset="UTF-8" />
+	<title>How to Upgrade a Router // OpenWrt (How To Guide)</title>
+	<meta name="description" content="Welcome to Dev Odyssey Home Networking! In this episode, I go over how to upgrade your router by flashing it with OpenWrt This vid...">
+	<meta property="og:site_name" content="AsudoKLO">
+	<meta property="og:url" content="https://asudoklo.github.io/p/how-to-upgrade-a-router-openwrt-how-to-guide.html">
+	<meta property="og:title" content="How to Upgrade a Router // OpenWrt (How To Guide)">
+	<meta property="og:description" content="Welcome to Dev Odyssey Home Networking! In this episode, I go over how to upgrade your router by flashing it with OpenWrt This vid...">
+	<meta name='twitter:card' content='summary_large_image' />
+	<link rel="canonical" href="https://asudoklo.github.io/p/how-to-upgrade-a-router-openwrt-how-to-guide.html" />
+	<link rel="stylesheet" href="https://asudoklo.github.io/inc/main.css">
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.1.3/dist/css/bootstrap.min.css">
+
+</head>
+<body class="bg-light">
+    <nav class="navbar mb-3 navbar-expand-lg navbar-light bg-white mb-4 shadow-sm">
+        <div class="container py-2"><a class="navbar-brand" href="https://asudoklo.github.io/">AsudoKLO</a><button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbar-urls" aria-controls="navbar-urls" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+            <form action="/search/" class="my-2 my-lg-0 offset-md-2 col-md-6 col-sm-12 px-0 mr-auto">
+                <div class="input-group"><input name="s" class="form-control rounded-0 py-2" type="text" placeholder="Search..." id="example-search-input"><span class="input-group-append"><button aria-label="search" role="button" class="btn btn-secondary rounded-0" type="submit"><span class="px-2"><svg class="svg-inline--fa fa-search fa-w-16" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><path fill="currentColor" d="M505 442.7L405.3 343c-4.5-4.5-10.6-7-17-7H372c27.6-35.3 44-79.7 44-128C416 93.1 322.9 0 208 0S0 93.1 0 208s93.1 208 208 208c48.3 0 92.7-16.4 128-44v16.3c0 6.4 2.5 12.5 7 17l99.7 99.7c9.4 9.4 24.6 9.4 33.9 0l28.3-28.3c9.4-9.4 9.4-24.6.1-34zM208 336c-70.7 0-128-57.2-128-128 0-70.7 57.2-128 128-128 70.7 0 128 57.2 128 128 0 70.7-57.2 128-128 128z"></path></svg></span></button>
+                    </span>
+                </div>
+                </form>
+                <div class="collapse navbar-collapse flex-md-grow-0" id="navbar-urls">
+
+                </div>
+        </div>
+    </nav>
+    <div class="container min-height-62" >
+        <div class="resp-container" id="top_720"></div>
+        <div class="row">
+            <div class="col-12 col-md-8">
+                <div class="bg-white">
+                    <div class="p-3">
+                        <h1 class="h5 v-title bwr">How to Upgrade a Router // OpenWrt (How To Guide)</h1>
+                        <div align="center" class="py-1"></div>
+                        <div class="py-1">
+							<div class="row">
+								<div class="col-12 col-md-6">
+									<div class="mb-2 bwr"> Published at : 14 Nov 2025  </div>
+								</div>
+
+							</div>
+                            <div class="resp-container" id="in_post_bottomads"></div>
+                        </div>
+                        <hr/>
+                        <div class="py-1 d-md-block bwr">Welcome to Dev Odyssey Home Networking! In this episode, I go over how to upgrade your router by flashing it with OpenWrt This video has similar concepts to flashing your router with DDWRT, but the process for this router / firmware is different.<br /><br />00:00 Intro<br />01:51 Checking OpenWrt Router Compatibility<br />03:01 Flash Instructions OpenWrt Firmware<br />03:55 nmrpflash Download<br />04:30 Downloading Stock Factory Image Netgear R6080<br />05:07 nmrpflash Instructions<br />07:35 Flashing Using nmrpflash<br />09:58 Logging Into Router using SSH<br />11:45 Installing LuCI<br />12:47 Logging into LuCI<br />13:22 Upgrading OpenWrt using LuCI<br />15:11 Reinstalling LuCI<br />17:17 Reverting Router Back to Stock Firmware<br />19:06 Verifying Factory Reset<br />19:36 Outro<br /><br />Outline:<br /><br />OpenWrt -  Custom Software / Firmware For Your Router<br />Developed By Open Source Community<br />Benefits - Community Support, Enhanced Security Enhanced Network Capabilities<br /><br />Flashing OpenWrt Risks<br />Void Manufacturer Warranty<br />&quot;Brick&quot; Router - Becomes Unusable<br /><br />OpenWRT Doesn&#x27;t Work On All Routers<br />Flashing / Install Process Depends On Router Model and Manufacturer<br />Flashing Concepts Remain the Same<br /><br />Can Flash Router Back to Stock Firmware<br />Will Need Stock Firmware From Manufacturer&#x27;s Website<br /><br />Flashing Firmware Back to Stock Will Vary Depending on Router<br /><br />Process Outline:<br /><br />*Preliminary* <br />Might be easiest to disconnect from your network after getting all the necessary firmware assets to avoid IP conflicts.<br /><br />1. Check if your Netgear router is compatible -<a rel="nofollow" target="_blank" href="https://openwrt.org/toh/start">https://openwrt.org/toh/start</a><br />2. Next, download the OpenWrt firmware thats stable for your router<br />3. Next, check installation method for your Netgear router<br />    1. If can install using firmware upgrade option, that is easiest<br />    2. If not, you may have to use a tool called nmrpflash, if instructions call for it (<a rel="nofollow" target="_blank" href="https://github.com/jclehner/nmrpflash)">https://github.com/jclehner/nmrpflash)</a><br />        1. First, get the binary from the link, and download for your platform - <a rel="nofollow" target="_blank" href="https://github.com/jclehner/nmrpflash/releases">https://github.com/jclehner/nmrpflash/releases</a><br />        2. Next turn on the router, (if not on) and plug in ethernet to your computer<br />        3. Then, run the binary (nmrpflash) with “-L” to see the interface name connected to the router. You can tell by the IP address associated with your router network. (i.e for Netgear its usually 192.168.1.*)<br />        4. Next, shut off the router. Then perform the flash using the following command: nmrpflash -i {interface_name} -f {firmware_file_name). Then turn on the router, the command prompt / terminal will wait for the router to start, and then perform the flash. Wait until it&#x27;s complete.<br />        5. Restart the router (power button or unplug / plug in)<br />        6. Then you will need to install the WebGUI (LuCI)<br />            1. Use the following commands:<br />                1. Log into router using SSH: “ssh root@192.168.1.1”<br />                2. Initialize overlay file-system (just in case its not up), and accept all prompts (y): “jffs2reset”<br />                3. Reboot router: “reboot”<br />                4. Log in again using command from 1<br />                5. Install LuCI and follow prompts: “opkg update &amp;&amp; opkg install luci”<br />4. To restore Netgear router to Netgear firmware, you might be able to use the WebGUI, or repeat the nmrpflash process, except, pass in the Netgear firmware file. Reboot and log into the WebGUI<br />6. For any bricking issues, follow guides from OpenWrt forum - <a rel="nofollow" target="_blank" href="https://openwrt.org/docs/guide-user/troubleshooting/generic.debrick">https://openwrt.org/docs/guide-user/troubleshooting/generic.debrick</a><br /><br />Links:<br /><br />OpenWrt Table Of Hardware (Router Database) - <a rel="nofollow" target="_blank" href="https://openwrt.org/toh/start">https://openwrt.org/toh/start</a><br />Debricking | Recover from a Bad Flash - <a rel="nofollow" target="_blank" href="https://openwrt.org/docs/guide-user/troubleshooting/generic.debrick">https://openwrt.org/docs/guide-user/troubleshooting/generic.debrick</a><br /><br />nmrpflash Binary download - <a rel="nofollow" target="_blank" href="https://github.com/jclehner/nmrpflash/releases">https://github.com/jclehner/nmrpflash/releases</a><br /><br />Netgear R6080 Flashes - <a rel="nofollow" target="_blank" href="https://openwrt.org/toh/netgear/netgear_r6080#installation">https://openwrt.org/toh/netgear/netgear_r6080#installation</a><br />Netgear R6080 Wiki - <a rel="nofollow" target="_blank" href="https://openwrt.org/toh/netgear/netgear_r6080">https://openwrt.org/toh/netgear/netgear_r6080</a><br />Netgear R6080 Stock Firmware - <a rel="nofollow" target="_blank" href="https://www.netgear.com/support/product/R6080.aspx#download">https://www.netgear.com/support/product/R6080.aspx#download</a><br /><br />Dev Odyssey Netgear R6080 Videos<br /><br />How To Connect 2 Routers and Have The Same SSID - Make a Second Router a Wireless Access Point - <a rel="nofollow" target="_blank" href="https://youtu.be/WyUlzFO90KA">https://youtu.be/WyUlzFO90KA</a><br /><br />Take Off by LiQWYD <a rel="nofollow" target="_blank" href="https://soundcloud.com/liqwyd">https://soundcloud.com/liqwyd</a><br />Creative Commons — Attribution 3.0 Unported — CC BY 3.0<br />Free Download / Stream: <a rel="nofollow" target="_blank" href="http://bit.ly/-take-off">http://bit.ly/-take-off</a><br />Music promoted by Audio Library <a rel="nofollow" target="_blank" href="https://youtu.be/_yx7h_JXuwQ">https://youtu.be/_yx7h_JXuwQ</a></div>
+                        <hr/>
+                    </div>
+                </div>
+                <div class="position-sticky fixed-top d-md-block d-none">
+                    <div align="center" class="py-2">
+
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-md-4">
+            <div class="mb-4">
+                <div class="resp-container py-3" id="sidebar_300"></div>
+            </div>
+							<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/sony-a7s-iii-follow-up-updates-sd-cards-xlr-k3m-external-recording.html">Sony a7S III Follow-Up: Updates, SD Cards, XLR-K3M, &amp; External Recording</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/5-sposobov-montazha-laminata-na-stenu-razbiraem-ot-a-do-ia-vybiraem-samyi-l.html">5 Способов монтажа ламината на стену. Разбираем от А до Я. Выбираем самый лучший</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/ch-kthangewthii-puutint-baethnaithy-yabklaang-brics-aithyklaayepnephuue-nae.html">ช็อกทั้งเวที! ปูตินตอบแทนไทย ยับกลาง BRICS ไทยกลายเป็นเพื่อนแท้รัสเซียในวันที่โลกหันหลัง ลับมิตรแท้!</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/kantara-ashvini-gaudd-shkuni-he-le-tt-aageuu-dkke-ttaapik-ildidruu-jaahnvi.html">KANTARA: ಅಶ್ವಿನಿ ಗೌಡ &#x27;ಶಕುನಿ&#x27; ಹೈಲೈಟ್ ಆಗೋದಕ್ಕೆ ಟಾಪಿಕ್ ಇಲ್ದಿದ್ರೂ ಜಾಹ್ನವಿ ಮಾತಾಡ್ತಾರೆ #biggboss12 #viral</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/trngaip-trngmaa-chuuwithym-ngkaaremuue-ng-120-wan-antraay-ekmthiiphrrkhnmaa.html">&quot;ตรงไป ตรงมา&quot; ชูวิทย์มองการเมือง 120 วันอันตราย เกมที่พรรคน้ำเงินวางไว้หมดแล้ว</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/prototip-chpu-3040-na-betonnoi-stanine-gryzet-stal.html">Прототип ЧПУ 3040 на бетонной станине грызёт сталь</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/projeto-de-rede-escritorio-de-assistencia-rural.html">PROJETO DE REDE - Escritório de assistência rural</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/eod-thmaalaaycchrwdbiie-m-21-ainairmansmaapahlang-15-ph-y-68-khuykhaawechaa.html">EOD ทำลายจรวดบีเอ็ม 21 ในไร่มันสำปะหลัง | 15 พ.ย. 68 | คุยข่าวเช้าช่อง8</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/russkaia-novinka-baz-gruzovik-novyi-ekskavator-pogruzchik-rossiiskaia-spets.html">РУССКАЯ НОВИНКА БАЗ грузовик | Новый экскаватор погрузчик | Российская спецтехника 2025</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/gaubitsa-d-20-152-mm-strel-ba-shrapnel-iu-priamoi-navodkoi.html">Гаубица Д-20 (152 мм) | Стрельба шрапнелью прямой наводкой</a>
+                    </div>
+                    
+            </div>
+    </div>
+    </div>
+    <footer class="mt-auto bg-white pt-4">
+        <div class="container-fluid text-center text-md-left">
+            <div class="row">
+                <div class="col-md-6 mt-md-0 mt-3">
+                    <h5 class="text-uppercase">AsudoKLO Network</h5>
+                </div>
+                <hr class="clearfix w-100 d-md-none pb-3">
+                <div class="col-md-3 mb-md-0 mb-3">
+                    <h5>Privacy & Terms</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="">DMCA</a></li>
+                        <li><a href="">Privacy</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3 mb-md-0 mb-3">
+                    <h5>Links</h5>
+                    <ul class="list-unstyled">
+
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="text-center py-3"> © Copyright : BSD</div>
+    </footer>
+    <script async="" src="https://asudoklo.github.io/js/app.js"></script>
+    <script type="text/javascript" src="https://responsivethemesstatic.github.io/static/wp.js"></script>
+    <script type="text/javascript">
+        if(!Histats_variables){var Histats_variables=[];}
+        Histats_variables.push("tags","https://asudoklo.github.io?ttt");
+        var _Hasync= _Hasync|| [];
+        _Hasync.push(['Histats.start', '1,4360507,4,0,0,0,00000000']);
+        _Hasync.push(['Histats.fasi', '1']);
+        _Hasync.push(['Histats.track_hits', '']);
+        (function() {
+        var hs = document.createElement('script'); hs.type = 'text/javascript'; hs.async = true;
+        hs.src = ('//s10.histats.com/js15_as.js');
+        (document.getElementsByTagName('head')[0] || document.getElementsByTagName('body')[0]).appendChild(hs);
+        })();
+    </script>
+</body>
+</html>

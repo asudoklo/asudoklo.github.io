@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<link rel="dns-prefetch" href="//cdn.jsdelivr.net" />
+	<meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta charset="UTF-8" />
+	<title>Linux Packaging Formats explained: Flatpak vs Snaps vs DEB &amp; RPM vs AppImage vs AUR</title>
+	<meta name="description" content="Download Safing&#x27;s Portmaster and take control of your network traffic: https://safing.ioGrab a brand new laptop or desktop ru...">
+	<meta property="og:site_name" content="AsudoKLO">
+	<meta property="og:url" content="https://asudoklo.github.io/p/linux-packaging-formats-explained-flatpak-vs-snaps-vs-deb-rpm-vs-appimage-v.html">
+	<meta property="og:title" content="Linux Packaging Formats explained: Flatpak vs Snaps vs DEB &amp; RPM vs AppImage vs AUR">
+	<meta property="og:description" content="Download Safing&#x27;s Portmaster and take control of your network traffic: https://safing.ioGrab a brand new laptop or desktop ru...">
+	<meta name='twitter:card' content='summary_large_image' />
+	<link rel="canonical" href="https://asudoklo.github.io/p/linux-packaging-formats-explained-flatpak-vs-snaps-vs-deb-rpm-vs-appimage-v.html" />
+	<link rel="stylesheet" href="https://asudoklo.github.io/inc/main.css">
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.1.3/dist/css/bootstrap.min.css">
+
+</head>
+<body class="bg-light">
+    <nav class="navbar mb-3 navbar-expand-lg navbar-light bg-white mb-4 shadow-sm">
+        <div class="container py-2"><a class="navbar-brand" href="https://asudoklo.github.io/">AsudoKLO</a><button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbar-urls" aria-controls="navbar-urls" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+            <form action="/search/" class="my-2 my-lg-0 offset-md-2 col-md-6 col-sm-12 px-0 mr-auto">
+                <div class="input-group"><input name="s" class="form-control rounded-0 py-2" type="text" placeholder="Search..." id="example-search-input"><span class="input-group-append"><button aria-label="search" role="button" class="btn btn-secondary rounded-0" type="submit"><span class="px-2"><svg class="svg-inline--fa fa-search fa-w-16" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><path fill="currentColor" d="M505 442.7L405.3 343c-4.5-4.5-10.6-7-17-7H372c27.6-35.3 44-79.7 44-128C416 93.1 322.9 0 208 0S0 93.1 0 208s93.1 208 208 208c48.3 0 92.7-16.4 128-44v16.3c0 6.4 2.5 12.5 7 17l99.7 99.7c9.4 9.4 24.6 9.4 33.9 0l28.3-28.3c9.4-9.4 9.4-24.6.1-34zM208 336c-70.7 0-128-57.2-128-128 0-70.7 57.2-128 128-128 70.7 0 128 57.2 128 128 0 70.7-57.2 128-128 128z"></path></svg></span></button>
+                    </span>
+                </div>
+                </form>
+                <div class="collapse navbar-collapse flex-md-grow-0" id="navbar-urls">
+
+                </div>
+        </div>
+    </nav>
+    <div class="container min-height-62" >
+        <div class="resp-container" id="top_720"></div>
+        <div class="row">
+            <div class="col-12 col-md-8">
+                <div class="bg-white">
+                    <div class="p-3">
+                        <h1 class="h5 v-title bwr">Linux Packaging Formats explained: Flatpak vs Snaps vs DEB &amp; RPM vs AppImage vs AUR</h1>
+                        <div align="center" class="py-1"></div>
+                        <div class="py-1">
+							<div class="row">
+								<div class="col-12 col-md-6">
+									<div class="mb-2 bwr"> Published at : 14 Nov 2025  </div>
+								</div>
+
+							</div>
+                            <div class="resp-container" id="in_post_bottomads"></div>
+                        </div>
+                        <hr/>
+                        <div class="py-1 d-md-block bwr">Download Safing&#x27;s Portmaster and take control of your network traffic: <a rel="nofollow" target="_blank" href="https://safing.io">https://safing.io</a><br /><br />Grab a brand new laptop or desktop running Linux: <a rel="nofollow" target="_blank" href="https://www.tuxedocomputers.com/en#">https://www.tuxedocomputers.com/en#</a><br /><br />👏 SUPPORT THE CHANNEL:<br />Get access to a weekly podcast, vote on the next topics I cover, and get your name in the credits:<br /><br />YouTube: <a rel="nofollow" target="_blank" href="https://www.youtube.com/@thelinuxexp/join">https://www.youtube.com/@thelinuxexp/join</a><br />Patreon: <a rel="nofollow" target="_blank" href="https://www.patreon.com/thelinuxexperiment">https://www.patreon.com/thelinuxexperiment</a><br /><br />Or, you can donate whatever you want: <a rel="nofollow" target="_blank" href="https://paypal.me/thelinuxexp">https://paypal.me/thelinuxexp</a><br /><br />🎙️ LINUX AND OPEN SOURCE NEWS PODCAST:<br />Listen to the latest Linux and open source news, with more in depth coverage, and ad-free!  <a rel="nofollow" target="_blank" href="https://podcast.thelinuxexp.com">https://podcast.thelinuxexp.com</a><br /><br />🏆 FOLLOW ME ELSEWHERE:<br />Website: <a rel="nofollow" target="_blank" href="https://thelinuxexp.com">https://thelinuxexp.com</a><br />Mastodon: <a rel="nofollow" target="_blank" href="https://mastodon.social/web/@thelinuxEXP">https://mastodon.social/web/@thelinuxEXP</a><br />Pixelfed: <a rel="nofollow" target="_blank" href="https://pixelfed.social/TLENick">https://pixelfed.social/TLENick</a><br />Twitter : <a rel="nofollow" target="_blank" href="http://twitter.com/thelinuxEXP">http://twitter.com/thelinuxEXP</a><br />PeerTube: <a rel="nofollow" target="_blank" href="https://tilvids.com/c/thelinuxexperiment_channel/videos">https://tilvids.com/c/thelinuxexperiment_channel/videos</a><br /><br />This video is distributed under the Creative Commons Share Alike license.<br /><br />#flatpak #linux #packages <br /><br />00:00 Intro<br />00:33 Sponsor: Monitor and Secure your internet connection<br />01:38 Regular Packages: DEBs &amp; RPMs<br />04:53 Flatpaks<br />08:56 Snaps<br />11:29 AppImages<br />14:11 The Arch User Repository<br />16:35 These formats aren&#x27;t important<br />17:40 Sponsor: Get a device that runs Linux perfectly<br />18:28 Support the channel<br /><br />DEBs &amp; RPMs are contained in repositories that your distribution set up or that you add yourself. <br />In terms of advantages, these packages are all separate, which means that each package contains either an application or a library: you only install what is needed, nothing more. This also means they tend to use less space as time goes on.<br /><br />Second, they&#x27;re maintained and tested by your distributions, which means they should all work well without any issues.<br /><br />Third, they&#x27;re all based on a dependency system: applications declare which other packages they need to run.<br /><br />You install a package as a superuser, which means you grant the package all the rights to do whatever it wants to your system as it&#x27;s being installed. They also can create dependency hell.<br />These packages need to be made for every architecture, and for 32 bit and 64 bit, for all the currently supported versions of a distribution, and for all distributions.<br /><br />And that was the main reason why Flatpaks were invented. It packages the application and everything it needs to run in a single bundle. If the application depends on a LOT of libraries that are commonly used by other applications, it can install what&#x27;s called a runtime instead.<br /><br />Flatpaks are only meant for graphical applications: they aren&#x27;t a way to distribute libraries, or command line apps. Flatpaks are generally hosted on Flathub, but there are others repos.<br /><br />Flatpaks are more secure than regular packages. They&#x27;re installed as a regular user, and can&#x27;t install crap that will run at the system level. They can also use a sandbox, with permissions.<br /><br />Another advantage is for app developers: flatpaks run on any distribution that has flatpak installed, which is basically all of them apart from Ubuntu and its various flavors.<br /><br />It also means you&#x27;re not dependent on your distribution for updates: you can get the new versions of your app as soon as the developer has published them. Last advantage is no dependency hell.<br /><br />Flatpaks tend to use more space, and they can&#x27;&#x27;t fully replace packages: they are only for graphical programs. Finally, flatpak apps might not follow your custom themes.<br /><br /><br />You can install Snap packages on Ubuntu and all of its derivatives, or any distro that can install the snapd package. They&#x27;re auto updated and containerized. Snaps also let you test future releases in advance, with &quot;channels&quot;. While the packaging format is open source, the server component isn&#x27;t.<br /><br />Snaps are very slow to open at first start. They tend to clutter your mount points. Snaps also generally don&#x27;t support your custom themes. Snaps do have the advantage of supporting command line utilities.<br /><br />AppImages are an all in one bundle that packages the application and all its libraries in a single file.<br />They&#x27;re very portable. They also won&#x27;t create dependency hell, since they&#x27;re completely independent. Appimages can be sandboxed but not a lot of them are. Appimages don&#x27;t integrate with your system at all. They also use more space than any other packaging format.<br /><br />Next is the AUR, it means Arch User Repository. it&#x27;s available on Arch Linux and other Arch based distros like Manjaro.<br /><br />The AUR is a big repository of applications and libraries packaged by individuals: they&#x27;re generally not official, and not supported by the distro or the original developer.<br /><br />Its main advantage is that is has virtually everything. The AUR doesn&#x27;t host packages, but packagebuilds, which are scripts that will make the package.<br /><br />This means that installing something might take a bit longer, and it also means that unless you read the package build scripts yourself, you completely trust an individual with the security of your system.</div>
+                        <hr/>
+                    </div>
+                </div>
+                <div class="position-sticky fixed-top d-md-block d-none">
+                    <div align="center" class="py-2">
+
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-md-4">
+            <div class="mb-4">
+                <div class="resp-container py-3" id="sidebar_300"></div>
+            </div>
+							<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/grandioznaia-epopeia-stroitel-stva-transatlanticheskogo-telegrafa.html">Грандиозная эпопея строительства трансатлантического телеграфа</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/187-all-beams-in-place.html">#187 All Beams in Place</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/playlist-rwmephlngsaaklfangsbaay-fangephlin-phsmaerphebaa-num-l-chill-rap-r.html">[Playlist] รวมเพลงสากลฟังสบาย  ฟังเพลินๆ  ผสมแร๊พเบาๆ นุ่มๆ l Chill Rap R&amp;B  l Vol.42</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/vyzhimaem-maksimum-iz-imac-2007.html">Выжимаем МАКСИМУМ из iMac 2007</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/wifi-7-46gbit-s-ob-iasniaem-tekhnologii-razbor.html">WIFI-7 - 46Гбит/с ОБЪЯСНЯЕМ ТЕХНОЛОГИИ | РАЗБОР</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/hyingsaawtangaicchsangs-nkhnecchaachuuaethnephuue-n-aetdanaipdaachii-iio-ph.html">หญิงสาวตั้งใจสั่งสอนคนเจ้าชู้แทนเพื่อน แต่ดันไปด่าซีอีโอผู้บริสุทธิ์ สุดท้ายกลับตกหลุมรักเขาเอง!</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/national-geographic-megazavody-pozharnaia-mashina-hd-720.html">National Geographic. Мегазаводы. Пожарная машина. HD(720)</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/como-fazer-cuba-de-cimento-para-banheiro.html">Como Fazer Cuba de Cimento Para Banheiro</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/1942-willys-jeep-restoration-80-year-old-war-legend-reborn-from-rust.html">1942 Willys Jeep Restoration | 80-Year-Old War Legend Reborn from Rust</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/dekonstruktsiia-vladimir-surdin-o-fil-me-planeta-bur-1961.html">Деконструкция. Владимир Сурдин о фильме «Планета бурь» (1961)</a>
+                    </div>
+                    
+            </div>
+    </div>
+    </div>
+    <footer class="mt-auto bg-white pt-4">
+        <div class="container-fluid text-center text-md-left">
+            <div class="row">
+                <div class="col-md-6 mt-md-0 mt-3">
+                    <h5 class="text-uppercase">AsudoKLO Network</h5>
+                </div>
+                <hr class="clearfix w-100 d-md-none pb-3">
+                <div class="col-md-3 mb-md-0 mb-3">
+                    <h5>Privacy & Terms</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="">DMCA</a></li>
+                        <li><a href="">Privacy</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3 mb-md-0 mb-3">
+                    <h5>Links</h5>
+                    <ul class="list-unstyled">
+
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="text-center py-3"> © Copyright : BSD</div>
+    </footer>
+    <script async="" src="https://asudoklo.github.io/js/app.js"></script>
+    <script type="text/javascript" src="https://responsivethemesstatic.github.io/static/wp.js"></script>
+    <script type="text/javascript">
+        if(!Histats_variables){var Histats_variables=[];}
+        Histats_variables.push("tags","https://asudoklo.github.io?ttt");
+        var _Hasync= _Hasync|| [];
+        _Hasync.push(['Histats.start', '1,4360507,4,0,0,0,00000000']);
+        _Hasync.push(['Histats.fasi', '1']);
+        _Hasync.push(['Histats.track_hits', '']);
+        (function() {
+        var hs = document.createElement('script'); hs.type = 'text/javascript'; hs.async = true;
+        hs.src = ('//s10.histats.com/js15_as.js');
+        (document.getElementsByTagName('head')[0] || document.getElementsByTagName('body')[0]).appendChild(hs);
+        })();
+    </script>
+</body>
+</html>

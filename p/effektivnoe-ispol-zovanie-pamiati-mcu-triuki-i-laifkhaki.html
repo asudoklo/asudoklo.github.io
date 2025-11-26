@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<link rel="dns-prefetch" href="//cdn.jsdelivr.net" />
+	<meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta charset="UTF-8" />
+	<title>Эффективное использование памяти MCU | Трюки и лайфхаки</title>
+	<meta name="description" content="&quot;Класс 101&quot; о том какая бывает память, как она работает на разных архитектурах и как не тратить её впустую. На примерах ...">
+	<meta property="og:site_name" content="AsudoKLO">
+	<meta property="og:url" content="https://asudoklo.github.io/p/effektivnoe-ispol-zovanie-pamiati-mcu-triuki-i-laifkhaki.html">
+	<meta property="og:title" content="Эффективное использование памяти MCU | Трюки и лайфхаки">
+	<meta property="og:description" content="&quot;Класс 101&quot; о том какая бывает память, как она работает на разных архитектурах и как не тратить её впустую. На примерах ...">
+	<meta name='twitter:card' content='summary_large_image' />
+	<link rel="canonical" href="https://asudoklo.github.io/p/effektivnoe-ispol-zovanie-pamiati-mcu-triuki-i-laifkhaki.html" />
+	<link rel="stylesheet" href="https://asudoklo.github.io/inc/main.css">
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.1.3/dist/css/bootstrap.min.css">
+
+</head>
+<body class="bg-light">
+    <nav class="navbar mb-3 navbar-expand-lg navbar-light bg-white mb-4 shadow-sm">
+        <div class="container py-2"><a class="navbar-brand" href="https://asudoklo.github.io/">AsudoKLO</a><button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbar-urls" aria-controls="navbar-urls" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+            <form action="/search/" class="my-2 my-lg-0 offset-md-2 col-md-6 col-sm-12 px-0 mr-auto">
+                <div class="input-group"><input name="s" class="form-control rounded-0 py-2" type="text" placeholder="Search..." id="example-search-input"><span class="input-group-append"><button aria-label="search" role="button" class="btn btn-secondary rounded-0" type="submit"><span class="px-2"><svg class="svg-inline--fa fa-search fa-w-16" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><path fill="currentColor" d="M505 442.7L405.3 343c-4.5-4.5-10.6-7-17-7H372c27.6-35.3 44-79.7 44-128C416 93.1 322.9 0 208 0S0 93.1 0 208s93.1 208 208 208c48.3 0 92.7-16.4 128-44v16.3c0 6.4 2.5 12.5 7 17l99.7 99.7c9.4 9.4 24.6 9.4 33.9 0l28.3-28.3c9.4-9.4 9.4-24.6.1-34zM208 336c-70.7 0-128-57.2-128-128 0-70.7 57.2-128 128-128 70.7 0 128 57.2 128 128 0 70.7-57.2 128-128 128z"></path></svg></span></button>
+                    </span>
+                </div>
+                </form>
+                <div class="collapse navbar-collapse flex-md-grow-0" id="navbar-urls">
+
+                </div>
+        </div>
+    </nav>
+    <div class="container min-height-62" >
+        <div class="resp-container" id="top_720"></div>
+        <div class="row">
+            <div class="col-12 col-md-8">
+                <div class="bg-white">
+                    <div class="p-3">
+                        <h1 class="h5 v-title bwr">Эффективное использование памяти MCU | Трюки и лайфхаки</h1>
+                        <div align="center" class="py-1"></div>
+                        <div class="py-1">
+							<div class="row">
+								<div class="col-12 col-md-6">
+									<div class="mb-2 bwr"> Published at : 14 Nov 2025  </div>
+								</div>
+
+							</div>
+                            <div class="resp-container" id="in_post_bottomads"></div>
+                        </div>
+                        <hr/>
+                        <div class="py-1 d-md-block bwr">&quot;Класс 101&quot; о том какая бывает память, как она работает на разных архитектурах и как не тратить её впустую. <br />На примерах рассмотрим чем отличается работа с памятью в Гарвардской и Принстонской (фон Неймана) архитектурах, какие бывают секции, как они используются, что такое стек и куча, как оценить минимальный объём свободной оперативной памяти и почему возникает фрагментация памяти.<br /><br />Примеры из ролика - <a rel="nofollow" target="_blank" href="https://drive.google.com/drive/folders/118RrPqYAyvBZbVwHCrt22N60LjBJyzot">https://drive.google.com/drive/folders/118RrPqYAyvBZbVwHCrt22N60LjBJyzot</a><br /><br />Ролик на Boosty - <a rel="nofollow" target="_blank" href="https://boosty.to/muravyev/posts/0705f4e4-5047-496c-9938-b57dc605cabd?share=post_link">https://boosty.to/muravyev/posts/0705f4e4-5047-496c-9938-b57dc605cabd?share=post_link</a><br /><br /><br />*********<br /><br /><br />СОДЕРЖАНИЕ:<br /><br />00:00 - Вступление<br />00:42 - Память в МК<br />03:26 - Секции text, data и bss<br />10:06 - Стек<br />13:32 - Обзор вводной части<br />15:31 - Гарвардская и Принстонская архитектуры<br />19:15 - Секция progmem в Гарвардской архитектуре<br />20:22 - Особенности AVR с ПЗУ более 64КБ<br />25:17 - Современные МК на Гарвардской архитектуре<br />26:30 - Лирическое отступление<br />26:52 - Секция noinit<br />28:11 - Инициализация EEPROM<br />29:58 - AVRDUDESS<br />30:40 - optiboot и flash в качестве EEPROM<br />32:26 - Куча и динамическое выделение памяти<br />34:14 - Фрагментация памяти<br />42:10 - Окрашивание памяти<br />44:45 - Целочисленные вычисления<br />49:27 - Мощный финал<br /><br /><br />ССЫЛКИ:<br /><br />Секции памяти:<br /><br />text, data, bss, and dec - <a rel="nofollow" target="_blank" href="https://mirzafahad.github.io/2021-05-08-text-data-bss/">https://mirzafahad.github.io/2021-05-08-text-data-bss/</a><br />Code segment - <a rel="nofollow" target="_blank" href="https://en.wikipedia.org/wiki/Code_segment">https://en.wikipedia.org/wiki/Code_segment</a><br />Data segment - <a rel="nofollow" target="_blank" href="https://en.wikipedia.org/wiki/Data_segment">https://en.wikipedia.org/wiki/Data_segment</a><br />Stack - <a rel="nofollow" target="_blank" href="https://ru.wikipedia.org/wiki/%D0%A1%D1%82%D0%B5%D0%BA">https://ru.wikipedia.org/wiki/%D0%A1%D1%82%D0%B5%D0%BA</a><br />Memory management - <a rel="nofollow" target="_blank" href="https://en.wikipedia.org/wiki/Memory_management">https://en.wikipedia.org/wiki/Memory_management</a><br />Manual memory management - <a rel="nofollow" target="_blank" href="https://en.wikipedia.org/wiki/Manual_memory_management">https://en.wikipedia.org/wiki/Manual_memory_management</a><br />Cекции памяти - <a rel="nofollow" target="_blank" href="https://microsin.net/programming/avr/avr-gcc-memory-sections.html">https://microsin.net/programming/avr/avr-gcc-memory-sections.html</a><br />Модель памяти в языке Си - <a rel="nofollow" target="_blank" href="https://ru.wikipedia.org/wiki/%D0%9C%D0%BE%D0%B4%D0%B5%D0%BB%D1%8C_%D0%BF%D0%B0%D0%BC%D1%8F%D1%82%D0%B8_%D0%B2_%D1%8F%D0%B7%D1%8B%D0%BA%D0%B5_%D0%A1%D0%B8">https://ru.wikipedia.org/wiki/%D0%9C%D0%BE%D0%B4%D0%B5%D0%BB%D1%8C_%D0%BF%D0%B0%D0%BC%D1%8F%D1%82%D0%B8_%D0%B2_%D1%8F%D0%B7%D1%8B%D0%BA%D0%B5_%D0%A1%D0%B8</a><br />Области памяти и использование malloc() - <a rel="nofollow" target="_blank" href="https://microsin.net/programming/avr/avr-gcc-memories-and-malloc.html">https://microsin.net/programming/avr/avr-gcc-memories-and-malloc.html</a><br />malloc.c - <a rel="nofollow" target="_blank" href="http://svn.savannah.gnu.org/viewvc/avr-libc/tags/avr-libc-2_1_0-release/libc/stdlib/malloc.c?revision=2557&amp;view=markup">http://svn.savannah.gnu.org/viewvc/avr-libc/tags/avr-libc-2_1_0-release/libc/stdlib/malloc.c?revision=2557&amp;view=markup</a><br />Memory fragmentation - <a rel="nofollow" target="_blank" href="https://en.wikipedia.org/wiki/Fragmentation_%28computing%29">https://en.wikipedia.org/wiki/Fragmentation_%28computing%29</a><br /><br /><br />Архитектуры:<br /><br />Архитектура фон Неймана - <a rel="nofollow" target="_blank" href="https://ru.wikipedia.org/wiki/%D0%90%D1%80%D1%85%D0%B8%D1%82%D0%B5%D0%BA%D1%82%D1%83%D1%80%D0%B0_%D1%84%D0%BE%D0%BD_%D0%9D%D0%B5%D0%B9%D0%BC%D0%B0%D0%BD%D0%B0">https://ru.wikipedia.org/wiki/%D0%90%D1%80%D1%85%D0%B8%D1%82%D0%B5%D0%BA%D1%82%D1%83%D1%80%D0%B0_%D1%84%D0%BE%D0%BD_%D0%9D%D0%B5%D0%B9%D0%BC%D0%B0%D0%BD%D0%B0</a><br />Harvard architecture - <a rel="nofollow" target="_blank" href="https://en.wikipedia.org/wiki/Harvard_architecture">https://en.wikipedia.org/wiki/Harvard_architecture</a><br />Гарвардская архитектура - <a rel="nofollow" target="_blank" href="https://ru.wikipedia.org/wiki/%D0%93%D0%B0%D1%80%D0%B2%D0%B0%D1%80%D0%B4%D1%81%D0%BA%D0%B0%D1%8F_%D0%B0%D1%80%D1%85%D0%B8%D1%82%D0%B5%D0%BA%D1%82%D1%83%D1%80%D0%B0">https://ru.wikipedia.org/wiki/%D0%93%D0%B0%D1%80%D0%B2%D0%B0%D1%80%D0%B4%D1%81%D0%BA%D0%B0%D1%8F_%D0%B0%D1%80%D1%85%D0%B8%D1%82%D0%B5%D0%BA%D1%82%D1%83%D1%80%D0%B0</a><br />ARM Cortex-M - <a rel="nofollow" target="_blank" href="https://en.wikipedia.org/wiki/ARM_Cortex-M">https://en.wikipedia.org/wiki/ARM_Cortex-M</a><br />Распределение памяти в ESP32 - <a rel="nofollow" target="_blank" href="https://kotyara12.ru/iot/esp32_memory/">https://kotyara12.ru/iot/esp32_memory/</a><br />AVR 64K problems - <a rel="nofollow" target="_blank" href="https://github.com/arduino/ArduinoCore-avr/issues/174">https://github.com/arduino/ArduinoCore-avr/issues/174</a><br />ATtiny microcontroller comparison chart - <a rel="nofollow" target="_blank" href="https://en.wikipedia.org/wiki/ATtiny_microcontroller_comparison_chart">https://en.wikipedia.org/wiki/ATtiny_microcontroller_comparison_chart</a><br /><br />Программирование:<br /><br />Options That Control Optimization - <a rel="nofollow" target="_blank" href="https://gcc.gnu.org/onlinedocs/gcc-4.4.7/gcc/Optimize-Options.html">https://gcc.gnu.org/onlinedocs/gcc-4.4.7/gcc/Optimize-Options.html</a><br />STM32 Cortex-M4 programming manual - <a rel="nofollow" target="_blank" href="https://st.com/resource/en/programming_manual/pm0214-stm32-cortexm4-mcus-and-mpus-programming-manual-stmicroelectronics.pdf">https://st.com/resource/en/programming_manual/pm0214-stm32-cortexm4-mcus-and-mpus-programming-manual-stmicroelectronics.pdf</a><br />ESP system API - <a rel="nofollow" target="_blank" href="https://docs.espressif.com/projects/esp8266-rtos-sdk/en/release-v3.3/api-reference/system/system.html">https://docs.espressif.com/projects/esp8266-rtos-sdk/en/release-v3.3/api-reference/system/system.html</a><br />Guide to PROGMEM on ESP8266 and Arduino IDE - <a rel="nofollow" target="_blank" href="https://arduino-esp8266.readthedocs.io/en/latest/PROGMEM.html">https://arduino-esp8266.readthedocs.io/en/latest/PROGMEM.html</a><br />avr-gcc - <a rel="nofollow" target="_blank" href="https://gcc.gnu.org/wiki/avr-gcc">https://gcc.gnu.org/wiki/avr-gcc</a><br />AVR instruction set - <a rel="nofollow" target="_blank" href="https://en.wikipedia.org/wiki/Atmel_AVR_instruction_set">https://en.wikipedia.org/wiki/Atmel_AVR_instruction_set</a><br />AVR instruction set manual - <a rel="nofollow" target="_blank" href="https://ww1.microchip.com/downloads/en/DeviceDoc/AVR-Instruction-Set-Manual-DS40002198A.pdf">https://ww1.microchip.com/downloads/en/DeviceDoc/AVR-Instruction-Set-Manual-DS40002198A.pdf</a><br />Arduino Memory Guide - <a rel="nofollow" target="_blank" href="https://docs.arduino.cc/learn/programming/memory-guide/">https://docs.arduino.cc/learn/programming/memory-guide/</a><br />PROGMEM - <a rel="nofollow" target="_blank" href="https://docs.arduino.cc/language-reference/en/variables/utilities/PROGMEM/">https://docs.arduino.cc/language-reference/en/variables/utilities/PROGMEM/</a><br />Работа с PROGMEM памятью - <a rel="nofollow" target="_blank" href="https://alexgyver.ru/lessons/progmem/">https://alexgyver.ru/lessons/progmem/</a><br />Профилирование памяти - <a rel="nofollow" target="_blank" href="https://habr.com/ru/articles/443030/">https://habr.com/ru/articles/443030/</a><br />C Functions for Reading and Writing to Flash Memory (AVR) - <a rel="nofollow" target="_blank" href="https://ww1.microchip.com/downloads/en/AppNotes/Atmel-2575-C-Functions-for-Reading-and-Writing-to-Flash-Memory_ApplicationNote_AVR106.pdf">https://ww1.microchip.com/downloads/en/AppNotes/Atmel-2575-C-Functions-for-Reading-and-Writing-to-Flash-Memory_ApplicationNote_AVR106.pdf</a><br />Optiboot - <a rel="nofollow" target="_blank" href="https://github.com/Optiboot/optiboot">https://github.com/Optiboot/optiboot</a><br />ATtiny10Core - <a rel="nofollow" target="_blank" href="https://github.com/technoblogy/attiny10core">https://github.com/technoblogy/attiny10core</a><br />megaTinyCore - <a rel="nofollow" target="_blank" href="https://github.com/SpenceKonde/megaTinyCore">https://github.com/SpenceKonde/megaTinyCore</a><br /><br /><br />Дополнительно:<br /><br />Avrdudess - <a rel="nofollow" target="_blank" href="https://github.com/ZakKemble/AVRDUDESS">https://github.com/ZakKemble/AVRDUDESS</a> (<a rel="nofollow" target="_blank" href="https://blog.zakkemble.net/avrdudess-a-gui-for-avrdude/)">https://blog.zakkemble.net/avrdudess-a-gui-for-avrdude/)</a><br />Hexspeak - <a rel="nofollow" target="_blank" href="https://en.wikipedia.org/wiki/Hexspeak">https://en.wikipedia.org/wiki/Hexspeak</a><br /><br /><br />Графика:<br /><br /><a rel="nofollow" target="_blank" href="https://freepik.com/free-vector/set-cute-cartoon-human-brain-character-lifting-dumbbell-looking-air-balloon-graduating_28189658.htmhttps://freepik.com/free-vector/illustration-different-expressions_1148476.htm">https://freepik.com/free-vector/set-cute-cartoon-human-brain-character-lifting-dumbbell-looking-air-balloon-graduating_28189658.htmhttps://freepik.com/free-vector/illustration-different-expressions_1148476.htm</a><br /><a rel="nofollow" target="_blank" href="https://freepik.com/free-vector/thunderbolt-icon-illustration_33168699.htm">https://freepik.com/free-vector/thunderbolt-icon-illustration_33168699.htm</a><br /><br /><br />#программирование #ардуино #dmitrymuravyev</div>
+                        <hr/>
+                    </div>
+                </div>
+                <div class="position-sticky fixed-top d-md-block d-none">
+                    <div align="center" class="py-2">
+
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-md-4">
+            <div class="mb-4">
+                <div class="resp-container py-3" id="sidebar_300"></div>
+            </div>
+							<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/fleshka-sistemnogo-administratora-reanimirovanie-i-ustanovka-sistem-ventoy.html">Флешка системного администратора. Реанимирование и установка систем. Ventoy</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/how-to-turn-a-360deg-camera-into-a-3d-pointcloud-generator.html">How to turn a 360° camera into a 3D pointcloud generator</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/2-a-m-study-session-lofi-hip-hop.html">2 A.M Study Session 📚 [lofi hip hop]</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/the-comeback-world-s-fastest-drone-v3.html">THE COMEBACK - World&#x27;s FASTEST Drone V3</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/what-s-the-fastest-thunderbolt-5-ssd-raid-for-mac.html">What&#x27;s the FASTEST Thunderbolt 5 SSD RAID for Mac?</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/vybil-starye-okna-v-derevenskom-dome-i-postavil-plastikovye-v-loft-kukhniu.html">ВЫБИЛ СТАРЫЕ ОКНА В ДЕРЕВЕНСКОМ ДОМЕ И ПОСТАВИЛ ПЛАСТИКОВЫЕ В ЛОФТ КУХНЮ ✅ #деревня #ремонт #лофт</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/dari-rangka-kosong-jadi-gokart-keren-proses-perakitan-lengkap-sampai-bisa-d.html">Dari Rangka Kosong Jadi GOKART KEREN! Proses Perakitan Lengkap Sampai Bisa Dikendarai 🔥”</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/ditch-512-gb-monster-this-m3-ultra-just-redefined-enough.html">Ditch 512 GB Monster…this M3 Ultra Just Redefined “Enough”</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/kak-vybrat-i-proverit-b-u-videokartu-na-avito.html">КАК ВЫБРАТЬ И ПРОВЕРИТЬ Б/У ВИДЕОКАРТУ НА AVITO</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/kostia-pushkin-eto-vse-shutki-2024.html">Костя Пушкин “ЭТО ВСЁ ШУТКИ” 2024</a>
+                    </div>
+                    
+            </div>
+    </div>
+    </div>
+    <footer class="mt-auto bg-white pt-4">
+        <div class="container-fluid text-center text-md-left">
+            <div class="row">
+                <div class="col-md-6 mt-md-0 mt-3">
+                    <h5 class="text-uppercase">AsudoKLO Network</h5>
+                </div>
+                <hr class="clearfix w-100 d-md-none pb-3">
+                <div class="col-md-3 mb-md-0 mb-3">
+                    <h5>Privacy & Terms</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="">DMCA</a></li>
+                        <li><a href="">Privacy</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3 mb-md-0 mb-3">
+                    <h5>Links</h5>
+                    <ul class="list-unstyled">
+
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="text-center py-3"> © Copyright : BSD</div>
+    </footer>
+    <script async="" src="https://asudoklo.github.io/js/app.js"></script>
+    <script type="text/javascript" src="https://responsivethemesstatic.github.io/static/wp.js"></script>
+    <script type="text/javascript">
+        if(!Histats_variables){var Histats_variables=[];}
+        Histats_variables.push("tags","https://asudoklo.github.io?ttt");
+        var _Hasync= _Hasync|| [];
+        _Hasync.push(['Histats.start', '1,4360507,4,0,0,0,00000000']);
+        _Hasync.push(['Histats.fasi', '1']);
+        _Hasync.push(['Histats.track_hits', '']);
+        (function() {
+        var hs = document.createElement('script'); hs.type = 'text/javascript'; hs.async = true;
+        hs.src = ('//s10.histats.com/js15_as.js');
+        (document.getElementsByTagName('head')[0] || document.getElementsByTagName('body')[0]).appendChild(hs);
+        })();
+    </script>
+</body>
+</html>

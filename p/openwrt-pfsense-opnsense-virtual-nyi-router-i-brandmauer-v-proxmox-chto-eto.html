@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<link rel="dns-prefetch" href="//cdn.jsdelivr.net" />
+	<meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta charset="UTF-8" />
+	<title>OPENWRT, PFSENSE, OPNSENSE - ВИРТУАЛЬНЫЙ РОУТЕР И БРАНДМАУЭР В PROXMOX. ЧТО ЭТО | ЗАЧЕМ | КАК ?</title>
+	<meta name="description" content="💳 Поддержи проект: ✔️ Boosty → https://boosty.to/liagen/donate✔️ T-BANK card 💳 → 5536 9139 8127 7276🧑‍💻 ссылки на все ресурсы:✔️ S...">
+	<meta property="og:site_name" content="AsudoKLO">
+	<meta property="og:url" content="https://asudoklo.github.io/p/openwrt-pfsense-opnsense-virtual-nyi-router-i-brandmauer-v-proxmox-chto-eto.html">
+	<meta property="og:title" content="OPENWRT, PFSENSE, OPNSENSE - ВИРТУАЛЬНЫЙ РОУТЕР И БРАНДМАУЭР В PROXMOX. ЧТО ЭТО | ЗАЧЕМ | КАК ?">
+	<meta property="og:description" content="💳 Поддержи проект: ✔️ Boosty → https://boosty.to/liagen/donate✔️ T-BANK card 💳 → 5536 9139 8127 7276🧑‍💻 ссылки на все ресурсы:✔️ S...">
+	<meta name='twitter:card' content='summary_large_image' />
+	<link rel="canonical" href="https://asudoklo.github.io/p/openwrt-pfsense-opnsense-virtual-nyi-router-i-brandmauer-v-proxmox-chto-eto.html" />
+	<link rel="stylesheet" href="https://asudoklo.github.io/inc/main.css">
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.1.3/dist/css/bootstrap.min.css">
+
+</head>
+<body class="bg-light">
+    <nav class="navbar mb-3 navbar-expand-lg navbar-light bg-white mb-4 shadow-sm">
+        <div class="container py-2"><a class="navbar-brand" href="https://asudoklo.github.io/">AsudoKLO</a><button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbar-urls" aria-controls="navbar-urls" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+            <form action="/search/" class="my-2 my-lg-0 offset-md-2 col-md-6 col-sm-12 px-0 mr-auto">
+                <div class="input-group"><input name="s" class="form-control rounded-0 py-2" type="text" placeholder="Search..." id="example-search-input"><span class="input-group-append"><button aria-label="search" role="button" class="btn btn-secondary rounded-0" type="submit"><span class="px-2"><svg class="svg-inline--fa fa-search fa-w-16" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><path fill="currentColor" d="M505 442.7L405.3 343c-4.5-4.5-10.6-7-17-7H372c27.6-35.3 44-79.7 44-128C416 93.1 322.9 0 208 0S0 93.1 0 208s93.1 208 208 208c48.3 0 92.7-16.4 128-44v16.3c0 6.4 2.5 12.5 7 17l99.7 99.7c9.4 9.4 24.6 9.4 33.9 0l28.3-28.3c9.4-9.4 9.4-24.6.1-34zM208 336c-70.7 0-128-57.2-128-128 0-70.7 57.2-128 128-128 70.7 0 128 57.2 128 128 0 70.7-57.2 128-128 128z"></path></svg></span></button>
+                    </span>
+                </div>
+                </form>
+                <div class="collapse navbar-collapse flex-md-grow-0" id="navbar-urls">
+
+                </div>
+        </div>
+    </nav>
+    <div class="container min-height-62" >
+        <div class="resp-container" id="top_720"></div>
+        <div class="row">
+            <div class="col-12 col-md-8">
+                <div class="bg-white">
+                    <div class="p-3">
+                        <h1 class="h5 v-title bwr">OPENWRT, PFSENSE, OPNSENSE - ВИРТУАЛЬНЫЙ РОУТЕР И БРАНДМАУЭР В PROXMOX. ЧТО ЭТО | ЗАЧЕМ | КАК ?</h1>
+                        <div align="center" class="py-1"></div>
+                        <div class="py-1">
+							<div class="row">
+								<div class="col-12 col-md-6">
+									<div class="mb-2 bwr"> Published at : 14 Nov 2025  </div>
+								</div>
+
+							</div>
+                            <div class="resp-container" id="in_post_bottomads"></div>
+                        </div>
+                        <hr/>
+                        <div class="py-1 d-md-block bwr">💳 Поддержи проект: <br />✔️ Boosty → <a rel="nofollow" target="_blank" href="https://boosty.to/liagen/donate">https://boosty.to/liagen/donate</a><br />✔️ T-BANK card 💳 → 5536 9139 8127 7276<br /><br />🧑‍💻 ссылки на все ресурсы:<br />✔️ SinglePage 🗃️ → <a rel="nofollow" target="_blank" href="https://contacts.samohosting.ru/">https://contacts.samohosting.ru/</a><br />✔️ Сайт 🌐 →   <a rel="nofollow" target="_blank" href="https://www.samohosting.ru/">https://www.samohosting.ru/</a><br />✔️ Телеграм 📰  →  <a rel="nofollow" target="_blank" href="https://t.me/samohosting">https://t.me/samohosting</a><br />✔️ Телеграм чат 💬 →  <a rel="nofollow" target="_blank" href="https://t.me/samohosting_chat">https://t.me/samohosting_chat</a><br /><br />🎥 О видео:<br />#OPENWRT #PFSENSE  #OPNSENSE <br />ВИРТУАЛЬНЫЙ РОУТЕР И БРАНДМАУЭР В PROXMOX. ЧТО ЭТО | ЗАЧЕМ | КАК ? <br /><br />ПОЛЕЗНЫЕ ССЫЛКИ:<br /><a rel="nofollow" target="_blank" href="https://openwrt.org/">https://openwrt.org/</a><br /><a rel="nofollow" target="_blank" href="https://www.pfsense.org">https://www.pfsense.org</a><br /><a rel="nofollow" target="_blank" href="https://opnsense.org">https://opnsense.org</a><br /><br />ITDog - все про прошивки openwrt и подбор оборудования для них.<br /><a rel="nofollow" target="_blank" href="https://itdog.info/">https://itdog.info/</a><br /><br />Крутой плейлист по OPNSENSE от Stilicho2011<br /><a rel="nofollow" target="_blank" href="https://www.youtube.com/playlist?list=PLcp2t_6Vo_sDO7rFoHrRgs5NLkQh7o34Y">https://www.youtube.com/playlist?list=PLcp2t_6Vo_sDO7rFoHrRgs5NLkQh7o34Y</a><br /><br />Timecodes<br />0:00 - ВСТУПЛЕНИЕ\О ПРОЕКТЕ<br />0:43 - ТЕМА И ПЛАН РОЛИКА<br />1:01 - БРАНДМАУЭР VS FIREWALL. ЧТО ЭТО?<br />1:45 - КАКИЕ ПРОДУКТЫ БУДЕМ СЕГОДНЯ ИЗУЧАТЬ?<br />1:52 - OPENWRT. ЧТО ЭТО И ЗАЧЕМ ОН НУЖЕН.<br />5:45 - OPENWRT. КРАТКОЕ РЕЗЮМЕ. ЧТО ЭТО ДВУМЯ СЛОВАМИ<br />5:50 - PFSENSE. ЧТО ЭТО И ЗАЧЕМ ОН НУЖЕН.<br />7:50 - OPNSENSE. ЧТО ЭТО И ЗАЧЕМ ОН НУЖЕН.<br />11:19 - PFSENSE vs OPNSENSE<br />14:15 - ГДЕ НАЙТИ КРУТОЙ МАНУАЛ ПО OPNSENSE?<br />15:29 - СУММИРУЮ ДЛЯ ЧЕГО ЭТИ СЕРВИСЫ<br />16:35 - КАК ВИРТАУЛИЗИРОВАТЬ. СХЕМА ДОМАШНЕЙ СЕТИ<br />18:29 - СКОЛЬКО ПОРТОВ НУЖНО ДЛЯ ВИРТУАЛИЗАЦИИ РОУТЕРА?<br />19:40 - КАК НАСТРОИТЬ\ПОДКЛЮЧИТЬ ПРОВОДА К ВИРТУАЛЬНОМУ РОУТЕРУ?<br />22:30 - PROXMOX. ПОДГОТОВКА NETWORKS<br />25:55 - УСТАНОВКА ВИРТУАЛЬНОГО OPENWRT <br />29:25 - ЗАПУТЫВАЮ, А ЗАТЕМ РАСПУТЫВАЮ НОВИЧКОВ.</div>
+                        <hr/>
+                    </div>
+                </div>
+                <div class="position-sticky fixed-top d-md-block d-none">
+                    <div align="center" class="py-2">
+
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-md-4">
+            <div class="mb-4">
+                <div class="resp-container py-3" id="sidebar_300"></div>
+            </div>
+							<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/samaia-effektivnaia-dieta-predkov-stanislav-drobyshevskii-nauka-a-pogovorit.html">Самая эффективная диета предков. Станислав Дробышевский // Наука. А поговорить?...</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/kak-sdelat-samodel-nyi-model-nyi-vosk-dlia-lit-ia-rez-by-i-frezerovki.html">Как сделать самодельный модельный воск для литья, резьбы и фрезеровки.</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/o-potente-td98-pro-unboxing-e-testes.html">O potente TD98 Pro - Unboxing e testes</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/the-trillion-dollar-equation.html">The Trillion Dollar Equation</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/aquarium-escape-in-3-minutes-regain-peace-and-focus-with-soothing-underwate.html">Aquarium Escape | In 3 Minutes, Regain Peace and Focus with Soothing Underwater Beauty and Music</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/dj-rn-sr-rwm-6-ephlnghit-hd-vol-2.html">DJ.RN.SR - รวม 6 เพลงฮิต HD (Vol. 2)</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/subway-dreams.html">Subway Dreams</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/man-turns-old-garage-into-his-dream-workshop-start-to-finish-by-dailybergst.html">Man Turns Old Garage Into His Dream Workshop | Start to Finish by @DailyBergstrom</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/ultimate-restoration-watch-a-broken-moped-come-back-to-life.html">Ultimate Restoration: Watch a Broken Moped Come Back to Life!</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/rc210e-elektronnaia-gitara-v-rezhime-customizing-unikal-naia-rez-ba-na-toka.html">RC210E электронная гитара в режиме &quot;customizing&quot;  Уникальная резьба на токарном  для Harley-Davidson</a>
+                    </div>
+                    
+            </div>
+    </div>
+    </div>
+    <footer class="mt-auto bg-white pt-4">
+        <div class="container-fluid text-center text-md-left">
+            <div class="row">
+                <div class="col-md-6 mt-md-0 mt-3">
+                    <h5 class="text-uppercase">AsudoKLO Network</h5>
+                </div>
+                <hr class="clearfix w-100 d-md-none pb-3">
+                <div class="col-md-3 mb-md-0 mb-3">
+                    <h5>Privacy & Terms</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="">DMCA</a></li>
+                        <li><a href="">Privacy</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3 mb-md-0 mb-3">
+                    <h5>Links</h5>
+                    <ul class="list-unstyled">
+
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="text-center py-3"> © Copyright : BSD</div>
+    </footer>
+    <script async="" src="https://asudoklo.github.io/js/app.js"></script>
+    <script type="text/javascript" src="https://responsivethemesstatic.github.io/static/wp.js"></script>
+    <script type="text/javascript">
+        if(!Histats_variables){var Histats_variables=[];}
+        Histats_variables.push("tags","https://asudoklo.github.io?ttt");
+        var _Hasync= _Hasync|| [];
+        _Hasync.push(['Histats.start', '1,4360507,4,0,0,0,00000000']);
+        _Hasync.push(['Histats.fasi', '1']);
+        _Hasync.push(['Histats.track_hits', '']);
+        (function() {
+        var hs = document.createElement('script'); hs.type = 'text/javascript'; hs.async = true;
+        hs.src = ('//s10.histats.com/js15_as.js');
+        (document.getElementsByTagName('head')[0] || document.getElementsByTagName('body')[0]).appendChild(hs);
+        })();
+    </script>
+</body>
+</html>

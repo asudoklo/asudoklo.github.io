@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<link rel="dns-prefetch" href="//cdn.jsdelivr.net" />
+	<meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta charset="UTF-8" />
+	<title>The Ultimate Raspberry Pi NAS Build for 2025!</title>
+	<meta name="description" content="Today we&#x27;re discussing how to turn our Raspberry pi 4b into an affordable Network Attached storage, NAS, solution so we can s...">
+	<meta property="og:site_name" content="AsudoKLO">
+	<meta property="og:url" content="https://asudoklo.github.io/p/the-ultimate-raspberry-pi-nas-build-for-2025.html">
+	<meta property="og:title" content="The Ultimate Raspberry Pi NAS Build for 2025!">
+	<meta property="og:description" content="Today we&#x27;re discussing how to turn our Raspberry pi 4b into an affordable Network Attached storage, NAS, solution so we can s...">
+	<meta name='twitter:card' content='summary_large_image' />
+	<link rel="canonical" href="https://asudoklo.github.io/p/the-ultimate-raspberry-pi-nas-build-for-2025.html" />
+	<link rel="stylesheet" href="https://asudoklo.github.io/inc/main.css">
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.1.3/dist/css/bootstrap.min.css">
+
+</head>
+<body class="bg-light">
+    <nav class="navbar mb-3 navbar-expand-lg navbar-light bg-white mb-4 shadow-sm">
+        <div class="container py-2"><a class="navbar-brand" href="https://asudoklo.github.io/">AsudoKLO</a><button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbar-urls" aria-controls="navbar-urls" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+            <form action="/search/" class="my-2 my-lg-0 offset-md-2 col-md-6 col-sm-12 px-0 mr-auto">
+                <div class="input-group"><input name="s" class="form-control rounded-0 py-2" type="text" placeholder="Search..." id="example-search-input"><span class="input-group-append"><button aria-label="search" role="button" class="btn btn-secondary rounded-0" type="submit"><span class="px-2"><svg class="svg-inline--fa fa-search fa-w-16" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><path fill="currentColor" d="M505 442.7L405.3 343c-4.5-4.5-10.6-7-17-7H372c27.6-35.3 44-79.7 44-128C416 93.1 322.9 0 208 0S0 93.1 0 208s93.1 208 208 208c48.3 0 92.7-16.4 128-44v16.3c0 6.4 2.5 12.5 7 17l99.7 99.7c9.4 9.4 24.6 9.4 33.9 0l28.3-28.3c9.4-9.4 9.4-24.6.1-34zM208 336c-70.7 0-128-57.2-128-128 0-70.7 57.2-128 128-128 70.7 0 128 57.2 128 128 0 70.7-57.2 128-128 128z"></path></svg></span></button>
+                    </span>
+                </div>
+                </form>
+                <div class="collapse navbar-collapse flex-md-grow-0" id="navbar-urls">
+
+                </div>
+        </div>
+    </nav>
+    <div class="container min-height-62" >
+        <div class="resp-container" id="top_720"></div>
+        <div class="row">
+            <div class="col-12 col-md-8">
+                <div class="bg-white">
+                    <div class="p-3">
+                        <h1 class="h5 v-title bwr">The Ultimate Raspberry Pi NAS Build for 2025!</h1>
+                        <div align="center" class="py-1"></div>
+                        <div class="py-1">
+							<div class="row">
+								<div class="col-12 col-md-6">
+									<div class="mb-2 bwr"> Published at : 14 Nov 2025  </div>
+								</div>
+
+							</div>
+                            <div class="resp-container" id="in_post_bottomads"></div>
+                        </div>
+                        <hr/>
+                        <div class="py-1 d-md-block bwr">Today we&#x27;re discussing how to turn our Raspberry pi 4b into an affordable Network Attached storage, NAS, solution so we can share files on our network!<br />NAS appliances, like Synology&#x27;s Diskstations or QNAP can be quite expensive for just the dedicated hardware and you still need to purchase storage drives! <br />Free solutions like TrueNAS is certainly a good options if you already have sufficient hardware, but there&#x27;s quite the learning curve to utilize TrueNas to its full potential!<br />The good news is there are more accessible options like Open Media Vault, OMV, which is a free open sourced based NAS solution based off Linux.<br />As we&#x27;ll discuss, OMV can be installed via ISO as a stand alone NAS solution, (similar to TrueNAS) but we&#x27;ll install it on a Raspberry 4b running Raspberry Pi OS lite on a 32GB Micro-SD card.<br />After the installation on the pi, we&#x27;ll peruse OMV, configure the storage drive and folder shares, assign users and then test it out on our Mac and iPhone!<br /><br />⚠️Update 3/27/2025 - Make sure you have a hardwired Network connection! Before starting! Being on wifi can cause crashes!<br /><br />⚠️ Considerations before you start:<br />➡️ Make sure you have a spare USB SSD (linked below) as OMV will likley utilize the entirety of the Micro-SD card and you cannot partition or allocate it for any additional &#x27;storage&#x27;.<br />➡️ OMV requires at least a Raspberry Pi 2b, but we&#x27;re going to be using a Rapsberry Pi 4b (linked below).<br />➡️ If your external USB storage drive doesn&#x27;t have it&#x27;s own power supply (such as my situation), make sure you&#x27;re using a 5v USB type C-power adapter.  See links below. Regardless, I recommended using an SSD drive so your Raspberry pi power requirements are minimal.<br /><br />🎯 Stay Connected with Me Online!<br />🌐 Bluesky – Catch my latest thoughts and updates: @mackeytech.bsky.social<br />🧢 Merch– Rep the channel and support the content: mackeytech.myspreadshop.com<br />🎥 Patreon – Get early content, exclusive posts, and support the channel directly: patreon.com/mackeytech<br />🎁 Want the full step-by-step guide to set up your Pi as a NAS?<br />I’ve posted a FREE walkthrough on my Patreon with all the commands and tips!<br /><a rel="nofollow" target="_blank" href="https://www.patreon.com/posts/ultimate-nas-for-137240668?utm_medium=clipboard_copy&amp;utm_source=copyLink&amp;utm_campaign=postshare_creator&amp;utm_content=join_link">https://www.patreon.com/posts/ultimate-nas-for-137240668?utm_medium=clipboard_copy&amp;utm_source=copyLink&amp;utm_campaign=postshare_creator&amp;utm_content=join_link</a><br /><br />Chapter Markers:<br />0:00 Introduction<br />1:01 What is Open Media Vault<br />1:31 Agenda for Video<br />2:17 Format the SD Card, installing Raspberry Pi Imager<br />2:55 Flashing 32GB Micro-SD card with Raspberry pi OS Lite<br />4:11 Locating the Raspberry Pi&#x27;s IP Address with iOS Network Analyzer<br />4:34 Updating the Raspberry Pi&#x27;s OS<br />5:38 Installing OMV Scripts<br />7:03 Logging into OMV for the first time.<br />7:40 Configuring OMV&#x27;s dashboard<br />8:53 Exploring OMV&#x27;s network, storage, sharing, and user options<br />10:21 Raspberry Pi Power requirements <br />10:55 Configuring the 500GB USB HDD and &#x27;File Systems&#x27;.<br />12:07 Configuring &#x27;Shared Folders&#x27; <br />12:45 User Creation<br />13:45 Configuring file/folder sharing services/protocols<br />14:30 Assigning Shared folders with sharing services<br />15:57 Accessing shared folder on the network through our Mac<br />17:43 Accessing shared folder on the network through our iPhone<br />19:21 Conclusion<br /><br /><br /><br />🛠️ Tools I used :<br />➡️ 6ft HDMI to Mini HDMI for connection of the Raspberry pi 4B to a monitor. <a rel="nofollow" target="_blank" href="https://a.co/d/dTaJktg">https://a.co/d/dTaJktg</a><br />➡️ Raspberry 4b (complete kit  includes Micro-Sd card and 5v power supply) <a rel="nofollow" target="_blank" href="https://a.co/d/bYbrVSI">https://a.co/d/bYbrVSI</a><br />➡️ Raspberry Pi 4b 5v power supply ONLY<br /><a rel="nofollow" target="_blank" href="https://a.co/d/fB5Yz2q">https://a.co/d/fB5Yz2q</a><br />➡️ 32GB 2x pack Micro-Sd cards with SD adapter: <a rel="nofollow" target="_blank" href="https://a.co/d/bI1VEgS">https://a.co/d/bI1VEgS</a><br />➡️ USB SSD storage (I used an HDD)<br /><a rel="nofollow" target="_blank" href="https://a.co/d/hFdT6ip">https://a.co/d/hFdT6ip</a><br />➡️ Raspberry Pi Imager:<br /><a rel="nofollow" target="_blank" href="https://www.raspberrypi.com/software/">https://www.raspberrypi.com/software/</a><br />➡️ SD Formatting<br /><a rel="nofollow" target="_blank" href="https://www.sdcard.org/downloads/formatter/">https://www.sdcard.org/downloads/formatter/</a><br />➡️ Open Media Vault  (ONLY if you&#x27;re retrieving the ISO)<br /><a rel="nofollow" target="_blank" href="https://www.openmediavault.org">https://www.openmediavault.org</a><br />➡️ Find your Raspberry Pi on your network with Network Analyzer<br /><a rel="nofollow" target="_blank" href="https://apps.apple.com/us/app/network-analyzer-net-tools/id562315041">https://apps.apple.com/us/app/network-analyzer-net-tools/id562315041</a><br /><br /><br />Other Videos on Network Attached Storage:<br /><br />1. Meet the NAS, Technology&#x27;s Swiss arm knife<br />     <a rel="nofollow" target="_blank" href="https://youtu.be/uduDHuJjXIk?si=nFxF6_nxG1Y2pmQt">https://youtu.be/uduDHuJjXIk?si=nFxF6_nxG1Y2pmQt</a><br />2. Tired of logging into your NAS, watch this!<br />     <a rel="nofollow" target="_blank" href="https://youtu.be/3rfRceK2ZtE?si=1pveNeFhSk4zVdBv">https://youtu.be/3rfRceK2ZtE?si=1pveNeFhSk4zVdBv</a><br /><br />#OMV #nas #openmediavault #raspberrypi #linux <br />#networking <br /><br />⚠️ Disclaimer:<br />This video is for educational and informational purposes only. I’m not responsible for any damage, data loss, or gremlins that may appear from following these steps—so please back up your data and proceed at your own risk. Every setup is different, and your results may vary.<br /><br />Some links may be affiliate links, which help support the channel at no extra cost to you. Thanks for keeping this content alive! 🙌</div>
+                        <hr/>
+                    </div>
+                </div>
+                <div class="position-sticky fixed-top d-md-block d-none">
+                    <div align="center" class="py-2">
+
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-md-4">
+            <div class="mb-4">
+                <div class="resp-container py-3" id="sidebar_300"></div>
+            </div>
+							<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/2025-aito-m8-luxury-suv-success-in-china.html">2025 Aito M8 - Luxury SUV Success in China!</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/tochechnaia-svarka-spotter-svoimi-rukami-takogo-rezul-tata-ia-ne-ozhidal-vs.html">ТОЧЕЧНАЯ СВАРКА/споттер/ СВОИМИ РУКАМИ! ТАКОГО результата я НЕ ОЖИДАЛ! Всё ПРОСТО! Spot Welder DIY</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/the-pike-tree-a-hidden-gathering-of-fat-predators.html">The Pike Tree – A Hidden Gathering of Fat Predators</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/oukitel-wp60-review-7-2-inch-monster-display-meets-extreme-durability.html">Oukitel WP60 REVIEW: 7.2-Inch MONSTER Display Meets Extreme Durability!</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/black-vulture.html">Black Vulture</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/pochemu-zhenshchine-tiazhelo-sozdavat-uiut-i-poriadok-u-sebia-doma-psikholo.html">Почему женщине тяжело создавать уют и порядок у себя дома Психолог Азаров</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/aluminum-case-for-raspberry-pi-5-and-official-active-cooler-assembling-tuto.html">Aluminum Case for Raspberry Pi 5 and official active cooler assembling tutorial</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/barbara-corcoran-leaks-cape-coral-housing-market-is-done-for.html">Barbara Corcoran LEAKS Cape Coral Housing Market Is Done For!?</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/rezhimy-rezaniia.html">Режимы резания</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/oni-ne-vypolnili-zadachu-bomba-lovushka.html">ОНИ НЕ ВЫПОЛНИЛИ ЗАДАЧУ | БОМБА-ЛОВУШКА</a>
+                    </div>
+                    
+            </div>
+    </div>
+    </div>
+    <footer class="mt-auto bg-white pt-4">
+        <div class="container-fluid text-center text-md-left">
+            <div class="row">
+                <div class="col-md-6 mt-md-0 mt-3">
+                    <h5 class="text-uppercase">AsudoKLO Network</h5>
+                </div>
+                <hr class="clearfix w-100 d-md-none pb-3">
+                <div class="col-md-3 mb-md-0 mb-3">
+                    <h5>Privacy & Terms</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="">DMCA</a></li>
+                        <li><a href="">Privacy</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3 mb-md-0 mb-3">
+                    <h5>Links</h5>
+                    <ul class="list-unstyled">
+
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="text-center py-3"> © Copyright : BSD</div>
+    </footer>
+    <script async="" src="https://asudoklo.github.io/js/app.js"></script>
+    <script type="text/javascript" src="https://responsivethemesstatic.github.io/static/wp.js"></script>
+    <script type="text/javascript">
+        if(!Histats_variables){var Histats_variables=[];}
+        Histats_variables.push("tags","https://asudoklo.github.io?ttt");
+        var _Hasync= _Hasync|| [];
+        _Hasync.push(['Histats.start', '1,4360507,4,0,0,0,00000000']);
+        _Hasync.push(['Histats.fasi', '1']);
+        _Hasync.push(['Histats.track_hits', '']);
+        (function() {
+        var hs = document.createElement('script'); hs.type = 'text/javascript'; hs.async = true;
+        hs.src = ('//s10.histats.com/js15_as.js');
+        (document.getElementsByTagName('head')[0] || document.getElementsByTagName('body')[0]).appendChild(hs);
+        })();
+    </script>
+</body>
+</html>

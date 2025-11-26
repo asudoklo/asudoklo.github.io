@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<link rel="dns-prefetch" href="//cdn.jsdelivr.net" />
+	<meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta charset="UTF-8" />
+	<title>Arduino MASTERCLASS | How to Use Control Structures PART 6</title>
+	<meta name="description" content="🤩 FREE Arduino Crash Course 👇👇 https://bit.ly/get_Arduino_skills***Want to have some fun programming your own electronics?***https...">
+	<meta property="og:site_name" content="AsudoKLO">
+	<meta property="og:url" content="https://asudoklo.github.io/p/arduino-masterclass-how-to-use-control-structures-part-6.html">
+	<meta property="og:title" content="Arduino MASTERCLASS | How to Use Control Structures PART 6">
+	<meta property="og:description" content="🤩 FREE Arduino Crash Course 👇👇 https://bit.ly/get_Arduino_skills***Want to have some fun programming your own electronics?***https...">
+	<meta name='twitter:card' content='summary_large_image' />
+	<link rel="canonical" href="https://asudoklo.github.io/p/arduino-masterclass-how-to-use-control-structures-part-6.html" />
+	<link rel="stylesheet" href="https://asudoklo.github.io/inc/main.css">
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.1.3/dist/css/bootstrap.min.css">
+
+</head>
+<body class="bg-light">
+    <nav class="navbar mb-3 navbar-expand-lg navbar-light bg-white mb-4 shadow-sm">
+        <div class="container py-2"><a class="navbar-brand" href="https://asudoklo.github.io/">AsudoKLO</a><button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbar-urls" aria-controls="navbar-urls" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+            <form action="/search/" class="my-2 my-lg-0 offset-md-2 col-md-6 col-sm-12 px-0 mr-auto">
+                <div class="input-group"><input name="s" class="form-control rounded-0 py-2" type="text" placeholder="Search..." id="example-search-input"><span class="input-group-append"><button aria-label="search" role="button" class="btn btn-secondary rounded-0" type="submit"><span class="px-2"><svg class="svg-inline--fa fa-search fa-w-16" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><path fill="currentColor" d="M505 442.7L405.3 343c-4.5-4.5-10.6-7-17-7H372c27.6-35.3 44-79.7 44-128C416 93.1 322.9 0 208 0S0 93.1 0 208s93.1 208 208 208c48.3 0 92.7-16.4 128-44v16.3c0 6.4 2.5 12.5 7 17l99.7 99.7c9.4 9.4 24.6 9.4 33.9 0l28.3-28.3c9.4-9.4 9.4-24.6.1-34zM208 336c-70.7 0-128-57.2-128-128 0-70.7 57.2-128 128-128 70.7 0 128 57.2 128 128 0 70.7-57.2 128-128 128z"></path></svg></span></button>
+                    </span>
+                </div>
+                </form>
+                <div class="collapse navbar-collapse flex-md-grow-0" id="navbar-urls">
+
+                </div>
+        </div>
+    </nav>
+    <div class="container min-height-62" >
+        <div class="resp-container" id="top_720"></div>
+        <div class="row">
+            <div class="col-12 col-md-8">
+                <div class="bg-white">
+                    <div class="p-3">
+                        <h1 class="h5 v-title bwr">Arduino MASTERCLASS | How to Use Control Structures PART 6</h1>
+                        <div align="center" class="py-1"></div>
+                        <div class="py-1">
+							<div class="row">
+								<div class="col-12 col-md-6">
+									<div class="mb-2 bwr"> Published at : 14 Nov 2025  </div>
+								</div>
+
+							</div>
+                            <div class="resp-container" id="in_post_bottomads"></div>
+                        </div>
+                        <hr/>
+                        <div class="py-1 d-md-block bwr">🤩 FREE Arduino Crash Course 👇👇 <br /><a rel="nofollow" target="_blank" href="https://bit.ly/get_Arduino_skills">https://bit.ly/get_Arduino_skills</a><br /><br />***Want to have some fun programming your own electronics?***<br /><a rel="nofollow" target="_blank" href="https://bit.ly/3OU3XDt">https://bit.ly/3OU3XDt</a><br /><br />***Get the code, transcript, challenges, etc for this lesson on our website***<br /><a rel="nofollow" target="_blank" href="https://bit.ly/3zWxN5X">https://bit.ly/3zWxN5X</a><br /><br /><br />***We designed this circuit board for beginners!***<br />Kit-On-A-Shield: <a rel="nofollow" target="_blank" href="https://amzn.to/3lfWClU">https://amzn.to/3lfWClU</a> <br /><br /><br />FOLLOW US ELSEWHERE<br />--------------------------------------------------- <br />Facebook: <a rel="nofollow" target="_blank" href="https://www.facebook.com/ProgrammingElectronicsAcademy/">https://www.facebook.com/ProgrammingElectronicsAcademy/</a><br />Twitter: <a rel="nofollow" target="_blank" href="https://twitter.com/ProgElecAcademy">https://twitter.com/ProgElecAcademy</a> <br />Website: <a rel="nofollow" target="_blank" href="https://www.programmingelectronics.com/">https://www.programmingelectronics.com/</a> <br />________________________________<br />Arduino is a great tool for controlling electronic stuff like sensors and motors. But if you wanna build logic into your Arduino program, then you need to understand how to use control structures in your code. In this lesson, we are gonna go rapid fire over several super useful control structures, probably the most important ones. By the end of this lesson, you&#x27;re gonna have an understanding of how they work and how to use them. Let&#x27;s go.<br /><br />Now this video is part of a series and where we left off was talking about variables. So if you haven&#x27;t already, I highly recommend after you watch this video, going back and watching the previous lessons. So far, we&#x27;ve talked about how every Arduino program is laid out, then we talked about using variables we&#x27;ve gone over a little variable example. We sprinkled in a couple of these most important Arduino specific functions, namely pinMode and analogWrite. But now we&#x27;re gonna start talking about these control structures. What is a control structure? A control structure allows you to adjust the flow of your code. If we go to the Arduino Reference page and we go to Structure, when I&#x27;m talking about control structures, I&#x27;m talking about these right here. So we have an if statement, fors, else, whiles, switch cases. These are the control structures that are going to allow you to have your code do different things depending on different circumstances. So let&#x27;s go back to that code and we&#x27;ll see we have this if statement, so this is some control code and notice it&#x27;s followed by an opening and a closing parenthesis and inside this is called our condition. So if statements have a condition. If the condition evaluates to true, then the code inside the curly braces gets run. If the condition evaluates to false, then all the code in here just gets skipped over. So you only do the stuff inside the curly braces of an if statement if this is true. Now you might be looking at this and being like, &quot;Wait, what is going on here?&quot; Well, we&#x27;ve got two things going on. So this right here is actually an or symbol. So this condition is saying if the brightness variable is less than or equal to zero, or if the brightness variable is greater than or equal to 255, then do something. So, well, why don&#x27;t we just evaluate? Let&#x27;s pretend we&#x27;re the Arduino and let&#x27;s evaluate this. So what did we say? We said brightness was five. So if brightness is five, is five less than or equal to zero? Nope, it&#x27;s not. Is five greater than or equal to 255? Nope, it&#x27;s not. So that means we&#x27;re just gonna skip over this line of code right here, the first time through the loop. So we&#x27;ve controlled our code flow, because we haven&#x27;t used this based on a condition. So then we get to this next line of code and it says delay 30. Here&#x27;s another one of those super important Arduino functions that you&#x27;ll learn to love and hate. It&#x27;s called delay and what it does is it stops the program in its tracks. No other code will run for the amount of time you put in here and this time is in milliseconds. So for 30 milliseconds, we&#x27;re gonna say, &quot;Stop. Don&#x27;t do anything, Arduino board.&quot; And when we say, &quot;Stop, don&#x27;t do anything,&quot; what we&#x27;re saying is, &quot;Don&#x27;t execute any more code,&quot; because what we did up here on line 13, when we PWM-ed pin nine to a value of zero, that means the LED was off, there&#x27;s no brightness there and we&#x27;re just gonna hold that position. So delay is like, &quot;Hold it, hold it. Okay, go.&quot; That&#x27;s what&#x27;s going on here. So after the delay, we get to this final curly brace. Here&#x27;s the end of this loop function and what do we do? We start back up at the top. So we&#x27;re back at the top. We run into our friendly function, analogWrite, again, using the PWM feature of the microcontroller and what is brightness this time? Well, if you recall last time through, we changed brightness to five. <br /><br />CONTINUED...<br /><a rel="nofollow" target="_blank" href="https://bit.ly/3zWxN5X">https://bit.ly/3zWxN5X</a><br /><br /><br /><br />***About Us:***<br />This Arduino lesson was created by Programming Electronics Academy.  We are an online education company who seeks to help people learn about electronics and programming through the ubiquitous Arduino development board.<br /><br />***We have no affiliation whatsoever with Arduino LLC, other than we think they are cool.***</div>
+                        <hr/>
+                    </div>
+                </div>
+                <div class="position-sticky fixed-top d-md-block d-none">
+                    <div align="center" class="py-2">
+
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-md-4">
+            <div class="mb-4">
+                <div class="resp-container py-3" id="sidebar_300"></div>
+            </div>
+							<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/hnum-inediiy-aeyngkanepnthhaar-t-ngthmaakhnaadniielyehr.html">🇮🇳หนุ่มอินเดีย แย่งกันเป็นทหาร ต้องทำขนาดนี้เลยเหรอ? </a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/the-last-anunnaki-king-a-13-000-year-old-cataclysm-that-erased-history.html">The Last Anunnaki KING: A 13,000-Year-Old Cataclysm That Erased History</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/yingaiklthuengphnmepy-dtiklaaohm-sngaihthb-aichngaancchrwddti-1gaelad11aeph.html">ยิงไกลถึงพนมเปญ! DTiกลาโหม ส่งให้ทบ.ใช้งานจรวดDTi-1GและD11Aเผยอาวุธได้Combat Provenสมรภูมิเขมร เพียบ</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/kupili-frukty-i-koe-kakie-produkty-nashi-pokupki-gotovliu-na-uzhin-beshbarm.html">Купили фрукты  и кое какие продукты. Наши покупки. Готовлю на ужин Бешбармак. </a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/absurdnye-pytki-radi-nauki-neetichnye-eksperimenty-8.html">Абсурдные ПЫТКИ ради науки [Неэтичные Эксперименты#8]</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/dwn-khmaasanglaasud-phyphkhnekhaabangek-r-hlangekhmryingk-n-thubotakhaaw-12.html">ด่วน! คำสั่งล่าสุดอพยพคนเข้าบังเกอร์ หลังเขมรยิงก่อน | ทุบโต๊ะข่าว | 12/11/68</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/polgoda-remonta-za-30-minut-sdelal-iz-staroi-pristroiki-stil-nuiu-kukhniu-z.html">ПОЛГОДА РЕМОНТА ЗА 30 МИНУТ -  СДЕЛАЛ ИЗ СТАРОЙ ПРИСТРОЙКИ СТИЛЬНУЮ КУХНЮ 🔥 #жизнь #ремонт #стройка</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/i-built-a-handmade-bar-stool-it-turned-out-insanely-comfortable-i-m-obsesse.html">I Built a Handmade Bar Stool — It Turned Out INSANELY Comfortable (I’m Obsessed)</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/make-a-perfect-sphere-woodturning-jig.html">Make a Perfect Sphere Woodturning Jig</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/ssha-mogut-gotovit-novuiu-konfiskatsiiu-zolota-blackrock-skryvaet-kliuchevy.html">США могут готовить новую конфискацию золота — BlackRock скрывает ключевые данные!</a>
+                    </div>
+                    
+            </div>
+    </div>
+    </div>
+    <footer class="mt-auto bg-white pt-4">
+        <div class="container-fluid text-center text-md-left">
+            <div class="row">
+                <div class="col-md-6 mt-md-0 mt-3">
+                    <h5 class="text-uppercase">AsudoKLO Network</h5>
+                </div>
+                <hr class="clearfix w-100 d-md-none pb-3">
+                <div class="col-md-3 mb-md-0 mb-3">
+                    <h5>Privacy & Terms</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="">DMCA</a></li>
+                        <li><a href="">Privacy</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3 mb-md-0 mb-3">
+                    <h5>Links</h5>
+                    <ul class="list-unstyled">
+
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="text-center py-3"> © Copyright : BSD</div>
+    </footer>
+    <script async="" src="https://asudoklo.github.io/js/app.js"></script>
+    <script type="text/javascript" src="https://responsivethemesstatic.github.io/static/wp.js"></script>
+    <script type="text/javascript">
+        if(!Histats_variables){var Histats_variables=[];}
+        Histats_variables.push("tags","https://asudoklo.github.io?ttt");
+        var _Hasync= _Hasync|| [];
+        _Hasync.push(['Histats.start', '1,4360507,4,0,0,0,00000000']);
+        _Hasync.push(['Histats.fasi', '1']);
+        _Hasync.push(['Histats.track_hits', '']);
+        (function() {
+        var hs = document.createElement('script'); hs.type = 'text/javascript'; hs.async = true;
+        hs.src = ('//s10.histats.com/js15_as.js');
+        (document.getElementsByTagName('head')[0] || document.getElementsByTagName('body')[0]).appendChild(hs);
+        })();
+    </script>
+</body>
+</html>

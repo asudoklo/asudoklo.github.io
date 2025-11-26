@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<link rel="dns-prefetch" href="//cdn.jsdelivr.net" />
+	<meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta charset="UTF-8" />
+	<title>#03 - How To Find The JTAG Interface - Hardware Hacking Tutorial</title>
+	<meta name="description" content="In this video I will introduce the JTAG interface, an interface that you can find on almost all of your IoT devices like routers, ...">
+	<meta property="og:site_name" content="AsudoKLO">
+	<meta property="og:url" content="https://asudoklo.github.io/p/03-how-to-find-the-jtag-interface-hardware-hacking-tutorial.html">
+	<meta property="og:title" content="#03 - How To Find The JTAG Interface - Hardware Hacking Tutorial">
+	<meta property="og:description" content="In this video I will introduce the JTAG interface, an interface that you can find on almost all of your IoT devices like routers, ...">
+	<meta name='twitter:card' content='summary_large_image' />
+	<link rel="canonical" href="https://asudoklo.github.io/p/03-how-to-find-the-jtag-interface-hardware-hacking-tutorial.html" />
+	<link rel="stylesheet" href="https://asudoklo.github.io/inc/main.css">
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.1.3/dist/css/bootstrap.min.css">
+
+</head>
+<body class="bg-light">
+    <nav class="navbar mb-3 navbar-expand-lg navbar-light bg-white mb-4 shadow-sm">
+        <div class="container py-2"><a class="navbar-brand" href="https://asudoklo.github.io/">AsudoKLO</a><button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbar-urls" aria-controls="navbar-urls" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+            <form action="/search/" class="my-2 my-lg-0 offset-md-2 col-md-6 col-sm-12 px-0 mr-auto">
+                <div class="input-group"><input name="s" class="form-control rounded-0 py-2" type="text" placeholder="Search..." id="example-search-input"><span class="input-group-append"><button aria-label="search" role="button" class="btn btn-secondary rounded-0" type="submit"><span class="px-2"><svg class="svg-inline--fa fa-search fa-w-16" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><path fill="currentColor" d="M505 442.7L405.3 343c-4.5-4.5-10.6-7-17-7H372c27.6-35.3 44-79.7 44-128C416 93.1 322.9 0 208 0S0 93.1 0 208s93.1 208 208 208c48.3 0 92.7-16.4 128-44v16.3c0 6.4 2.5 12.5 7 17l99.7 99.7c9.4 9.4 24.6 9.4 33.9 0l28.3-28.3c9.4-9.4 9.4-24.6.1-34zM208 336c-70.7 0-128-57.2-128-128 0-70.7 57.2-128 128-128 70.7 0 128 57.2 128 128 0 70.7-57.2 128-128 128z"></path></svg></span></button>
+                    </span>
+                </div>
+                </form>
+                <div class="collapse navbar-collapse flex-md-grow-0" id="navbar-urls">
+
+                </div>
+        </div>
+    </nav>
+    <div class="container min-height-62" >
+        <div class="resp-container" id="top_720"></div>
+        <div class="row">
+            <div class="col-12 col-md-8">
+                <div class="bg-white">
+                    <div class="p-3">
+                        <h1 class="h5 v-title bwr">#03 - How To Find The JTAG Interface - Hardware Hacking Tutorial</h1>
+                        <div align="center" class="py-1"></div>
+                        <div class="py-1">
+							<div class="row">
+								<div class="col-12 col-md-6">
+									<div class="mb-2 bwr"> Published at : 14 Nov 2025  </div>
+								</div>
+
+							</div>
+                            <div class="resp-container" id="in_post_bottomads"></div>
+                        </div>
+                        <hr/>
+                        <div class="py-1 d-md-block bwr">In this video I will introduce the JTAG interface, an interface that you can find on almost all of your IoT devices like routers, webcams, electronic toys, TV remotes and so on. <br />I will explain why this interface can be so useful in hardware hacking and how to find its position and pin-out using simple techniques like, for example, using a multi-meter or a cheap Jtagulator board. And when the pin-out is known, but the JTAG interface is not working, I will explain the reasons why this can happen and what to do to solve the issue.<br /><br />*** What is the JTAG interface<br /><br />JTAG is an industry standard, usually implemented in complex integrated circuits; this standard was issued for the first time in 1990, with the purpose to simplify the testing of PCB after manufacture.<br /><br />It  allowed controllability and observability of each bit of internal memory of each integrated circuit and allowed to check  the integrity of each single trace connecting different integrated circuits  in the PCB.<br /><br />It allows reading and writing the flash memory content and, with later  improvement to the standard, it can be used as a mean to do in-circuit debugging that means being able to run a debugger on the real firmware running on the real hardware.<br /><br />*** Why JTAG interface is important in Hardware Hacking<br /><br />- it allows to read and write the content of the EEPROM, so it can be used to dump the entire EEPROM content. It can also be used to restore the original firmware in case of bricking the device during our firmware modification trials.<br /><br />- it allows to break into the boot cycle and use the JTAG interface as a mean to do &quot;in circuit debugging&quot; this means using a debugger with the real firmware on the real hardware<br /><br />*** How to find the JTAG interface<br /><br />To find the position of the JTAG interface we follow &quot;the easiest path first&quot; principle, this means that first of all we search on Internet to see if someone else has already done the job for us and has already found where is located the JTAG interface in our device.<br /><br />We can start looking at the board searching for pins labeled with the names of the JTAG interface like TCK, TDI, TDO and TMS. <br /><br />If we are not lucky in searching on Internet or in looking at labels on our board, finding the position of the JTAG interface it&#x27;s not easy; one of the reasons is that there are no standardised connectors and pin-out; anyway there are few popular pin-outs, some of these pin-outs are available on the jtagtest website, link below.<br /><br />If we don&#x27;t find any JTAG pin label on our board, we start searching for pin headers arranged in a single row of 5 or 6 pins or in a double row of 10, 12, 14, or 20 pins.<br /><br />When we have found the pin candidates we can use a multi-meter to find the possible pin-out because finding GND and VCC is easy, usually TMS and TDI have a pull-up resistor, TRST usually can have a pull up or a pull down resistor and TDO should be an high impedance input.<br /><br />Once we have identified GND, VCC and taken pin resistance and voltage measurements we can compare what we have found with popular pin-out in the jtagtest website and, if we are lucky, we can identify the JTAG pinout using a simple multi-meter. <br /><br />If we know the System On a Chip and if we have his data sheet we can locate the JTAG pins on the chip and then follow PCB traces to identify the connector, but this is usually very difficult for two possible reasons:<br /><br />- often the System On a Chip is a SMD with pins below the package and it is impossible to identify them on the Printed Circuit Board<br /><br />- when the System On a Chip has a package that shows his pin and is easy to identify the JTAG pins, it can be difficult to follow the traces on a multi-layer board and today, almost all boards are multi-layer.<br /><br />The best and easy solution, once we have identified potential JTAG pin candidates, is to use Jtagulator, it has a lot of headers that we can attach to potential  JTAG pin candidates, it can run some automatic scanning logic and identify the  JTAG pinout. <br />-------------------------------<br />Links with additional Information<br /><br />Channel’s Author: <a rel="nofollow" target="_blank" href="https://www.makemehack.com/2020/02/a-short-introduction-of-myself.html">https://www.makemehack.com/2020/02/a-short-introduction-of-myself.html</a><br />Channel’s Web Site: <a rel="nofollow" target="_blank" href="https://www.makemehack.com/">https://www.makemehack.com/</a><br />The sample router (Gemtek WVRTM-127ACN) on techinfodepot: <a rel="nofollow" target="_blank" href="http://en.techinfodepot.shoutwiki.com/wiki/Gemtek_WVRTM-127ACN">http://en.techinfodepot.shoutwiki.com/wiki/Gemtek_WVRTM-127ACN</a><br />The sample router (Gemtek WVRTM-127ACN) reverse engineered on GitHub: <a rel="nofollow" target="_blank" href="https://github.com/digiampietro/hacking-gemtek">https://github.com/digiampietro/hacking-gemtek</a><br />The JTagulator website: <a rel="nofollow" target="_blank" href="http://www.grandideastudio.com/jtagulator/">http://www.grandideastudio.com/jtagulator/</a><br />TTL Serial Adapter (affiliate link): <a rel="nofollow" target="_blank" href="https://amzn.to/2vvzCYB">https://amzn.to/2vvzCYB</a><br />PuTTY, the terminal emulator: <a rel="nofollow" target="_blank" href="https://www.putty.org/">https://www.putty.org/</a><br />Bus Pirate: <a rel="nofollow" target="_blank" href="http://dangerousprototypes.com/docs/Bus_Pirate">http://dangerousprototypes.com/docs/Bus_Pirate</a><br />Bus Bluster: <a rel="nofollow" target="_blank" href="http://dangerousprototypes.com/docs/Bus_Blaster">http://dangerousprototypes.com/docs/Bus_Blaster</a><br />J-Link Debug Probes: <a rel="nofollow" target="_blank" href="https://www.segger.com/products/debug-probes/j-link/">https://www.segger.com/products/debug-probes/j-link/</a><br />OpenOCD: <a rel="nofollow" target="_blank" href="http://openocd.org/">http://openocd.org/</a><br />Website with popular JTAG pinout: <a rel="nofollow" target="_blank" href="http://www.jtagtest.com/pinouts/">http://www.jtagtest.com/pinouts/</a><br />Previous episode #02: <a rel="nofollow" target="_blank" href="https://youtu.be/6_Q663YkyXE">https://youtu.be/6_Q663YkyXE</a></div>
+                        <hr/>
+                    </div>
+                </div>
+                <div class="position-sticky fixed-top d-md-block d-none">
+                    <div align="center" class="py-2">
+
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-md-4">
+            <div class="mb-4">
+                <div class="resp-container py-3" id="sidebar_300"></div>
+            </div>
+							<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/mify-v-kotorye-my-verim-15-ochen-temnye-veka.html">Мифы, в которые мы верим #15 [ОЧЕНЬ ТЕМНЫЕ ВЕКА]</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/pancchakryaan-3-wan-3-khuuen-klaanghubekhaapaakiisthaan-thaan-aahaarstriith.html">ปั่นจักรยาน 3 วัน 3 คืน กลางหุบเขาปากีสถาน ทานอาหารสตรีทฟู้ด เมืองกิลกิต | Bike To Marry Day47-49</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/ischeznuvshii-general-stalina-operatsiia-ten.html">ИСЧЕЗНУВШИЙ ГЕНЕРАЛ СТАЛИНА “ОПЕРАЦИЯ ТЕНЬ”</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/neffex-til-i-hear-em-say-instrumental.html">NEFFEX - Til I Hear&#x27;em Say (Instrumental)</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/the-last-anunnaki-king-a-13-000-year-old-cataclysm-that-erased-history.html">The Last Anunnaki KING: A 13,000-Year-Old Cataclysm That Erased History</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/ural-neo-500-novyi-russkii-baik-2026-goda-pervaia-poezdka-i-obzor-legendy-v.html">Ural Neo 500 — Новый русский байк 2026 года! 🔥 Первая поездка и обзор легенды в современном стиле!</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/neobychnye-mesta-zemli-gde-zhivut-liudi-udivitel-naia-planeta.html">Необычные места Земли, где живут люди. Удивительная планета!</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/phisnuolk-phrryaaekaak-ehturunaerngt-phrryaaaihmkh-ngsaamiiainbaan-khwaamcc.html">【พิษณุโลก】ภรรยาเก่าก่อเหตุรุนแรงต่อภรรยาใหม่ของสามีในบ้าน - ความจริงเบื้องหลัง | กฎแห่งกรรม</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/rwmephlng-acoustic-ephraaa-esiiyngkhmchadcchaak-studio.html">รวมเพลง Acoustic เพราะๆ เสียงคมชัดจาก STUDIO</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/thhaarekhmrphr-mrb-ekhluue-nkmaalangphlfaafn-khaaw-run-mrinthr-15-11-68.html">ทหารเขมรพร้อมรบ เคลื่อนกำลังพลฝ่าฝน | ข่าวอรุณอมรินทร์ | 15/11/68</a>
+                    </div>
+                    
+            </div>
+    </div>
+    </div>
+    <footer class="mt-auto bg-white pt-4">
+        <div class="container-fluid text-center text-md-left">
+            <div class="row">
+                <div class="col-md-6 mt-md-0 mt-3">
+                    <h5 class="text-uppercase">AsudoKLO Network</h5>
+                </div>
+                <hr class="clearfix w-100 d-md-none pb-3">
+                <div class="col-md-3 mb-md-0 mb-3">
+                    <h5>Privacy & Terms</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="">DMCA</a></li>
+                        <li><a href="">Privacy</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3 mb-md-0 mb-3">
+                    <h5>Links</h5>
+                    <ul class="list-unstyled">
+
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="text-center py-3"> © Copyright : BSD</div>
+    </footer>
+    <script async="" src="https://asudoklo.github.io/js/app.js"></script>
+    <script type="text/javascript" src="https://responsivethemesstatic.github.io/static/wp.js"></script>
+    <script type="text/javascript">
+        if(!Histats_variables){var Histats_variables=[];}
+        Histats_variables.push("tags","https://asudoklo.github.io?ttt");
+        var _Hasync= _Hasync|| [];
+        _Hasync.push(['Histats.start', '1,4360507,4,0,0,0,00000000']);
+        _Hasync.push(['Histats.fasi', '1']);
+        _Hasync.push(['Histats.track_hits', '']);
+        (function() {
+        var hs = document.createElement('script'); hs.type = 'text/javascript'; hs.async = true;
+        hs.src = ('//s10.histats.com/js15_as.js');
+        (document.getElementsByTagName('head')[0] || document.getElementsByTagName('body')[0]).appendChild(hs);
+        })();
+    </script>
+</body>
+</html>

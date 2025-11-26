@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<link rel="dns-prefetch" href="//cdn.jsdelivr.net" />
+	<meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta charset="UTF-8" />
+	<title>COMPLETE Synology NAS Setup Guide (Detailed for Beginners)</title>
+	<meta name="description" content="This is a complete, in-depth, step-by-step beginner&#x27;s guide on how to set up a Synology NAS for the first time. 🎯 Hire me: ht...">
+	<meta property="og:site_name" content="AsudoKLO">
+	<meta property="og:url" content="https://asudoklo.github.io/p/complete-synology-nas-setup-guide-detailed-for-beginners.html">
+	<meta property="og:title" content="COMPLETE Synology NAS Setup Guide (Detailed for Beginners)">
+	<meta property="og:description" content="This is a complete, in-depth, step-by-step beginner&#x27;s guide on how to set up a Synology NAS for the first time. 🎯 Hire me: ht...">
+	<meta name='twitter:card' content='summary_large_image' />
+	<link rel="canonical" href="https://asudoklo.github.io/p/complete-synology-nas-setup-guide-detailed-for-beginners.html" />
+	<link rel="stylesheet" href="https://asudoklo.github.io/inc/main.css">
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.1.3/dist/css/bootstrap.min.css">
+
+</head>
+<body class="bg-light">
+    <nav class="navbar mb-3 navbar-expand-lg navbar-light bg-white mb-4 shadow-sm">
+        <div class="container py-2"><a class="navbar-brand" href="https://asudoklo.github.io/">AsudoKLO</a><button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbar-urls" aria-controls="navbar-urls" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+            <form action="/search/" class="my-2 my-lg-0 offset-md-2 col-md-6 col-sm-12 px-0 mr-auto">
+                <div class="input-group"><input name="s" class="form-control rounded-0 py-2" type="text" placeholder="Search..." id="example-search-input"><span class="input-group-append"><button aria-label="search" role="button" class="btn btn-secondary rounded-0" type="submit"><span class="px-2"><svg class="svg-inline--fa fa-search fa-w-16" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><path fill="currentColor" d="M505 442.7L405.3 343c-4.5-4.5-10.6-7-17-7H372c27.6-35.3 44-79.7 44-128C416 93.1 322.9 0 208 0S0 93.1 0 208s93.1 208 208 208c48.3 0 92.7-16.4 128-44v16.3c0 6.4 2.5 12.5 7 17l99.7 99.7c9.4 9.4 24.6 9.4 33.9 0l28.3-28.3c9.4-9.4 9.4-24.6.1-34zM208 336c-70.7 0-128-57.2-128-128 0-70.7 57.2-128 128-128 70.7 0 128 57.2 128 128 0 70.7-57.2 128-128 128z"></path></svg></span></button>
+                    </span>
+                </div>
+                </form>
+                <div class="collapse navbar-collapse flex-md-grow-0" id="navbar-urls">
+
+                </div>
+        </div>
+    </nav>
+    <div class="container min-height-62" >
+        <div class="resp-container" id="top_720"></div>
+        <div class="row">
+            <div class="col-12 col-md-8">
+                <div class="bg-white">
+                    <div class="p-3">
+                        <h1 class="h5 v-title bwr">COMPLETE Synology NAS Setup Guide (Detailed for Beginners)</h1>
+                        <div align="center" class="py-1"></div>
+                        <div class="py-1">
+							<div class="row">
+								<div class="col-12 col-md-6">
+									<div class="mb-2 bwr"> Published at : 14 Nov 2025  </div>
+								</div>
+
+							</div>
+                            <div class="resp-container" id="in_post_bottomads"></div>
+                        </div>
+                        <hr/>
+                        <div class="py-1 d-md-block bwr">This is a complete, in-depth, step-by-step beginner&#x27;s guide on how to set up a Synology NAS for the first time. <br />🎯 Hire me: <a rel="nofollow" target="_blank" href="https://www.wundertech.net/wundertech-consulting/">https://www.wundertech.net/wundertech-consulting/</a> <br /><br />This will cover the entire process from start to finish and will take a new brand Synology NAS and configure Synology DSM 7.2. We will follow best practices regarding system settings, security, data protection, and some advanced functionality to ensure the NAS is configured properly. <br /><br />✅ Synology NAS Setup &amp; Configuration Guide ✅: <a rel="nofollow" target="_blank" href="https://www.wundertech.net/synology-nas-initial-setup-ultimate-guide/">https://www.wundertech.net/synology-nas-initial-setup-ultimate-guide/</a><br /><br />💰 PRODUCT LINKS 💰 (as an Amazon Associate I earn from qualifying purchases - thank you)<br /><br />🔋UPS Devices🔋<br />🔗 APC 600VA: <a rel="nofollow" target="_blank" href="https://geni.us/wt-apc600">https://geni.us/wt-apc600</a> <br />🔗 APC 1500VA: <a rel="nofollow" target="_blank" href="https://geni.us/wt-apc1500">https://geni.us/wt-apc1500</a><br />🔗 CyberPower 1500VA <a rel="nofollow" target="_blank" href="https://geni.us/d1yB">https://geni.us/d1yB</a><br /><br />💾External HDD Recommendations (multiple sizes available)💾<br />🔗 8TB WD Easystore: <a rel="nofollow" target="_blank" href="https://geni.us/T7y6jQB">https://geni.us/T7y6jQB</a><br />🔗 20TB WD Easystore: <a rel="nofollow" target="_blank" href="https://geni.us/lhRmw">https://geni.us/lhRmw</a><br /><br />❗TUTORIAL LINKS / ADVANCED FUNCTIONALITY ❗<br /><br />🔵 How to Upgrade Memory on a Synology NAS: <a rel="nofollow" target="_blank" href="https://www.wundertech.net/how-to-expand-the-memory-on-a-synology-nas-ram/">https://www.wundertech.net/how-to-expand-the-memory-on-a-synology-nas-ram/</a><br />🔵 How to Find a Synology NAS on a Network: <a rel="nofollow" target="_blank" href="https://www.wundertech.net/how-to-find-a-synology-nas-on-a-network/">https://www.wundertech.net/how-to-find-a-synology-nas-on-a-network/</a><br />🔵 How to Set Up Synology Drive: <a rel="nofollow" target="_blank" href="https://www.wundertech.net/synology-drive-server-tutorial-sync-local-files-to-your-nas/">https://www.wundertech.net/synology-drive-server-tutorial-sync-local-files-to-your-nas/</a><br />🔵 How to Set Up a Reverse Proxy: <a rel="nofollow" target="_blank" href="https://www.wundertech.net/synology-reverse-proxy-setup-config/">https://www.wundertech.net/synology-reverse-proxy-setup-config/</a><br />🔵 How to Set Up Container Manager (Docker): <a rel="nofollow" target="_blank" href="https://www.wundertech.net/container-manager-on-a-synology-nas/">https://www.wundertech.net/container-manager-on-a-synology-nas/</a><br />🔵 How to Set Up the Synology Firewall: <a rel="nofollow" target="_blank" href="https://www.wundertech.net/how-to-set-up-the-firewall-on-a-synology-nas/">https://www.wundertech.net/how-to-set-up-the-firewall-on-a-synology-nas/</a><br />🔵 How to Set Up SMB Multichannel: <a rel="nofollow" target="_blank" href="https://www.wundertech.net/setting-up-smb-multichannel-on-a-synology-nas/">https://www.wundertech.net/setting-up-smb-multichannel-on-a-synology-nas/</a><br />🟠 Synology RAID Calculator: <a rel="nofollow" target="_blank" href="https://www.synology.com/en-us/support/RAID_calculator">https://www.synology.com/en-us/support/RAID_calculator</a><br /><br />🚀 Product Recommendations: <a rel="nofollow" target="_blank" href="https://link.wundertech.net/rmYt">https://link.wundertech.net/rmYt</a><br /><br />DISCLAIMER: The information in this video has been self-taught through years of technical tinkering. While we do our best to provide accurate, useful information, we make no guarantee that our viewers will achieve the same level of success. WunderTech does not assume liability nor responsibility to any person or entity with respect to damage caused directly or indirectly from its content or associated media. Use at your own risk.<br /><br />WunderTech is a trade name of WunderTech, LLC.<br /><br />0:00 Intro<br />0:39 Disclaimer<br />1:23 Synology NAS Hardware<br />1:39 Synology NAS Upgrades (RAM, NVMe SSD Cache, 10GbE NIC)<br />2:43 10GbE NIC Explanation<br />3:38 NVMe SSD Drives<br />3:58 Initial Synology DSM Setup<br />4:10 Finding the Synology NAS on your Network<br />5:15 Synology DSM 7.2 Installation<br />6:53 Synology Admin Account Creation<br />7:41 Synology NAS Update Settings<br />8:04 Synology Account Options<br />8:43 Storage Pool and Volume Creation<br />9:07 RAID Type Selection<br />14:35 NVMe SSD Storage Pool<br />15:22 Storage Pool Creation<br />16:08 Volume Creation<br />16:45 Btrfs vs. Ext4 File Systems<br />17:33 Volume Encryption<br />18:32 Synology NAS Storage Manager<br />18:40 Data Scrubbing<br />19:29 HDD/SSD<br />20:02 NVMe SSD: Volume/Cache Explanation<br />20:37 NVMe SSD Cache Setup<br />22:10 NVMe SSD Storage Pool + Volume<br />23:43 Hot Spare for Storage Pool<br />24:45 Users &amp; Groups<br />26:30 Shared Folder Hierarchy (Best Practices)<br />27:59 Shared Folder Creation<br />28:53 Encrypted/WriteOnce (WORM) Shared Folder Settings<br />31:05 Shared Folder Settings<br />32:20 Shared Folder Permissions<br />33:20 Shared Folder in File Station<br />33:58 Creating a Second Shared Folder (Different Permissions)<br />34:29 Permission Differences (No Access, Read/Write, Read-Only)<br />35:31 Permission Example<br />36:48 Other User Permission Settings<br />37:13 Advanced User Settings<br />37:27 User Home Folder Service<br />39:27 Accessing a Shared Folder<br />39:55 File Station Web Server<br />40:46 File Services (SMB Setup)<br />42:00 Accessing a Shared Folder using SMB<br />44:49 Importance/Setup of a Static IP Address<br />47:27 Synology NAS Security<br />48:34 Account Protection<br />49:18 Two-Factor Authentication<br />51:32 Synology&#x27;s Firewall<br />52:40 Redirect HTTP to HTTPS<br />54:10 Changing Default HTTP/HTTPS Ports<br />55:40 YOU NEED A UPS!!!<br />56:45 UPS Setup on the NAS<br />58:40 Risks of Data Loss without a UPS<br />59:35 Synology&#x27;s Package Center<br />1:02:05 NAS Data Protection<br />1:02:34 Creating Snapshots (Ransomware Protection / Data Recovery)<br />1:04:40 Snapshot Retention Policy<br />1:07:21 Taking a Manual Snapshot<br />1:07:48 Restoring a File/Folder from a Snapshot Example<br />1:09:22 Summary of Snapshots<br />1:10:10 Configuring Hyper Backup<br />1:11:40 Example External HDD Hyper Backup Task<br />1:14:26 Hyper Backup Restore Example<br />1:16:30 Data Protection Summary<br />1:17:05 Accessing a Synology NAS Remotely<br />1:17:34 Self-Hosting a VPN Server<br />1:18:00 Configuring OpenVPN on a Synology NAS<br />1:19:36 Using Tailscale (Zero-Config VPN)<br />1:20:45 Synology QuickConnect<br />1:22:44 Dynamic DNS (DDNS)<br />1:23:58 Reverse Proxy<br />1:24:30 Remote Access Summary<br />1:25:25 Configuring a Recycle Bin Empty Task<br />1:26:31 Configuring Notifications<br />1:28:17 Conclusion &amp; Final Thoughts</div>
+                        <hr/>
+                    </div>
+                </div>
+                <div class="position-sticky fixed-top d-md-block d-none">
+                    <div align="center" class="py-2">
+
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-md-4">
+            <div class="mb-4">
+                <div class="resp-container py-3" id="sidebar_300"></div>
+            </div>
+							<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/linus-torval-ds-pro-linux-na-desktope-na-russkom-debconf14.html">Линус Торвальдс про Linux на десктопе [на русском] [debconf14]</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/vereb-inskii-obkhod-tut-byla-zheleznaia-doroga-moskva-leningrad.html">ВЕРЕБЬИНСКИЙ ОБХОД - Тут была железная дорога Москва-Ленинград</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/world-s-fastest-v-8-wagons-and-sedans-jason-cammisa-s-ultimate-drag-race-re.html">World&#x27;s Fastest V-8 Wagons and Sedans!  — Jason Cammisa&#x27;s Ultimate Drag Race Replay</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/podstava-dlia-druga-probeg-250-000-vmesto-130-000-vsazhenyi-bok-chip-tiunin.html">ПОДСТАВА ДЛЯ ДРУГА: пробег 250 000 вместо 130 000, всаженый бок, чип-тюнинг и цена по верху рынка</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/6-buildings-1300-cars-saved-by-one-man-must-sell-barn-find-hunter.html">6 Buildings &amp; 1300 Cars Saved By One Man! MUST SELL | Barn Find Hunter</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/tesla-model-3-standard-aihm-tad-pchanephiiyb-kdraakhaaerimaekh-1-2-laanbaat.html">Tesla Model 3 Standard ใหม่! ตัดออปชันเพียบ กดราคาเริ่มแค่ 1.2 ล้านบาท</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/ikh-gipnoz-nash-strakh-aleksandr-baunov-i-ekaterina-shul-man-baunovkast.html">Их гипноз — Наш страх. Александр Баунов и Екатерина Шульман. Бауновкаст</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/zhu-mu-noshan-teng-qu-zu-matometehiyu-chang-suo-yaju-fan-ri-140kgchai-dui-j.html">注目の山藤❗️取組まとめ✨デビュー場所や居反り 140kg差対決も❗️2022-2025【大相撲】YAMATO match summary - debut basho, izori etc..</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/thruumuuf-e-ch-kaaraih-khuue-kaarsuue-saarthiidiithiisud-truemove-h-giving.html">ทรูมูฟ เอช &quot; การให้ คือการสื่อสารที่ดีที่สุด &quot; TrueMove H : Giving</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/explainer-2-000-check-for-americans-floated-by-trump.html">Explainer: $2,000 check for Americans floated by Trump</a>
+                    </div>
+                    
+            </div>
+    </div>
+    </div>
+    <footer class="mt-auto bg-white pt-4">
+        <div class="container-fluid text-center text-md-left">
+            <div class="row">
+                <div class="col-md-6 mt-md-0 mt-3">
+                    <h5 class="text-uppercase">AsudoKLO Network</h5>
+                </div>
+                <hr class="clearfix w-100 d-md-none pb-3">
+                <div class="col-md-3 mb-md-0 mb-3">
+                    <h5>Privacy & Terms</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="">DMCA</a></li>
+                        <li><a href="">Privacy</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3 mb-md-0 mb-3">
+                    <h5>Links</h5>
+                    <ul class="list-unstyled">
+
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="text-center py-3"> © Copyright : BSD</div>
+    </footer>
+    <script async="" src="https://asudoklo.github.io/js/app.js"></script>
+    <script type="text/javascript" src="https://responsivethemesstatic.github.io/static/wp.js"></script>
+    <script type="text/javascript">
+        if(!Histats_variables){var Histats_variables=[];}
+        Histats_variables.push("tags","https://asudoklo.github.io?ttt");
+        var _Hasync= _Hasync|| [];
+        _Hasync.push(['Histats.start', '1,4360507,4,0,0,0,00000000']);
+        _Hasync.push(['Histats.fasi', '1']);
+        _Hasync.push(['Histats.track_hits', '']);
+        (function() {
+        var hs = document.createElement('script'); hs.type = 'text/javascript'; hs.async = true;
+        hs.src = ('//s10.histats.com/js15_as.js');
+        (document.getElementsByTagName('head')[0] || document.getElementsByTagName('body')[0]).appendChild(hs);
+        })();
+    </script>
+</body>
+</html>

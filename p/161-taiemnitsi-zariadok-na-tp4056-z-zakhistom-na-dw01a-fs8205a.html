@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<link rel="dns-prefetch" href="//cdn.jsdelivr.net" />
+	<meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta charset="UTF-8" />
+	<title>#161. Таємниці зарядок на TP4056 з захистом на DW01A + FS8205A</title>
+	<meta name="description" content="В цьому відео короткий огляд &quot;народних&quot; модулів заряду Li-Ion 1S акумуляторів. Конкретно мова йтиме про модулі зібрані н...">
+	<meta property="og:site_name" content="AsudoKLO">
+	<meta property="og:url" content="https://asudoklo.github.io/p/161-taiemnitsi-zariadok-na-tp4056-z-zakhistom-na-dw01a-fs8205a.html">
+	<meta property="og:title" content="#161. Таємниці зарядок на TP4056 з захистом на DW01A + FS8205A">
+	<meta property="og:description" content="В цьому відео короткий огляд &quot;народних&quot; модулів заряду Li-Ion 1S акумуляторів. Конкретно мова йтиме про модулі зібрані н...">
+	<meta name='twitter:card' content='summary_large_image' />
+	<link rel="canonical" href="https://asudoklo.github.io/p/161-taiemnitsi-zariadok-na-tp4056-z-zakhistom-na-dw01a-fs8205a.html" />
+	<link rel="stylesheet" href="https://asudoklo.github.io/inc/main.css">
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.1.3/dist/css/bootstrap.min.css">
+
+</head>
+<body class="bg-light">
+    <nav class="navbar mb-3 navbar-expand-lg navbar-light bg-white mb-4 shadow-sm">
+        <div class="container py-2"><a class="navbar-brand" href="https://asudoklo.github.io/">AsudoKLO</a><button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbar-urls" aria-controls="navbar-urls" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+            <form action="/search/" class="my-2 my-lg-0 offset-md-2 col-md-6 col-sm-12 px-0 mr-auto">
+                <div class="input-group"><input name="s" class="form-control rounded-0 py-2" type="text" placeholder="Search..." id="example-search-input"><span class="input-group-append"><button aria-label="search" role="button" class="btn btn-secondary rounded-0" type="submit"><span class="px-2"><svg class="svg-inline--fa fa-search fa-w-16" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><path fill="currentColor" d="M505 442.7L405.3 343c-4.5-4.5-10.6-7-17-7H372c27.6-35.3 44-79.7 44-128C416 93.1 322.9 0 208 0S0 93.1 0 208s93.1 208 208 208c48.3 0 92.7-16.4 128-44v16.3c0 6.4 2.5 12.5 7 17l99.7 99.7c9.4 9.4 24.6 9.4 33.9 0l28.3-28.3c9.4-9.4 9.4-24.6.1-34zM208 336c-70.7 0-128-57.2-128-128 0-70.7 57.2-128 128-128 70.7 0 128 57.2 128 128 0 70.7-57.2 128-128 128z"></path></svg></span></button>
+                    </span>
+                </div>
+                </form>
+                <div class="collapse navbar-collapse flex-md-grow-0" id="navbar-urls">
+
+                </div>
+        </div>
+    </nav>
+    <div class="container min-height-62" >
+        <div class="resp-container" id="top_720"></div>
+        <div class="row">
+            <div class="col-12 col-md-8">
+                <div class="bg-white">
+                    <div class="p-3">
+                        <h1 class="h5 v-title bwr">#161. Таємниці зарядок на TP4056 з захистом на DW01A + FS8205A</h1>
+                        <div align="center" class="py-1"></div>
+                        <div class="py-1">
+							<div class="row">
+								<div class="col-12 col-md-6">
+									<div class="mb-2 bwr"> Published at : 13 Nov 2025  </div>
+								</div>
+
+							</div>
+                            <div class="resp-container" id="in_post_bottomads"></div>
+                        </div>
+                        <hr/>
+                        <div class="py-1 d-md-block bwr">В цьому відео короткий огляд &quot;народних&quot; модулів заряду Li-Ion 1S акумуляторів. Конкретно мова йтиме про модулі зібрані на TP4056 і з захистом на DW01A в парі зі транзисторною сбіркою FS8502A. <br />Також про те, як поліпшити роботу таких модулів. Як збільшити зарядний струм TP4056, як збільшити струм навантаження і зберегти функціонал захисту ІС DW01A, як збільшии межу спрацьовування захисту під час розряджання акумуляторів. Чим можна замінити ІС DW01A.<br /><br />‼ Забув згадати про заміну ІС TP4056.<br /><br />Її можна замінити на ІС TP4057. Вона виробляється в корпусі SOT23-6. Безпосередньо нею TP4056 не заміниш, але в саморобках - без проблем. Даташит на неї я додав до схем модулів. Мікросхема має той самий функціонал, що і TP4056, але крім того має захист від зворотнього підключення акумулятора.<br />Максимальний струм заряду у ІС TP4057 - 600 мА (0,6А).<br />Як що вам вдасться знайти ІС в корпусі SO8 (у китайців звісно), то тоді у вас буде повний аналог pin to pin ІС TP4056<br /><br />‼‼ Часто люди з&#x27;єднують паралельно по дві і більше стандартних модулі заряду на TP4056 з захистом (на ІС DW01A і транзисторній збірці FS8205). Це збільшує зарядний струм акумулятора, але порушує роботу захисту!!! Для збільшення зарядного струму можна з’єднувати плати (на ІС TP4056) лише БЕЗ захисту (без ІС DW01). Захист слід робити ОКРЕМО на одній DW01, котра керує однією, або при потребі, кількома паралельно з’єднаними транзисторними збірками FS8205 (для збільшення струму навантаження). Тоді все буде працювати коректно.<br /><br />При паралельному з&#x27;єднанні плат, що мають ІС DW01 частина що відповідає за захист працювати коректно не буде, через те, що кожна ІС DW01 керує своєю збіркою FS8205. Через розкид параметрів мікросхем захист на кожній платі спрацьовує по різному. Крім того, в разі, як що споживаний струм великий через те, що захист спрацьовує при різній напрузі (і навантаженні) є ризик виходу з ладу транзисторів в збірках FS8205 через те, що при спрацьовуванні захисту на одній платі струм навантаження продовжує проходити через ті транзистори котрі ще не закрилися (на іншій платі, де захист грубіший).<br /><br />Для швидкої навігації по відео використовуйте тайм код:<br /><br />0:00 - Вступ<br />0:56 - Загальна інформація про модулі<br />1:41 - Призначення контактів і підключення модулів<br />2:18 - Опис схеми ЗП на ІС TP4056<br />4:01 - Алгоритм заряджання Li-Ion АКБ<br />5:05 - Опис вузла захисту АКБ на ІС DW01A <br />8:08 - Як збільшити струм заряджання (теорія)<br />8:39 - Опис схеми з паралельнмм з&#x27;єднанням ІС TP4056<br />9:35 - Особливості роботи схеми при паралельному з&#x27;єднанні ІС TP4056<br />11:17 - Як збільшити межу спрацьовування захисту на ІС DW01A під час розряду батареї (теорія)<br />11:59 - Як обдурити ІС DW01A. Збільшення межі захисту під час розряду батареї. Спосіб 1<br />13:19 - Про недоліки способу 1 і як вирішити проблему.<br />14:07 - Як збільшити межу спрацьовування захисту під час розряду батареї. Спосіб 2<br />15:01 - Як збільшити струм розряду (теорія)<br />15:40 - Опис схеми зі збільшеним струмом розряду акумуляторів.<br />16:37 - Висновки та рекомендації<br />17:02 - Де купити потрібні компоненти.<br />17:20 - Епілог<br /><br />====================================================<br /><br />♥ Посилання на ІС і Даташити для них:<br /><br />• S8261 (S-8261ABJMD) 50-100 шт. - <a rel="nofollow" target="_blank" href="http://surl.li/pzltc">http://surl.li/pzltc</a><br />• S8261 (S8261ABPM) 5 шт. - <a rel="nofollow" target="_blank" href="http://surl.li/pzlty">http://surl.li/pzlty</a><br />• Data Sheets (S8261, DW01, TP4056, TC4056, TP4057, FS8205) - <a rel="nofollow" target="_blank" href="http://surl.li/pzmkf">http://surl.li/pzmkf</a><br /><br />==================================================<br /><br />Безліч товарів можна купити на Алі Експрес (і не тільки там!) зі знижкою після реєстрації в сервісі кешбек:<br /><br />♥ Український сервіс Smarty.Sale Cash Back - <a rel="nofollow" target="_blank" href="https://smarty.sale/755721">https://smarty.sale/755721</a><br />♥ Український сервіс Letyshops - <a rel="nofollow" target="_blank" href="http://surl.li/pyxzg">http://surl.li/pyxzg</a><br /><br />==================================================<br /><br />Є власні розробки? Лінь робити друковані плати? Тоді Вам сюди:<br /><br />♥ Виготовлення друкованих плат на PCB Way: <a rel="nofollow" target="_blank" href="https://www.pcbway.ru/setinvite.aspx?inviteid=252774">https://www.pcbway.ru/setinvite.aspx?inviteid=252774</a><br /><br />==================================================<br /><br />КОРИСНІ ПОСИЛАННЯ:<br /><br />Хочете економити при покупці? Тоді Вам сюди:<br /><br />♥ Український сервіс Smarty.Sale Cash Back - <a rel="nofollow" target="_blank" href="https://smarty.sale/755721">https://smarty.sale/755721</a><br />♥ Український сервіс Letyshops - <a rel="nofollow" target="_blank" href="http://surl.li/pyxzg">http://surl.li/pyxzg</a><br />• Браузерний плагін Smarty.Sale Cash Back - <a rel="nofollow" target="_blank" href="http://surl.li/okubc">http://surl.li/okubc</a><br />• Додаток на телефон Smarty.Sale Cash Back - <a rel="nofollow" target="_blank" href="http://surl.li/okudi">http://surl.li/okudi</a><br />• Браузерний плагін Letyshops - <a rel="nofollow" target="_blank" href="http://surl.li/pyycu">http://surl.li/pyycu</a><br />• Додаток на телефон Letyshops - <a rel="nofollow" target="_blank" href="http://surl.li/pyybs">http://surl.li/pyybs</a><br /><br />Якщо Ви плануєте купувати на Алі Експрес, Вам можуть стати в нагоді ці посилання:<br /><br />♥ Сайт Алі Експрес: <a rel="nofollow" target="_blank" href="https://best.aliexpress.com/?lan=en">https://best.aliexpress.com/?lan=en</a><br />• Сайт для відстеження трек номерів: <a rel="nofollow" target="_blank" href="https://global.cainiao.com/">https://global.cainiao.com/</a><br />• Посилання на на плагін для перевірки продавця та динаміки цін (Aliexpress Seller Check): <a rel="nofollow" target="_blank" href="http://surl.li/judlo">http://surl.li/judlo</a><br />• Посилання на на плагін для перевірки продавця та динаміки цін (China Helper): <a rel="nofollow" target="_blank" href="http://surl.li/judof">http://surl.li/judof</a></div>
+                        <hr/>
+                    </div>
+                </div>
+                <div class="position-sticky fixed-top d-md-block d-none">
+                    <div align="center" class="py-2">
+
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-md-4">
+            <div class="mb-4">
+                <div class="resp-container py-3" id="sidebar_300"></div>
+            </div>
+							<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/thmaaaim-300gr-sport-thuengepn-thiisudkh-ngtrakuul-land-cruiser.html">ทำไม 300GR SPORT ถึงเป็น &quot;ที่สุดของตระกูล Land Cruiser&quot;</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/gde-i-kak-proidut-novye-iadernye-ispytaniia.html">Где и как пройдут новые ядерные испытания?</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/thhaarrunn-ng-cchaaethid-aekhnekhmr-lanemuue-miio-kaaskuulaamuengaen-khaawe.html">ทหารรุ่นน้อง “จ่าเทิด” แค้นเขมร ลั่นเมื่อมีโอกาสกูล่ามึงแน่ | ข่าวเที่ยงอมรินทร์ | 12 พ.ย. 68</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/do-your-winter-tires-have-the-ice-grip-symbol.html">Do Your Winter Tires Have The Ice Grip Symbol?</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/morning-soul-cafe-gentle-jazz-r-b-grooves-for-a-calm-mind-mian-qiang-toshi.html">Morning Soul Café ☕ 🎶 Gentle Jazz &amp; R&amp;B Grooves for a Calm Mind |  勉強と仕事に集中 🎧 心を落ち着かせリラックスできるBGM</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/kak-sdelat-ideal-nuiu-raskladki-plitki.html">Как сделать идеальную раскладки плитки?</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/rwmephlng-cover-acoustic-hitain-tiktok-fangyaawaimmiiebuue-ephraaathukephln.html">รวมเพลง Cover Acoustic  | ฮิตใน TiKTok ฟังยาวไม่มีเบื่อ เพราะทุกเพลง</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/for-our-friends.html">For Our Friends</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/the-greatest-prison-break-of-world-war-ii-2020-action-war-film.html">The Greatest Prison Break of World War II (2020) Action / War film</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/billboard-spotify-playlist-2025-billie-eillish-maroon-5-adele-the-weeknd-ju.html">Billboard 🍁 Spotify Playlist 2025 ❄️ Billie Eillish, Maroon 5, Adele, The Weeknd, Justin Bieber</a>
+                    </div>
+                    
+            </div>
+    </div>
+    </div>
+    <footer class="mt-auto bg-white pt-4">
+        <div class="container-fluid text-center text-md-left">
+            <div class="row">
+                <div class="col-md-6 mt-md-0 mt-3">
+                    <h5 class="text-uppercase">AsudoKLO Network</h5>
+                </div>
+                <hr class="clearfix w-100 d-md-none pb-3">
+                <div class="col-md-3 mb-md-0 mb-3">
+                    <h5>Privacy & Terms</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="">DMCA</a></li>
+                        <li><a href="">Privacy</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3 mb-md-0 mb-3">
+                    <h5>Links</h5>
+                    <ul class="list-unstyled">
+
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="text-center py-3"> © Copyright : BSD</div>
+    </footer>
+    <script async="" src="https://asudoklo.github.io/js/app.js"></script>
+    <script type="text/javascript" src="https://responsivethemesstatic.github.io/static/wp.js"></script>
+    <script type="text/javascript">
+        if(!Histats_variables){var Histats_variables=[];}
+        Histats_variables.push("tags","https://asudoklo.github.io?ttt");
+        var _Hasync= _Hasync|| [];
+        _Hasync.push(['Histats.start', '1,4360507,4,0,0,0,00000000']);
+        _Hasync.push(['Histats.fasi', '1']);
+        _Hasync.push(['Histats.track_hits', '']);
+        (function() {
+        var hs = document.createElement('script'); hs.type = 'text/javascript'; hs.async = true;
+        hs.src = ('//s10.histats.com/js15_as.js');
+        (document.getElementsByTagName('head')[0] || document.getElementsByTagName('body')[0]).appendChild(hs);
+        })();
+    </script>
+</body>
+</html>

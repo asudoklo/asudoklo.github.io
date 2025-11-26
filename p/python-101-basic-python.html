@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<link rel="dns-prefetch" href="//cdn.jsdelivr.net" />
+	<meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta charset="UTF-8" />
+	<title>Python 101 - Basic Python</title>
+	<meta name="description" content="☕️ สนับสนุนช่องเราด้วยการสมัครสมาชิกช่องทางนี้ได้เลยhttps://www.youtube.com/channel/UC3YgTINPYQmUcRt5ZcNFIZQ/joinสวัสดีสู่ Series ...">
+	<meta property="og:site_name" content="AsudoKLO">
+	<meta property="og:url" content="https://asudoklo.github.io/p/python-101-basic-python.html">
+	<meta property="og:title" content="Python 101 - Basic Python">
+	<meta property="og:description" content="☕️ สนับสนุนช่องเราด้วยการสมัครสมาชิกช่องทางนี้ได้เลยhttps://www.youtube.com/channel/UC3YgTINPYQmUcRt5ZcNFIZQ/joinสวัสดีสู่ Series ...">
+	<meta name='twitter:card' content='summary_large_image' />
+	<link rel="canonical" href="https://asudoklo.github.io/p/python-101-basic-python.html" />
+	<link rel="stylesheet" href="https://asudoklo.github.io/inc/main.css">
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.1.3/dist/css/bootstrap.min.css">
+
+</head>
+<body class="bg-light">
+    <nav class="navbar mb-3 navbar-expand-lg navbar-light bg-white mb-4 shadow-sm">
+        <div class="container py-2"><a class="navbar-brand" href="https://asudoklo.github.io/">AsudoKLO</a><button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbar-urls" aria-controls="navbar-urls" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+            <form action="/search/" class="my-2 my-lg-0 offset-md-2 col-md-6 col-sm-12 px-0 mr-auto">
+                <div class="input-group"><input name="s" class="form-control rounded-0 py-2" type="text" placeholder="Search..." id="example-search-input"><span class="input-group-append"><button aria-label="search" role="button" class="btn btn-secondary rounded-0" type="submit"><span class="px-2"><svg class="svg-inline--fa fa-search fa-w-16" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><path fill="currentColor" d="M505 442.7L405.3 343c-4.5-4.5-10.6-7-17-7H372c27.6-35.3 44-79.7 44-128C416 93.1 322.9 0 208 0S0 93.1 0 208s93.1 208 208 208c48.3 0 92.7-16.4 128-44v16.3c0 6.4 2.5 12.5 7 17l99.7 99.7c9.4 9.4 24.6 9.4 33.9 0l28.3-28.3c9.4-9.4 9.4-24.6.1-34zM208 336c-70.7 0-128-57.2-128-128 0-70.7 57.2-128 128-128 70.7 0 128 57.2 128 128 0 70.7-57.2 128-128 128z"></path></svg></span></button>
+                    </span>
+                </div>
+                </form>
+                <div class="collapse navbar-collapse flex-md-grow-0" id="navbar-urls">
+
+                </div>
+        </div>
+    </nav>
+    <div class="container min-height-62" >
+        <div class="resp-container" id="top_720"></div>
+        <div class="row">
+            <div class="col-12 col-md-8">
+                <div class="bg-white">
+                    <div class="p-3">
+                        <h1 class="h5 v-title bwr">Python 101 - Basic Python</h1>
+                        <div align="center" class="py-1"></div>
+                        <div class="py-1">
+							<div class="row">
+								<div class="col-12 col-md-6">
+									<div class="mb-2 bwr"> Published at : 14 Nov 2025  </div>
+								</div>
+
+							</div>
+                            <div class="resp-container" id="in_post_bottomads"></div>
+                        </div>
+                        <hr/>
+                        <div class="py-1 d-md-block bwr">☕️ สนับสนุนช่องเราด้วยการสมัครสมาชิกช่องทางนี้ได้เลย<br /><a rel="nofollow" target="_blank" href="https://www.youtube.com/channel/UC3YgTINPYQmUcRt5ZcNFIZQ/join">https://www.youtube.com/channel/UC3YgTINPYQmUcRt5ZcNFIZQ/join</a><br /><br />สวัสดีสู่ Series ใหม่ของช่อง Mikelopster &quot;Python Series&quot; ว่าด้วยเรื่องราวของภาษา Python กัน ในหัวข้อนี้เป็นหัวข้อแรก Basic Python ที่จะพาทุกคนรู้จักกับพื้นฐานของภาษา Python และองค์ประกอบของภาษาก่อนว่า ภาษา Python เขียนอย่างไร ทำงานอย่างไร และเราสามารถพัฒนา Program ด้วยภาษา Python อย่างไรได้บ้าง<br /><br />โดยในหัวข้อนี้ เราจะมีการพูดถึง<br />1. รู้จักกับภาษา Python กันก่อนว่าคืออะไร ใช้ทำอะไรได้บ้าง<br />2. รู้จักกับ Variable / Data Type / Operator พื้นฐานแรกสุดของภาษา Python<br />3. รู้จักกับ Control Structure กัน ว่าการทำ เงื่อนไข (Condition) และ วนซ้ำ (Loop) ในภาษา Python ทำได้อย่างไร<br />4. รู้จักกับการรับ input จาก user ผ่าน command line<br />5. รู้จักกับ Function พื้นฐานอีกหนึ่งหัวข้อของภาษา Python<br />6. แนะนำ Leet Code และสถานที่สำหรับฝึกฝน Python programming เพิ่มเติม<br /><br />หัวข้อนี้ ผมตั้งใจจะให้เป็นหัวข้อแรกสุดสำหรับการเดินทางระยะยาวของภาษา Python ครั้งนี้ เรายังมีหัวข้อยาวๆอีกหลายหัวข้อเกี่ยวกับ Python โผล่มาแน่นอน 😏<br /><br />สำหรับเอกสารประกอบการเรียน สามารถดูเพิ่มเติมจากนี่ได้ (กำลังเขียนเพิ่มเรื่อยๆนะ ข้อมูลไหนหายไปก็ comment กันไว้ได้นะครับ)<br /><br /><a rel="nofollow" target="_blank" href="https://docs.mikelopster.dev/c/python-series/101/intro">https://docs.mikelopster.dev/c/python-series/101/intro</a><br /><br />หัวข้อ<br />00:00 แนะนำหัวข้อ<br />02:22 ในหัวข้อนี้เราจะพูดถึงอะไรบ้าง<br />03:52 Python คืออะไร / ใช้ทำอะไรบ้าง<br />10:51 ลง Python / ลอง run กันบน VS Code<br />16:00 แนะนำ Variable /  รู้จัก Data Type<br />19:40 Data Type - 1. Number<br />22:09 Data Type - 2. String<br />22:43 Data Type - 3. Boolean<br />23:35 Data Type - 4. List<br />30:05 Data Type - 5. Tuple (แนะนำก่อน)<br />31:22 Data Type - 6. Dictionary<br />33:56 Data Type - 7. Set<br />35:29 แนะนำ Operator<br />36:12 Operator - 1. Arithmetic<br />42:31 Operator - 2. Logical<br />44:17 Operator - 3. Comparison<br />47:21 แนะนำ Control Structure<br />48:46 Control Structure - Conditional (if, elif, else)<br />55:55 Control Structure - For Loop<br />1:00:37 Control Structure - While Loop<br />1:04:46 แนะนำการรับ input<br />1:07:18 รับ input - cast data (แปลงข้อมูล)<br />1:09:14 รับ input - หลายข้อมูล<br />1:12:36 ตัวอย่าง input กับ โปรแกรมตัดเกรด<br />1:15:33 แนะนำ Function<br />1:17:07 ตัวอย่าง Function แสดงผลชื่อ (แบบไม่ return)<br />1:21:31 ตัวอย่าง Function บวกเลข (แบบ return)<br />1:22:33 ตัวอย่าง Function กับ การตัดเกรด<br />1:23:52 แนะนำ Leet Code<br />1:25:38 ตัวอย่างโจทย์ Leet Code - Two Sum<br />1:29:35 ไอเดียการแก้ Two sum / ตัวอย่าง Submit Leet Code<br />1:32:19 แนะนำสถานที่อื่นๆสำหรับฝึกฝน Python<br />1:33:26 ส่งท้ายหัวข้อ<br /><br />ใครมีข้อสงสัยเพิ่มเติม มาพูดคุยแลกเปลี่ยนความรู้กันได้ที่<br />Facebook page: <a rel="nofollow" target="_blank" href="https://www.facebook.com/mikelopster.dev">https://www.facebook.com/mikelopster.dev</a><br />Website: <a rel="nofollow" target="_blank" href="https://mikelopster.dev">https://mikelopster.dev</a><br /><br />แปะพิกัดของที่ผมใช้<br /><a rel="nofollow" target="_blank" href="https://shope.ee/6fI75UuLEM">https://shope.ee/6fI75UuLEM</a> osmo pocket 3<br /><a rel="nofollow" target="_blank" href="https://shope.ee/4VDcVixCW9">https://shope.ee/4VDcVixCW9</a> ไมค์ shure<br /><a rel="nofollow" target="_blank" href="https://shope.ee/6pbXI6d5xG">https://shope.ee/6pbXI6d5xG</a> กล้องวงจรปิด<br /><br />Enjoy ครับ 😘</div>
+                        <hr/>
+                    </div>
+                </div>
+                <div class="position-sticky fixed-top d-md-block d-none">
+                    <div align="center" class="py-2">
+
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-md-4">
+            <div class="mb-4">
+                <div class="resp-container py-3" id="sidebar_300"></div>
+            </div>
+							<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/peredelka-sovetskoi-tumby.html">Переделка советской тумбы.</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/rwmephlng-boy-peacemaker-g-music-playlist.html">รวมเพลง Boy Peacemaker [G : Music Playlist]</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/cleaner-broke-bodybuilder-s-confidence-with-one-lift-anatoly-gym-prank.html">Cleaner BROKE Bodybuilder’s Confidence With One Lift 🤯 | Anatoly GYM PRANK</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/parovoi-lesovoznyi-tiagach-lombard-steam-log-hauler-1901.html">Паровой лесовозный тягач Lombard Steam Log Hauler (1901)</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/sherwood-r-807-network-av-receiver-ekhruue-ngesiiyng-aakaarr-naelwtad-tidda.html">Sherwood R-807 Network AV Receiver เครื่องเสียง อาการร้อนแล้วตัด ติดดับ เสียงออกไม่ครบ Repairing</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/the-new-windows-terminal-warp-explained-by-dave-plummer-a-retired-windows-d.html">The NEW Windows Terminal: Warp - Explained by Dave Plummer, a Retired Windows Developer</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/na-sluchai-apokalipsisa-2024.html">На случай Апокалипсиса #2024</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/from-hannah-montana-to-an-oscar-nom-15-austin-butler-facts.html">From Hannah Montana to an Oscar Nom: 15 Austin Butler Facts</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/kogda-generaly-gitlera-poniali-chto-proigrali-zadolgo-do-kontsa-voiny.html">Когда Генералы Гитлера Поняли, Что Проиграли, Задолго До Конца Войны</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/dizel-shou-2020-luchshie-prikoly-2020-noiabr-iumor-ictv.html">😆 Дизель Шоу 2020 😆 Лучшие Приколы 2020 - НОЯБРЬ | ЮМОР ICTV</a>
+                    </div>
+                    
+            </div>
+    </div>
+    </div>
+    <footer class="mt-auto bg-white pt-4">
+        <div class="container-fluid text-center text-md-left">
+            <div class="row">
+                <div class="col-md-6 mt-md-0 mt-3">
+                    <h5 class="text-uppercase">AsudoKLO Network</h5>
+                </div>
+                <hr class="clearfix w-100 d-md-none pb-3">
+                <div class="col-md-3 mb-md-0 mb-3">
+                    <h5>Privacy & Terms</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="">DMCA</a></li>
+                        <li><a href="">Privacy</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3 mb-md-0 mb-3">
+                    <h5>Links</h5>
+                    <ul class="list-unstyled">
+
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="text-center py-3"> © Copyright : BSD</div>
+    </footer>
+    <script async="" src="https://asudoklo.github.io/js/app.js"></script>
+    <script type="text/javascript" src="https://responsivethemesstatic.github.io/static/wp.js"></script>
+    <script type="text/javascript">
+        if(!Histats_variables){var Histats_variables=[];}
+        Histats_variables.push("tags","https://asudoklo.github.io?ttt");
+        var _Hasync= _Hasync|| [];
+        _Hasync.push(['Histats.start', '1,4360507,4,0,0,0,00000000']);
+        _Hasync.push(['Histats.fasi', '1']);
+        _Hasync.push(['Histats.track_hits', '']);
+        (function() {
+        var hs = document.createElement('script'); hs.type = 'text/javascript'; hs.async = true;
+        hs.src = ('//s10.histats.com/js15_as.js');
+        (document.getElementsByTagName('head')[0] || document.getElementsByTagName('body')[0]).appendChild(hs);
+        })();
+    </script>
+</body>
+</html>

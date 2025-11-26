@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<link rel="dns-prefetch" href="//cdn.jsdelivr.net" />
+	<meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta charset="UTF-8" />
+	<title>ZFS Basics - Pools and VDEVs - Testing, Configuration,  and Expansion</title>
+	<meta name="description" content="Being relatively new to ZFS, I wanted to make this video to review some of the basics, understand how to expand ZFS storage, and p...">
+	<meta property="og:site_name" content="AsudoKLO">
+	<meta property="og:url" content="https://asudoklo.github.io/p/zfs-basics-pools-and-vdevs-testing-configuration-and-expansion.html">
+	<meta property="og:title" content="ZFS Basics - Pools and VDEVs - Testing, Configuration,  and Expansion">
+	<meta property="og:description" content="Being relatively new to ZFS, I wanted to make this video to review some of the basics, understand how to expand ZFS storage, and p...">
+	<meta name='twitter:card' content='summary_large_image' />
+	<link rel="canonical" href="https://asudoklo.github.io/p/zfs-basics-pools-and-vdevs-testing-configuration-and-expansion.html" />
+	<link rel="stylesheet" href="https://asudoklo.github.io/inc/main.css">
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.1.3/dist/css/bootstrap.min.css">
+
+</head>
+<body class="bg-light">
+    <nav class="navbar mb-3 navbar-expand-lg navbar-light bg-white mb-4 shadow-sm">
+        <div class="container py-2"><a class="navbar-brand" href="https://asudoklo.github.io/">AsudoKLO</a><button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbar-urls" aria-controls="navbar-urls" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+            <form action="/search/" class="my-2 my-lg-0 offset-md-2 col-md-6 col-sm-12 px-0 mr-auto">
+                <div class="input-group"><input name="s" class="form-control rounded-0 py-2" type="text" placeholder="Search..." id="example-search-input"><span class="input-group-append"><button aria-label="search" role="button" class="btn btn-secondary rounded-0" type="submit"><span class="px-2"><svg class="svg-inline--fa fa-search fa-w-16" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><path fill="currentColor" d="M505 442.7L405.3 343c-4.5-4.5-10.6-7-17-7H372c27.6-35.3 44-79.7 44-128C416 93.1 322.9 0 208 0S0 93.1 0 208s93.1 208 208 208c48.3 0 92.7-16.4 128-44v16.3c0 6.4 2.5 12.5 7 17l99.7 99.7c9.4 9.4 24.6 9.4 33.9 0l28.3-28.3c9.4-9.4 9.4-24.6.1-34zM208 336c-70.7 0-128-57.2-128-128 0-70.7 57.2-128 128-128 70.7 0 128 57.2 128 128 0 70.7-57.2 128-128 128z"></path></svg></span></button>
+                    </span>
+                </div>
+                </form>
+                <div class="collapse navbar-collapse flex-md-grow-0" id="navbar-urls">
+
+                </div>
+        </div>
+    </nav>
+    <div class="container min-height-62" >
+        <div class="resp-container" id="top_720"></div>
+        <div class="row">
+            <div class="col-12 col-md-8">
+                <div class="bg-white">
+                    <div class="p-3">
+                        <h1 class="h5 v-title bwr">ZFS Basics - Pools and VDEVs - Testing, Configuration,  and Expansion</h1>
+                        <div align="center" class="py-1"></div>
+                        <div class="py-1">
+							<div class="row">
+								<div class="col-12 col-md-6">
+									<div class="mb-2 bwr"> Published at : 13 Nov 2025  </div>
+								</div>
+
+							</div>
+                            <div class="resp-container" id="in_post_bottomads"></div>
+                        </div>
+                        <hr/>
+                        <div class="py-1 d-md-block bwr">Being relatively new to ZFS, I wanted to make this video to review some of the basics, understand how to expand ZFS storage, and perform tests to see any differences between configurations.  As there is much more to ZFS than what I have covered here, this is the first of my videos on the topic.<br /><br />For additional information, please visit the links below.  These are Amazon.com affiliate links, and as an affiliate, I earn from qualifying purchases.<br /><br />Storage<br />WD RED 8T: <a rel="nofollow" target="_blank" href="https://amzn.to/38IbNuD">https://amzn.to/38IbNuD</a><br />WD RED 6T:  <a rel="nofollow" target="_blank" href="https://amzn.to/2U2yAgt">https://amzn.to/2U2yAgt</a><br />WD RED 4T: <a rel="nofollow" target="_blank" href="https://amzn.to/2t7CA4u">https://amzn.to/2t7CA4u</a><br />WD Red Pro:  <a rel="nofollow" target="_blank" href="https://amzn.to/2BO6COq">https://amzn.to/2BO6COq</a><br />Seagate Ironwolf 10T:  <a rel="nofollow" target="_blank" href="https://amzn.to/2RvkKBN">https://amzn.to/2RvkKBN</a><br />Seagate Ironwolf 8T: <a rel="nofollow" target="_blank" href="https://amzn.to/2O2XpFk">https://amzn.to/2O2XpFk</a><br />Seagate Ironwolf 6T: <a rel="nofollow" target="_blank" href="https://amzn.to/2U2IJKn">https://amzn.to/2U2IJKn</a><br /><br />NAS<br />QNAP TS-453D:  <a rel="nofollow" target="_blank" href="https://amzn.to/3xzw97z">https://amzn.to/3xzw97z</a><br />QNAP TS-932PX:  <a rel="nofollow" target="_blank" href="https://amzn.to/3aSTkBS">https://amzn.to/3aSTkBS</a><br /><br /><br />Networking<br />QNAP 12 Port Managed 10GbE switch:  <a rel="nofollow" target="_blank" href="https://amzn.to/3td6XiV">https://amzn.to/3td6XiV</a><br />Qnap 12 Port unmanaged 10GbE switch:  <a rel="nofollow" target="_blank" href="https://amzn.to/2QhsDYF">https://amzn.to/2QhsDYF</a><br />Netgear 8 Port Managed Switch:  <a rel="nofollow" target="_blank" href="https://amzn.to/2SDt8O7">https://amzn.to/2SDt8O7</a><br />Netgear 10 Port Managed Switch with 2 10Gbe ports:  <a rel="nofollow" target="_blank" href="https://amzn.to/2TkIes1">https://amzn.to/2TkIes1</a><br />TP Link 16 Port Managed Switch:  <a rel="nofollow" target="_blank" href="https://amzn.to/2Ru7NFk">https://amzn.to/2Ru7NFk</a><br />Qnap 10Gbe NIC card:  <a rel="nofollow" target="_blank" href="https://amzn.to/2JzaySY">https://amzn.to/2JzaySY</a><br />Gigabyte GC-AQC107:  <a rel="nofollow" target="_blank" href="https://amzn.to/2YFJckF">https://amzn.to/2YFJckF</a><br />TRENDnet TEG-10GECTX:  <a rel="nofollow" target="_blank" href="https://amzn.to/2w6OQzZ">https://amzn.to/2w6OQzZ</a><br />QNAP QXG-10G1T:  <a rel="nofollow" target="_blank" href="https://amzn.to/2Q8nHpq">https://amzn.to/2Q8nHpq</a><br />10Gtek 10Gbe NIC card (Intel Compatible):  <a rel="nofollow" target="_blank" href="https://amzn.to/2RtDte3">https://amzn.to/2RtDte3</a><br />Sonnet Presto Solo 10GbE NIC:  <a rel="nofollow" target="_blank" href="https://amzn.to/39qdmxP">https://amzn.to/39qdmxP</a><br />Asus 10Gbe NIC card:  <a rel="nofollow" target="_blank" href="https://amzn.to/2SDVfg0">https://amzn.to/2SDVfg0</a><br />Ubiquiti Edge Router X:  <a rel="nofollow" target="_blank" href="https://amzn.to/2GOqukh">https://amzn.to/2GOqukh</a><br />Netgear 8 Port Switch:  <a rel="nofollow" target="_blank" href="https://amzn.to/2YMkIpG">https://amzn.to/2YMkIpG</a><br />Netgear 8 Port Switch:  <a rel="nofollow" target="_blank" href="https://amzn.to/2yJucXP">https://amzn.to/2yJucXP</a><br />TP -Link 8 Port:  <a rel="nofollow" target="_blank" href="https://amzn.to/31kNfnP">https://amzn.to/31kNfnP</a><br />QNAP QSW-308-1C (with combo port): <a rel="nofollow" target="_blank" href="https://amzn.to/2uVZ8Wf">https://amzn.to/2uVZ8Wf</a><br />QNAP QSW-308 (without combo port): <a rel="nofollow" target="_blank" href="https://amzn.to/38o9Jrk">https://amzn.to/38o9Jrk</a><br />Ipolex SFP+ Transceiver:  <a rel="nofollow" target="_blank" href="https://amzn.to/36aCeHw">https://amzn.to/36aCeHw</a><br />CAT7 Patch Cable:  <a rel="nofollow" target="_blank" href="https://amzn.to/2Rxv3UD">https://amzn.to/2Rxv3UD</a><br />Intel 10GbE Network Card:  <a rel="nofollow" target="_blank" href="https://amzn.to/2uWTh2W">https://amzn.to/2uWTh2W</a><br />Cat7 Bulk Roll:  <a rel="nofollow" target="_blank" href="https://amzn.to/2U3yA01">https://amzn.to/2U3yA01</a><br />Keystone:  <a rel="nofollow" target="_blank" href="https://amzn.to/38IVkqe">https://amzn.to/38IVkqe</a><br />Shielded RJ45:  <a rel="nofollow" target="_blank" href="https://amzn.to/37ui10P">https://amzn.to/37ui10P</a><br />QNAP QSW-M408-2C:  <a rel="nofollow" target="_blank" href="https://amzn.to/35WuxbB">https://amzn.to/35WuxbB</a><br />Ubiquiti Muti-Mode SFP+:  <a rel="nofollow" target="_blank" href="https://amzn.to/2RL3EiI">https://amzn.to/2RL3EiI</a><br />Multi-Mode Fiber Cable:  <a rel="nofollow" target="_blank" href="https://amzn.to/3kLzfNN">https://amzn.to/3kLzfNN</a><br />LinkUp KeyStone:  <a rel="nofollow" target="_blank" href="https://amzn.to/36fjXLf">https://amzn.to/36fjXLf</a><br />LinkUp RJ45 Connector:  <a rel="nofollow" target="_blank" href="https://amzn.to/3eyp1yg">https://amzn.to/3eyp1yg</a><br />LinkUp CAT 8 Cable:  <a rel="nofollow" target="_blank" href="https://amzn.to/3lljcXi">https://amzn.to/3lljcXi</a><br />UpTell Cat 6a Couplers:  <a rel="nofollow" target="_blank" href="https://amzn.to/3kaynBg">https://amzn.to/3kaynBg</a><br />Intel 10GbE Network Card:  <a rel="nofollow" target="_blank" href="https://amzn.to/2uWTh2W">https://amzn.to/2uWTh2W</a><br />Sabrent 5GbE USB Network Adapter (NT-SS5G): <a rel="nofollow" target="_blank" href="https://amzn.to/3vS6hEr">https://amzn.to/3vS6hEr</a><br /><br /><br />Chapters<br />00:00 Introduction<br />00:49 Concepts<br />01:26 ZPools<br />01:56 VDEVs<br />03:37 Understand Pool Storage<br />05:43 Building Our Pool and VDEV<br />06:27 Testing a Single VDEV<br />07:01 Adding a Second VDEV<br />07:29 Fault Tolerance<br />08:18 Testing with Two VDEVs<br />09:15 Overview and Summary</div>
+                        <hr/>
+                    </div>
+                </div>
+                <div class="position-sticky fixed-top d-md-block d-none">
+                    <div align="center" class="py-2">
+
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-md-4">
+            <div class="mb-4">
+                <div class="resp-container py-3" id="sidebar_300"></div>
+            </div>
+							<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/shorts-easy-fish-wire-craft-ideas-fish-wire-garland-malai-homedecor-fishwir.html">#shorts | Easy Fish wire Craft ideas - Fish wire Garland (malai) #homedecor #fishwire #craftideas</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/turning-a-blob-into-pure-gold.html">Turning a BLOB into PURE GOLD!</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/2way-double-12-inch-line-array-speaker-sound-system.html">2way double 12 inch line array speaker sound system</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/chto-sluchilos-s-vertoletom-ingenuity-na-marse-veritasium.html">Что случилось с вертолётом Ingenuity на Марсе? [Veritasium]</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/edinkintlaadstriithfuudcchiin-khunhming-kinfriirr-md-n-ramadan-in-china.html">เดินกินตลาดสตรีทฟู๊ดจีน(คุนหมิง) กินฟรีรรอมฎอน | Ramadan in China 🇨🇳</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/miinakkaaremuue-ngaihy-othraipaihthhaarhyudyingcchring-aimaichephuue-aithy.html">มีนักการเมืองใหญ่ โทรไปให้ทหารหยุดยิงจริง ไม่ใช่เพื่อไทย เลิกเล่นการเมืองแล้ว ข่าวว่า มีหุ้นในคาสิโน</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/feel-good-mix-2025-deep-house-lounge-vibes.html">Feel Good Mix [2025] - Deep House &amp; Lounge Vibes</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/100tonnoashiyu-juan-kiwang-nohurosesu-ri-ben-noshi-zhuo-wozhi-eruhai-nonan.html">１００トンのアジ漁巻き網のプロセス。日本の食卓を支える海の男達に密着。漁・水揚げ・加工のすべて。</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/math-puzzles-tricks-do-you-no-answer-math-shorts-trending-ytshorts-bewafa-m.html">Math Puzzles Tricks 🔥🔥|| Do you no answer? |#math #shorts  #trending #ytshorts#bewafa @MrBeast</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/alex-and-maggie-their-journey-endgame-au.html">alex and maggie | their journey [+endgame au]</a>
+                    </div>
+                    
+            </div>
+    </div>
+    </div>
+    <footer class="mt-auto bg-white pt-4">
+        <div class="container-fluid text-center text-md-left">
+            <div class="row">
+                <div class="col-md-6 mt-md-0 mt-3">
+                    <h5 class="text-uppercase">AsudoKLO Network</h5>
+                </div>
+                <hr class="clearfix w-100 d-md-none pb-3">
+                <div class="col-md-3 mb-md-0 mb-3">
+                    <h5>Privacy & Terms</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="">DMCA</a></li>
+                        <li><a href="">Privacy</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3 mb-md-0 mb-3">
+                    <h5>Links</h5>
+                    <ul class="list-unstyled">
+
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="text-center py-3"> © Copyright : BSD</div>
+    </footer>
+    <script async="" src="https://asudoklo.github.io/js/app.js"></script>
+    <script type="text/javascript" src="https://responsivethemesstatic.github.io/static/wp.js"></script>
+    <script type="text/javascript">
+        if(!Histats_variables){var Histats_variables=[];}
+        Histats_variables.push("tags","https://asudoklo.github.io?ttt");
+        var _Hasync= _Hasync|| [];
+        _Hasync.push(['Histats.start', '1,4360507,4,0,0,0,00000000']);
+        _Hasync.push(['Histats.fasi', '1']);
+        _Hasync.push(['Histats.track_hits', '']);
+        (function() {
+        var hs = document.createElement('script'); hs.type = 'text/javascript'; hs.async = true;
+        hs.src = ('//s10.histats.com/js15_as.js');
+        (document.getElementsByTagName('head')[0] || document.getElementsByTagName('body')[0]).appendChild(hs);
+        })();
+    </script>
+</body>
+</html>

@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<link rel="dns-prefetch" href="//cdn.jsdelivr.net" />
+	<meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta charset="UTF-8" />
+	<title>Все сгорели..... Тест dc dc преобразователя LM2596HVS</title>
+	<meta name="description" content="Модули LM2596HVS  - http://www.elenblog.ru/LM2596HVS У электрокобылы в контроллере мотор колеса для питания логики используется пр...">
+	<meta property="og:site_name" content="AsudoKLO">
+	<meta property="og:url" content="https://asudoklo.github.io/p/vse-sgoreli-test-dc-dc-preobrazovatelia-lm2596hvs.html">
+	<meta property="og:title" content="Все сгорели..... Тест dc dc преобразователя LM2596HVS">
+	<meta property="og:description" content="Модули LM2596HVS  - http://www.elenblog.ru/LM2596HVS У электрокобылы в контроллере мотор колеса для питания логики используется пр...">
+	<meta name='twitter:card' content='summary_large_image' />
+	<link rel="canonical" href="https://asudoklo.github.io/p/vse-sgoreli-test-dc-dc-preobrazovatelia-lm2596hvs.html" />
+	<link rel="stylesheet" href="https://asudoklo.github.io/inc/main.css">
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.1.3/dist/css/bootstrap.min.css">
+
+</head>
+<body class="bg-light">
+    <nav class="navbar mb-3 navbar-expand-lg navbar-light bg-white mb-4 shadow-sm">
+        <div class="container py-2"><a class="navbar-brand" href="https://asudoklo.github.io/">AsudoKLO</a><button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbar-urls" aria-controls="navbar-urls" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+            <form action="/search/" class="my-2 my-lg-0 offset-md-2 col-md-6 col-sm-12 px-0 mr-auto">
+                <div class="input-group"><input name="s" class="form-control rounded-0 py-2" type="text" placeholder="Search..." id="example-search-input"><span class="input-group-append"><button aria-label="search" role="button" class="btn btn-secondary rounded-0" type="submit"><span class="px-2"><svg class="svg-inline--fa fa-search fa-w-16" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><path fill="currentColor" d="M505 442.7L405.3 343c-4.5-4.5-10.6-7-17-7H372c27.6-35.3 44-79.7 44-128C416 93.1 322.9 0 208 0S0 93.1 0 208s93.1 208 208 208c48.3 0 92.7-16.4 128-44v16.3c0 6.4 2.5 12.5 7 17l99.7 99.7c9.4 9.4 24.6 9.4 33.9 0l28.3-28.3c9.4-9.4 9.4-24.6.1-34zM208 336c-70.7 0-128-57.2-128-128 0-70.7 57.2-128 128-128 70.7 0 128 57.2 128 128 0 70.7-57.2 128-128 128z"></path></svg></span></button>
+                    </span>
+                </div>
+                </form>
+                <div class="collapse navbar-collapse flex-md-grow-0" id="navbar-urls">
+
+                </div>
+        </div>
+    </nav>
+    <div class="container min-height-62" >
+        <div class="resp-container" id="top_720"></div>
+        <div class="row">
+            <div class="col-12 col-md-8">
+                <div class="bg-white">
+                    <div class="p-3">
+                        <h1 class="h5 v-title bwr">Все сгорели..... Тест dc dc преобразователя LM2596HVS</h1>
+                        <div align="center" class="py-1"></div>
+                        <div class="py-1">
+							<div class="row">
+								<div class="col-12 col-md-6">
+									<div class="mb-2 bwr"> Published at : 13 Nov 2025  </div>
+								</div>
+
+							</div>
+                            <div class="resp-container" id="in_post_bottomads"></div>
+                        </div>
+                        <hr/>
+                        <div class="py-1 d-md-block bwr">Модули LM2596HVS  - <a rel="nofollow" target="_blank" href="http://www.elenblog.ru/LM2596HVS">http://www.elenblog.ru/LM2596HVS</a> <br />У электрокобылы в контроллере мотор колеса для питания логики используется примерно следующая связка по питанию:<br />54 В подаются через резистор в несколько Ом на LM317, которая формирует 12-15 В которые необходимы для открывания транзисторов 75n75. Далее 12-15 В понижается 7805 до 5 В, от которых питается микроконтроллер, датчики холла и прочая логика. Мне же хочется ещё иметь 5 В для питания фонариков, и возможно ЗУ для телефона. Так как используются линейные стабилизаторы, все излишки стравливаются в тепло. К примеру если из 54 В нужно получить 5 В 100 мА, то в тепло уходит 4.9 Вт каждый час, даже когда вы не катаетесь на электровелосипеде. Поэтому есть идея получать 12-15 В не линейным стабилизатором 317 а использовать для этих целей импульсный понижающий DC-DC step down стабилизатор. Потери должны сократиться раз в 10. Но есть и другие проблемы, например если из-за плохой надежности DC-DC step down сгорит, то есть все шансы что на его выходе где нам нужно 12-15 В, может оказаться все 54, с соответствующими последствиями....... Есть несколько решений данной проблемы, да и не проблема это вовсе, мелочь, а вот то, что рассчитанные до 60 В LM2596HVS дохнут при 55 В это уже проблема......<br />Инструменты которые я использую:<br />Лучший мультиметр для ремонта. НЕ дорого - <a rel="nofollow" target="_blank" href="http://www.elenblog.ru/DT9205A">http://www.elenblog.ru/DT9205A</a> (ОБЗОР- <a rel="nofollow" target="_blank" href="https://youtu.be/ll_4FBtqyTs">https://youtu.be/ll_4FBtqyTs</a> )<br />Лучший пинцет - нержавейка - <a rel="nofollow" target="_blank" href="http://www.elenblog.ru/NO_Titanium_Tweezers">http://www.elenblog.ru/NO_Titanium_Tweezers</a>  (ОБЗОР- <a rel="nofollow" target="_blank" href="https://youtu.be/Qv9SQs1g0o0">https://youtu.be/Qv9SQs1g0o0</a> )<br />Супер припой из Китая. MECHANIC 63/37 - <a rel="nofollow" target="_blank" href="http://www.elenblog.ru/Mechanic_63-37">http://www.elenblog.ru/Mechanic_63-37</a> (ОБЗОР- <a rel="nofollow" target="_blank" href="https://youtu.be/LcG5uDMaChs">https://youtu.be/LcG5uDMaChs</a> )<br />NC 559 (флюс из Китая) - <a rel="nofollow" target="_blank" href="http://www.elenblog.ru/AMTECH_flux_NC-559-UV">http://www.elenblog.ru/AMTECH_flux_NC-559-UV</a> (ОБЗОР- <a rel="nofollow" target="_blank" href="https://youtu.be/iS0DKpQNkEQ">https://youtu.be/iS0DKpQNkEQ</a> )<br />Atten SS 50 керамика или нихром? - <a rel="nofollow" target="_blank" href="http://www.elenblog.ru/AT_SS-50">http://www.elenblog.ru/AT_SS-50</a> (ОБЗОР- <a rel="nofollow" target="_blank" href="https://youtu.be/EXfB3pSpZ18">https://youtu.be/EXfB3pSpZ18</a> )<br />Коврик для пайки -  <a rel="nofollow" target="_blank" href="http://www.elenblog.ru/Soldering_Platform_230x180x3">http://www.elenblog.ru/Soldering_Platform_230x180x3</a>  (ОБЗОР- <a rel="nofollow" target="_blank" href="https://youtu.be/lCdFcK5_GiI">https://youtu.be/lCdFcK5_GiI</a> )<br />Фен для Пайки Микросхем - <a rel="nofollow" target="_blank" href="http://www.elenblog.ru/SAIKE8858_soldering_fan">http://www.elenblog.ru/SAIKE8858_soldering_fan</a> (ОБЗОР- <a rel="nofollow" target="_blank" href="https://youtu.be/e4X4bl64Ld0">https://youtu.be/e4X4bl64Ld0</a> )<br />Пузырёк для спирта - <a rel="nofollow" target="_blank" href="http://www.elenblog.ru/Bottles_30ml">http://www.elenblog.ru/Bottles_30ml</a> (ОБЗОР- <a rel="nofollow" target="_blank" href="https://youtu.be/qTcHVouN73c">https://youtu.be/qTcHVouN73c</a> )<br />Аккумуляторная Отвертка WOWSTICK - <a rel="nofollow" target="_blank" href="http://www.elenblog.ru/Wowstick_A1">http://www.elenblog.ru/Wowstick_A1</a>  (ОБЗОР- <a rel="nofollow" target="_blank" href="https://youtu.be/zJB3Q3zw2_M">https://youtu.be/zJB3Q3zw2_M</a> )<br />Качественный припой LAOA - <a rel="nofollow" target="_blank" href="http://www.elenblog.ru/LAOA_63">http://www.elenblog.ru/LAOA_63</a> (ОБЗОР- <a rel="nofollow" target="_blank" href="https://youtu.be/qSX9PTfTfPY">https://youtu.be/qSX9PTfTfPY</a> )<br />UT71E мультиметр цифровой высокой точности - <a rel="nofollow" target="_blank" href="http://www.elenblog.ru/UT71E">http://www.elenblog.ru/UT71E</a> (ОБЗОР- <a rel="nofollow" target="_blank" href="https://youtu.be/IC1vrbI1858">https://youtu.be/IC1vrbI1858</a> )<br />Блок питания GOPHERT CPS 3205 -  <a rel="nofollow" target="_blank" href="http://www.elenblog.ru/GOPHERT_CPS-3205">http://www.elenblog.ru/GOPHERT_CPS-3205</a>  (ОБЗОР- <a rel="nofollow" target="_blank" href="https://youtu.be/-B2nF9UyYqY">https://youtu.be/-B2nF9UyYqY</a> )<br />Блок Питания CPS 6011 - <a rel="nofollow" target="_blank" href="http://www.elenblog.ru/CPS-6011_60V_11A">http://www.elenblog.ru/CPS-6011_60V_11A</a>  (ОБЗОР- <a rel="nofollow" target="_blank" href="https://youtu.be/LTVhDbEYRxU">https://youtu.be/LTVhDbEYRxU</a> )<br />Паяльник TS100_65W - <a rel="nofollow" target="_blank" href="http://www.elenblog.ru/TS100_65W_Soldering_Iron">http://www.elenblog.ru/TS100_65W_Soldering_Iron</a>  (ОБЗОР-  )<br />8 разных инструментов для телефонов - <a rel="nofollow" target="_blank" href="http://www.elenblog.ru/8_In_1_Repair_Opening_Tools">http://www.elenblog.ru/8_In_1_Repair_Opening_Tools</a> (ОБЗОР- <a rel="nofollow" target="_blank" href="https://youtu.be/NGqCyFBvlwA">https://youtu.be/NGqCyFBvlwA</a> )<br />15 разных инструментов для телефонов - <a rel="nofollow" target="_blank" href="http://www.elenblog.ru/15_in_1_Opening_Repair_Tools">http://www.elenblog.ru/15_in_1_Opening_Repair_Tools</a> (ОБЗОР- <a rel="nofollow" target="_blank" href="https://youtu.be/pkyNprmjz0k">https://youtu.be/pkyNprmjz0k</a> )<br />Зажим для BGA - <a rel="nofollow" target="_blank" href="http://www.elenblog.ru/BGA_Holder">http://www.elenblog.ru/BGA_Holder</a> (ОБЗОР-  )<br />Шары для реболлинга - <a rel="nofollow" target="_blank" href="http://www.elenblog.ru/BGA_Solder_Balls_25K-bottle">http://www.elenblog.ru/BGA_Solder_Balls_25K-bottle</a> (ОБЗОР- <a rel="nofollow" target="_blank" href="https://youtu.be/MgDVvF7r57A">https://youtu.be/MgDVvF7r57A</a> )<br />Трафареты для реболлинга (набор малый) - <a rel="nofollow" target="_blank" href="http://www.elenblog.ru/BGA_Trafaret_Ali">http://www.elenblog.ru/BGA_Trafaret_Ali</a> (ОБЗОР- <a rel="nofollow" target="_blank" href="https://youtu.be/MgDVvF7r57A">https://youtu.be/MgDVvF7r57A</a> )<br />Чашка для реболлинга шаров - <a rel="nofollow" target="_blank" href="http://www.elenblog.ru/BGA_Soldering_BOWL">http://www.elenblog.ru/BGA_Soldering_BOWL</a>  (ОБЗОР-  )<br />ШТЕКЕР для наушников - <a rel="nofollow" target="_blank" href="http://www.elenblog.ru/3-5_mm_Plug_Audio_Jack_4_Pole">http://www.elenblog.ru/3-5_mm_Plug_Audio_Jack_4_Pole</a>  (ОБЗОР- <a rel="nofollow" target="_blank" href="https://youtu.be/LGkG4qLuEdw">https://youtu.be/LGkG4qLuEdw</a> )<br />Термоусадочная трубка (НАБОР) - <a rel="nofollow" target="_blank" href="http://www.elenblog.ru/Heat_Shrink">http://www.elenblog.ru/Heat_Shrink</a> (ОБЗОР-  )<br />Кусачки - <a rel="nofollow" target="_blank" href="http://www.elenblog.ru/Cutter_DX">http://www.elenblog.ru/Cutter_DX</a> (ОБЗОР- <a rel="nofollow" target="_blank" href="https://youtu.be/qC7918DM5SU">https://youtu.be/qC7918DM5SU</a>  )<br />Хвост для наушников - <a rel="nofollow" target="_blank" href="http://www.elenblog.ru/Cable_Headphone">http://www.elenblog.ru/Cable_Headphone</a> (ОБЗОР-  )<br />Отвертки jackly jk 6089 - <a rel="nofollow" target="_blank" href="http://www.elenblog.ru/Jackly_JK6089B">http://www.elenblog.ru/Jackly_JK6089B</a> (ОБЗОР- <a rel="nofollow" target="_blank" href="https://youtu.be/5ndO5_xhJBQ">https://youtu.be/5ndO5_xhJBQ</a> )<br />Присоска - <a rel="nofollow" target="_blank" href="http://www.elenblog.ru/Suction_Cup">http://www.elenblog.ru/Suction_Cup</a> (ОБЗОР-  )<br />Портативный ОСЦИЛЛОГРАФ JINHAN JDS2022A - <a rel="nofollow" target="_blank" href="http://www.elenblog.ru/JINHAN_JDS2022A_GB">http://www.elenblog.ru/JINHAN_JDS2022A_GB</a> (ОБЗОР- <a rel="nofollow" target="_blank" href="https://youtu.be/W0n70-8o-84">https://youtu.be/W0n70-8o-84</a> )<br />Тестер SMD компонентов - <a rel="nofollow" target="_blank" href="http://www.elenblog.ru/MASTECH_MS8910_Ali">http://www.elenblog.ru/MASTECH_MS8910_Ali</a> (ОБЗОР- <a rel="nofollow" target="_blank" href="https://youtu.be/Y4aObl43ku8">https://youtu.be/Y4aObl43ku8</a> )<br />Пенал для SMD - <a rel="nofollow" target="_blank" href="http://www.elenblog.ru/AideTek_BOXALL">http://www.elenblog.ru/AideTek_BOXALL</a> (ОБЗОР-  )<br />Щупы Для Мультиметра - <a rel="nofollow" target="_blank" href="http://www.elenblog.ru/Multimeter_Test_Probe">http://www.elenblog.ru/Multimeter_Test_Probe</a> (ОБЗОР- <a rel="nofollow" target="_blank" href="https://youtu.be/PzfqCwlxcuE">https://youtu.be/PzfqCwlxcuE</a> )<br />Пластиковые карты для разборки (5 шт) - <a rel="nofollow" target="_blank" href="http://www.elenblog.ru/Opening_Plastic_Card">http://www.elenblog.ru/Opening_Plastic_Card</a> (ОБЗОР- <a rel="nofollow" target="_blank" href="https://youtu.be/47kKkFIYXuM">https://youtu.be/47kKkFIYXuM</a> )<br />Отвертка для телефона крест PH00 (8800C) - <a rel="nofollow" target="_blank" href="http://www.elenblog.ru/Best_8800С_PH00_BG">http://www.elenblog.ru/Best_8800С_PH00_BG</a> (ОБЗОР- <a rel="nofollow" target="_blank" href="https://youtu.be/PCC3tbcGtWc">https://youtu.be/PCC3tbcGtWc</a> )<br /><br /><a rel="nofollow" target="_blank" href="https://youtu.be/x-H1TiNFlpc">https://youtu.be/x-H1TiNFlpc</a> - #3 BAFANG копирую детали, устраняю шум трещотки<br /><br />Electronics Engineering BLOG (<a rel="nofollow" target="_blank" href="http://ElEnBlog.ru)">http://ElEnBlog.ru)</a> в:<br />ВКонтакте - <a rel="nofollow" target="_blank" href="http://www.ElEnBlog.ru/VK">http://www.ElEnBlog.ru/VK</a><br />Одноклассники - <a rel="nofollow" target="_blank" href="http://www.ElEnBlog.ru/OK">http://www.ElEnBlog.ru/OK</a><br />Twitter - <a rel="nofollow" target="_blank" href="http://www.ElEnBlog.ru/Twitter">http://www.ElEnBlog.ru/Twitter</a><br />Instagram - <a rel="nofollow" target="_blank" href="http://www.ElEnBlog.ru/Instagram">http://www.ElEnBlog.ru/Instagram</a></div>
+                        <hr/>
+                    </div>
+                </div>
+                <div class="position-sticky fixed-top d-md-block d-none">
+                    <div align="center" class="py-2">
+
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-md-4">
+            <div class="mb-4">
+                <div class="resp-container py-3" id="sidebar_300"></div>
+            </div>
+							<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/the-truth-about-premium-economy-tested-on-every-us-airline.html">The TRUTH About PREMIUM ECONOMY (Tested on EVERY US Airline)</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/naksueksaaaephthysaawsudswy-duengkhwaamsnaicchceophanlaanaelwklaayepnphuuch.html">นักศึกษาแพทย์สาวสุดสวย ดึงความสนใจCEOพันล้านแล้วกลายเป็นผู้ช่วยของเขา ที่แท้เธอคือผู้หญิงในคืนนั้น!</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/i-built-my-own-home-theater-speakers-for-a-fraction-of-the-price-celestion.html">I Built My Own Home Theater Speakers For A Fraction Of The Price - Celestion H2Ws</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/lungdiiaicch-ekbkhyaecch-aehwnaeplk-l-nge-aaaipkhaayhwangaekh-50-000-ruuraa.html">ลุงดีใจ เก็บขยะเจอแหวนแปลกๆ ลองเอาไปขายหวังแค่ 50,000 รู้ราคาขนลุกทั้งตัว! 42-SS</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/kompakt-disk-zapis-dannye-i.html">Компакт диск: запись, данные и...</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/saarkhdii-naklaaaehngewhaa-nkaechngaechw-ehyiiywhng-n-nkhuuk-nktakhaabdng-e.html">สารคดี นักล่าแห่งเวหา นกแซงแซว เหยี่ยวหงอน นกฮูก นกตะขาบดง เหยี่ยวค้างคาว</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/kladbishche-mersedesov-skol-ko-my-na-etom-zarabotaem-kopim-na-ferrari.html">КЛАДБИЩЕ МЕРСЕДЕСОВ - Сколько мы на этом ЗАРАБОТАЕМ?! Копим на Феррари</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/ii-mashinnoe-obuchenie-neiroseti-chto-est-chto-bol-shoi-razbor.html">ИИ, машинное обучение, НЕЙРОСЕТИ, Что есть что? | БОЛЬШОЙ РАЗБОР</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/tupo-samyi-bystryi-i-luchshii-smartfon-u-realme.html">Тупо Самый Быстрый и Лучший Смартфон у Realme!!!!</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/windows-7-opasno-li-teper-ei-pol-zovat-sia.html">Windows 7 - опасно ли теперь ей пользоваться?</a>
+                    </div>
+                    
+            </div>
+    </div>
+    </div>
+    <footer class="mt-auto bg-white pt-4">
+        <div class="container-fluid text-center text-md-left">
+            <div class="row">
+                <div class="col-md-6 mt-md-0 mt-3">
+                    <h5 class="text-uppercase">AsudoKLO Network</h5>
+                </div>
+                <hr class="clearfix w-100 d-md-none pb-3">
+                <div class="col-md-3 mb-md-0 mb-3">
+                    <h5>Privacy & Terms</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="">DMCA</a></li>
+                        <li><a href="">Privacy</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3 mb-md-0 mb-3">
+                    <h5>Links</h5>
+                    <ul class="list-unstyled">
+
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="text-center py-3"> © Copyright : BSD</div>
+    </footer>
+    <script async="" src="https://asudoklo.github.io/js/app.js"></script>
+    <script type="text/javascript" src="https://responsivethemesstatic.github.io/static/wp.js"></script>
+    <script type="text/javascript">
+        if(!Histats_variables){var Histats_variables=[];}
+        Histats_variables.push("tags","https://asudoklo.github.io?ttt");
+        var _Hasync= _Hasync|| [];
+        _Hasync.push(['Histats.start', '1,4360507,4,0,0,0,00000000']);
+        _Hasync.push(['Histats.fasi', '1']);
+        _Hasync.push(['Histats.track_hits', '']);
+        (function() {
+        var hs = document.createElement('script'); hs.type = 'text/javascript'; hs.async = true;
+        hs.src = ('//s10.histats.com/js15_as.js');
+        (document.getElementsByTagName('head')[0] || document.getElementsByTagName('body')[0]).appendChild(hs);
+        })();
+    </script>
+</body>
+</html>

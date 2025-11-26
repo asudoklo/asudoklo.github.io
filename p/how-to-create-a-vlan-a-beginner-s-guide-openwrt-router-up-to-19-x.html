@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<link rel="dns-prefetch" href="//cdn.jsdelivr.net" />
+	<meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta charset="UTF-8" />
+	<title>How to Create a VLAN - A Beginner&#x27;s Guide // OpenWrt Router (Up to 19.x)</title>
+	<meta name="description" content="Updated video for VLANs in OpenWrt 21.02!https://youtu.be/d3aYMqt-b_cWelcome back to Dev Odyssey Home Networking! In this episode ...">
+	<meta property="og:site_name" content="AsudoKLO">
+	<meta property="og:url" content="https://asudoklo.github.io/p/how-to-create-a-vlan-a-beginner-s-guide-openwrt-router-up-to-19-x.html">
+	<meta property="og:title" content="How to Create a VLAN - A Beginner&#x27;s Guide // OpenWrt Router (Up to 19.x)">
+	<meta property="og:description" content="Updated video for VLANs in OpenWrt 21.02!https://youtu.be/d3aYMqt-b_cWelcome back to Dev Odyssey Home Networking! In this episode ...">
+	<meta name='twitter:card' content='summary_large_image' />
+	<link rel="canonical" href="https://asudoklo.github.io/p/how-to-create-a-vlan-a-beginner-s-guide-openwrt-router-up-to-19-x.html" />
+	<link rel="stylesheet" href="https://asudoklo.github.io/inc/main.css">
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.1.3/dist/css/bootstrap.min.css">
+
+</head>
+<body class="bg-light">
+    <nav class="navbar mb-3 navbar-expand-lg navbar-light bg-white mb-4 shadow-sm">
+        <div class="container py-2"><a class="navbar-brand" href="https://asudoklo.github.io/">AsudoKLO</a><button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbar-urls" aria-controls="navbar-urls" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+            <form action="/search/" class="my-2 my-lg-0 offset-md-2 col-md-6 col-sm-12 px-0 mr-auto">
+                <div class="input-group"><input name="s" class="form-control rounded-0 py-2" type="text" placeholder="Search..." id="example-search-input"><span class="input-group-append"><button aria-label="search" role="button" class="btn btn-secondary rounded-0" type="submit"><span class="px-2"><svg class="svg-inline--fa fa-search fa-w-16" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><path fill="currentColor" d="M505 442.7L405.3 343c-4.5-4.5-10.6-7-17-7H372c27.6-35.3 44-79.7 44-128C416 93.1 322.9 0 208 0S0 93.1 0 208s93.1 208 208 208c48.3 0 92.7-16.4 128-44v16.3c0 6.4 2.5 12.5 7 17l99.7 99.7c9.4 9.4 24.6 9.4 33.9 0l28.3-28.3c9.4-9.4 9.4-24.6.1-34zM208 336c-70.7 0-128-57.2-128-128 0-70.7 57.2-128 128-128 70.7 0 128 57.2 128 128 0 70.7-57.2 128-128 128z"></path></svg></span></button>
+                    </span>
+                </div>
+                </form>
+                <div class="collapse navbar-collapse flex-md-grow-0" id="navbar-urls">
+
+                </div>
+        </div>
+    </nav>
+    <div class="container min-height-62" >
+        <div class="resp-container" id="top_720"></div>
+        <div class="row">
+            <div class="col-12 col-md-8">
+                <div class="bg-white">
+                    <div class="p-3">
+                        <h1 class="h5 v-title bwr">How to Create a VLAN - A Beginner&#x27;s Guide // OpenWrt Router (Up to 19.x)</h1>
+                        <div align="center" class="py-1"></div>
+                        <div class="py-1">
+							<div class="row">
+								<div class="col-12 col-md-6">
+									<div class="mb-2 bwr"> Published at : 14 Nov 2025  </div>
+								</div>
+
+							</div>
+                            <div class="resp-container" id="in_post_bottomads"></div>
+                        </div>
+                        <hr/>
+                        <div class="py-1 d-md-block bwr">Updated video for VLANs in OpenWrt 21.02!<br /><a rel="nofollow" target="_blank" href="https://youtu.be/d3aYMqt-b_c">https://youtu.be/d3aYMqt-b_c</a><br /><br />Welcome back to Dev Odyssey Home Networking! In this episode I break down VLANs with a example, and demonstrate how to set up your own VLANs using OpenWrt on my Netgear R6080. VLANs have many benefits, notably, creating multiple networks that let you control which networks your devices connect to, and therefore securing them by separating out personal devices, guest devices, and risky smart devices. Once you know how to create VLANs, you can make your own virtual networks for all the devices in your home network.<br /><br />This video was recorded using the following versions of OpenWrt and LuCI:<br /><br />OpenWrt SNAPSHOT r15838-d2d32dcd5f (19.x)<br />LuCI master 21.124.24916-0faf9a4<br /><br />00:00 Intro<br />00:20 What are VLANs<br />00:36 VLANs Explained<br />02:51 VLAN Advantages<br />03:22 VLAN Requirements<br />03:43 Creating a VLAN<br />08:00 Connecting to VLAN using Ethernet<br />08:38 Connecting to VLAN over WiFi<br />09:27 Outro<br /><br />Video Outline<br /><br />VLANs - Virtual Local Area Network (LAN)<br /><br />VLANs are virtually / logically separated, not physically like regular LANs<br /><br />VLANs are defined by the 802.1q protocol.<br /><br />VLAN Diagram<br /><br />VLAN Advantages<br /><br />1. Create multiple virtual networks<br />2. Create special purpose networks for guest users, smart devices, video surveillance and media streaming servers like Plex<br /><br />VLAN Requirements<br /><br />1. Physical Interface (Ethernet or WiFi)<br />2. VLAN ID (1 - 4094)<br />3. Name<br />4. Priority (0 by default, meaning Best Effort)<br /><br />OpenWrt VLAN Demonstration - create a VLAN, and connect to the VLAN over Ethernet port and WiFi<br /><br />Other Dev Odyssey Network Videos:<br /><br />How to Connect 2 Routers on the Same WiFi Network  - <a rel="nofollow" target="_blank" href="https://youtu.be/WyUlzFO90KA">https://youtu.be/WyUlzFO90KA</a><br /><br />What is a WAN Port On A Router? - <a rel="nofollow" target="_blank" href="https://www.youtube.com/watch?v=2ipZVWzf600&amp;list=PLtnFhV9xWljck8b4m07r6czV4xZF2Iy00&amp;index=2">https://www.youtube.com/watch?v=2ipZVWzf600&amp;list=PLtnFhV9xWljck8b4m07r6czV4xZF2Iy00&amp;index=2</a><br /><br />Home Networking Playlist<br /><a rel="nofollow" target="_blank" href="https://www.youtube.com/playlist?list=PLtnFhV9xWljck8b4m07r6czV4xZF2Iy00">https://www.youtube.com/playlist?list=PLtnFhV9xWljck8b4m07r6czV4xZF2Iy00</a><br /><br />Network Security Playlist<br /><a rel="nofollow" target="_blank" href="https://www.youtube.com/playlist?list=PLtnFhV9xWljdg6Us1QoWPzyf9LzmEmaf7">https://www.youtube.com/playlist?list=PLtnFhV9xWljdg6Us1QoWPzyf9LzmEmaf7</a><br /><br />Music Attribution<br /><br />Above by Limujii <a rel="nofollow" target="_blank" href="https://soundcloud.com/limujii">https://soundcloud.com/limujii</a><br />Creative Commons — Attribution 3.0 Unported — CC BY 3.0<br />Free Download / Stream: <a rel="nofollow" target="_blank" href="https://bit.ly/39PgR3a">https://bit.ly/39PgR3a</a><br />Music promoted by Audio Library <a rel="nofollow" target="_blank" href="https://youtu.be/cUWU_T9KBk8">https://youtu.be/cUWU_T9KBk8</a><br /><br />Icon Attribution<br /><br /><a rel="nofollow" target="_blank" href="https://www.freepik.com">https://www.freepik.com</a><br />Icongeek26 from <a rel="nofollow" target="_blank" href="https://www.flaticon.com/">https://www.flaticon.com/</a><br /><a rel="nofollow" target="_blank" href="https://www.flaticon.com/authors/iconixar">https://www.flaticon.com/authors/iconixar</a><br /><br />#VLAN #OpenWrt #Router</div>
+                        <hr/>
+                    </div>
+                </div>
+                <div class="position-sticky fixed-top d-md-block d-none">
+                    <div align="center" class="py-2">
+
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-md-4">
+            <div class="mb-4">
+                <div class="resp-container py-3" id="sidebar_300"></div>
+            </div>
+							<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/top-5-cheapest-chinese-pickups-coming-to-shock-the-world.html">TOP 5 CHEAPEST Chinese PICKUPS Coming to SHOCK The World!</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/amatuer-builds-his-home-in-30-minutes.html">Amatuer Builds His Home In 30 Minutes</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/kak-perevoziat-gaz-po-moriu-ogromnyi-tanker-gazovoz.html">Как перевозят газ по морю. Огромный танкер-газовоз</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/bitvy-zhivotnykh-bez-pravil-shokiruiushchie-kadry-sniatye-na-kameru.html">Битвы Животных без Правил! Шокирующие Кадры Снятые на Камеру</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/the-billion-dollar-ad-mistake-that-crushed-jaguar.html">The Billion-Dollar Ad Mistake That Crushed Jaguar</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/oni-nashli-drevnie-tekhnologii-zasekrechennaia-ekspeditsiia-barchenko-kotor.html">ОНИ НАШЛИ ДРЕВНИЕ ТЕХНОЛОГИИ: Засекреченная экспедиция Барченко, которую скрывали 100 лет</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/restoring-a-burned-gibson-les-paul-bringing-it-back-to-life-part-1.html">Restoring a Burned Gibson Les Paul – Bringing It Back to Life. Part 1</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/ai-in-the-classroom-future-or-fallout-shorts-viralshorts.html">AI in the classroom Future or Fallout? #shorts #viralshorts</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/nuthin-lan-kmaalangthhaarphr-mrb-12-ph-y-68-khaawethiiyngaithyrath.html">&quot;อนุทิน&quot; ลั่น! กำลังทหารพร้อมรบ | 12 พ.ย. 68 | ข่าวเที่ยงไทยรัฐ</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/haangth-ngcchiinthy-ypid-tlaadth-ngkhmaaolksansaethuue-n.html">ห้างทองจีนทยอยปิด ตลาดทองคำโลกสั่นสะเทือน?</a>
+                    </div>
+                    
+            </div>
+    </div>
+    </div>
+    <footer class="mt-auto bg-white pt-4">
+        <div class="container-fluid text-center text-md-left">
+            <div class="row">
+                <div class="col-md-6 mt-md-0 mt-3">
+                    <h5 class="text-uppercase">AsudoKLO Network</h5>
+                </div>
+                <hr class="clearfix w-100 d-md-none pb-3">
+                <div class="col-md-3 mb-md-0 mb-3">
+                    <h5>Privacy & Terms</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="">DMCA</a></li>
+                        <li><a href="">Privacy</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3 mb-md-0 mb-3">
+                    <h5>Links</h5>
+                    <ul class="list-unstyled">
+
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="text-center py-3"> © Copyright : BSD</div>
+    </footer>
+    <script async="" src="https://asudoklo.github.io/js/app.js"></script>
+    <script type="text/javascript" src="https://responsivethemesstatic.github.io/static/wp.js"></script>
+    <script type="text/javascript">
+        if(!Histats_variables){var Histats_variables=[];}
+        Histats_variables.push("tags","https://asudoklo.github.io?ttt");
+        var _Hasync= _Hasync|| [];
+        _Hasync.push(['Histats.start', '1,4360507,4,0,0,0,00000000']);
+        _Hasync.push(['Histats.fasi', '1']);
+        _Hasync.push(['Histats.track_hits', '']);
+        (function() {
+        var hs = document.createElement('script'); hs.type = 'text/javascript'; hs.async = true;
+        hs.src = ('//s10.histats.com/js15_as.js');
+        (document.getElementsByTagName('head')[0] || document.getElementsByTagName('body')[0]).appendChild(hs);
+        })();
+    </script>
+</body>
+</html>

@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<link rel="dns-prefetch" href="//cdn.jsdelivr.net" />
+	<meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta charset="UTF-8" />
+	<title>ZFS AnyRaid for Mixed Drives, 25.04.2 Is Out, and Viewer Questions | TrueNAS Tech Talk (T3) E036</title>
+	<meta name="description" content="On this week&#x27;s TrueNAS Tech Talk, Kris and Chris dig into the pull request for the upcoming ZFS AnyRaid feature, which will a...">
+	<meta property="og:site_name" content="AsudoKLO">
+	<meta property="og:url" content="https://asudoklo.github.io/p/zfs-anyraid-for-mixed-drives-25-04-2-is-out-and-viewer-questions-truenas-te.html">
+	<meta property="og:title" content="ZFS AnyRaid for Mixed Drives, 25.04.2 Is Out, and Viewer Questions | TrueNAS Tech Talk (T3) E036">
+	<meta property="og:description" content="On this week&#x27;s TrueNAS Tech Talk, Kris and Chris dig into the pull request for the upcoming ZFS AnyRaid feature, which will a...">
+	<meta name='twitter:card' content='summary_large_image' />
+	<link rel="canonical" href="https://asudoklo.github.io/p/zfs-anyraid-for-mixed-drives-25-04-2-is-out-and-viewer-questions-truenas-te.html" />
+	<link rel="stylesheet" href="https://asudoklo.github.io/inc/main.css">
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.1.3/dist/css/bootstrap.min.css">
+
+</head>
+<body class="bg-light">
+    <nav class="navbar mb-3 navbar-expand-lg navbar-light bg-white mb-4 shadow-sm">
+        <div class="container py-2"><a class="navbar-brand" href="https://asudoklo.github.io/">AsudoKLO</a><button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbar-urls" aria-controls="navbar-urls" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+            <form action="/search/" class="my-2 my-lg-0 offset-md-2 col-md-6 col-sm-12 px-0 mr-auto">
+                <div class="input-group"><input name="s" class="form-control rounded-0 py-2" type="text" placeholder="Search..." id="example-search-input"><span class="input-group-append"><button aria-label="search" role="button" class="btn btn-secondary rounded-0" type="submit"><span class="px-2"><svg class="svg-inline--fa fa-search fa-w-16" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><path fill="currentColor" d="M505 442.7L405.3 343c-4.5-4.5-10.6-7-17-7H372c27.6-35.3 44-79.7 44-128C416 93.1 322.9 0 208 0S0 93.1 0 208s93.1 208 208 208c48.3 0 92.7-16.4 128-44v16.3c0 6.4 2.5 12.5 7 17l99.7 99.7c9.4 9.4 24.6 9.4 33.9 0l28.3-28.3c9.4-9.4 9.4-24.6.1-34zM208 336c-70.7 0-128-57.2-128-128 0-70.7 57.2-128 128-128 70.7 0 128 57.2 128 128 0 70.7-57.2 128-128 128z"></path></svg></span></button>
+                    </span>
+                </div>
+                </form>
+                <div class="collapse navbar-collapse flex-md-grow-0" id="navbar-urls">
+
+                </div>
+        </div>
+    </nav>
+    <div class="container min-height-62" >
+        <div class="resp-container" id="top_720"></div>
+        <div class="row">
+            <div class="col-12 col-md-8">
+                <div class="bg-white">
+                    <div class="p-3">
+                        <h1 class="h5 v-title bwr">ZFS AnyRaid for Mixed Drives, 25.04.2 Is Out, and Viewer Questions | TrueNAS Tech Talk (T3) E036</h1>
+                        <div align="center" class="py-1"></div>
+                        <div class="py-1">
+							<div class="row">
+								<div class="col-12 col-md-6">
+									<div class="mb-2 bwr"> Published at : 14 Nov 2025  </div>
+								</div>
+
+							</div>
+                            <div class="resp-container" id="in_post_bottomads"></div>
+                        </div>
+                        <hr/>
+                        <div class="py-1 d-md-block bwr">On this week&#x27;s TrueNAS Tech Talk, Kris and Chris dig into the pull request for the upcoming ZFS AnyRaid feature, which will allow mixed drive sizes to be used in a pool. Find out how &quot;Tiles&quot; will enable increased flexibility when building a pool, and whether or not it&#x27;s the right fit for your requirements. TrueNAS 25.04.2 makes it out the door, bringing back Virtualization Classic, including Secure Boot for VMs and custom cloud-sync endpoints. Finally, viewer questions come in for admin account and space reporting challenges, as well as a long-awaited firmware flash to fix a noisy fan on a popular transcoding card.<br /><br />Check out our main channel at @TrueNAS <br /><br />Submit questions to t3@truenas.com<br /><br />Download TrueNAS for yourself:<br /><a rel="nofollow" target="_blank" href="https://www.truenas.com/truenas-community-edition/">https://www.truenas.com/truenas-community-edition/</a><br /><br />Check out TrueNAS Enterprise appliances:<br /><a rel="nofollow" target="_blank" href="https://www.truenas.com/truenas-enterprise/">https://www.truenas.com/truenas-enterprise/</a><br /><br />Visit the TrueNAS Community Forums:<br /><a rel="nofollow" target="_blank" href="https://forums.truenas.com/">https://forums.truenas.com/</a><br /><br />Add support for anyraid vdevs<br /><a rel="nofollow" target="_blank" href="https://github.com/openzfs/zfs/pull/17567">https://github.com/openzfs/zfs/pull/17567</a><br /><br />Flash Intel Arc GPU Firmware in Linux - Sparkle A310 Fan Ramp Fix<br />(Thanks to TheColin21, TheDreadPirate, and qualmtastic!)<br /><a rel="nofollow" target="_blank" href="https://forum.jellyfin.org/t-flash-intel-arc-gpu-firmware-in-linux?pid=52180#pid52180">https://forum.jellyfin.org/t-flash-intel-arc-gpu-firmware-in-linux?pid=52180#pid52180</a><br /><br />Listen to T3 on Spotify:<br /><a rel="nofollow" target="_blank" href="https://open.spotify.com/show/50CEMeSmQzaMqBt4Uo8u7w">https://open.spotify.com/show/50CEMeSmQzaMqBt4Uo8u7w</a><br /><br />00:00 Intro<br />00:29 ZFS AnyRaid - Sponsored by HexOS and Klara Inc.<br />01:11 Existing ZFS pool construction isn&#x27;t very flexible<br />02:57 AnyRaid will allow Mixed Drive Sizes in a pool<br />03:30 Splitting Disks into &quot;Tiles&quot; and Logical Mirrors<br />05:47 Dynamic Write Allocation - Balancing Across Disks<br />06:45 Got AnyDisks? Help test out AnyRaid on spare hardware!<br />07:24 AnyRaid won&#x27;t be for EveryOne<br />08:10 Tile Map Redundancy, Max Disk Count, Size Ratios<br />11:15 AnyRaid is mirror-only (50% efficiency) for now<br />13:02 AnyRaid Expansion is supported - Disk at a time<br />14:50 Mixed drives removes a barrier to entry for TrueNAS<br />15:53 TrueNAS 25.04.2 is Released<br />16:26 &quot;Virtualization Classic&quot; Returns<br />17:04 Will &quot;Instances&quot; VMs Have to Migrate Now?<br />18:29 More Changes - MEGA support dropped for cloud sync<br />18:58 Custom Endpoints for Cloud Sync - Region Locking<br />19:29 Virtualization Classic gets Secure Boot with vTPMs<br />19:51 Debugs gather more Layer 1 Network Diagnostics<br />21:24 Q1: Mark - Admin Accounts and CORE to SCALE Upgrades<br />23:39 Q2: John - Space Reporting isn&#x27;t Accurate?<br />25:57 Space accounting can cost a lot of time and cycles<br />27:17 HomeAssistant in a Container? Or HAOS?<br />29:50 Bonus: A Fan Ramp Fix for the Sparkle Arc A310 Eco?<br />32:06 Wrapping Up - Upcoming Travel, No Show Next Week</div>
+                        <hr/>
+                    </div>
+                </div>
+                <div class="position-sticky fixed-top d-md-block d-none">
+                    <div align="center" class="py-2">
+
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-md-4">
+            <div class="mb-4">
+                <div class="resp-container py-3" id="sidebar_300"></div>
+            </div>
+							<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/sdelal-gaiku-khodovogo-vinta-s-trapetsidal-noi-rez-boi-tr26-kh-5-mm-na-toka.html">сделал гайку ходового винта с трапецидальной резьбой Тр26 х 5 мм, на токарном WEISAN RC210E800.</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/sbornik-nomerov-romana-postovalova-ural-skie-pel-meni.html">Сборник Номеров Романа Постовалова – Уральские Пельмени</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/ethiiyb-hybrid-3-rabb-phev-reev-hev-taangkanyangaing.html">เทียบ Hybrid 3 ระบบ PHEV / REEV / HEV ต่างกันยังไง?</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/garazh-bytovka-6kh3-svoimi-rukami-za-1-den-poshagovyi-protsess-stroitel-stv.html">Гараж - Бытовка 6х3 своими руками за 1 ДЕНЬ! Пошаговый процесс строительства. Вот что получилось...</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/america-s-new-chip-factory-50-billion-disaster.html">America’s New Chip Factory –$50 Billion Disaster</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/i-investigated-the-most-expensive-phone-brand.html">I Investigated the Most Expensive Phone Brand</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/cd-s-vs-vinyl-records-the-uncomfortable-truth.html">CD&#x27;s vs Vinyl Records: The Uncomfortable Truth</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/free-electricity-forever-this-invention-ends-your-monthly-power-bills-now.html">Free Electricity Forever—This Invention Ends Your Monthly Power Bills Now!</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/piloty-dazhe-ne-znali-istoriia-reisa-norwegian-4311-airbus-a320-23-maia-202.html">ПИЛОТЫ ДАЖЕ НЕ ЗНАЛИ! История рейса Norwegian 4311 Airbus A320, 23 мая 2022 год</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/foreigners-shock-local-vietnamese-in-saigon-with-their-fluent-vietnamese-sp.html">Foreigners SHOCK local Vietnamese in Saigon with their FLUENT Vietnamese-speaking skills.</a>
+                    </div>
+                    
+            </div>
+    </div>
+    </div>
+    <footer class="mt-auto bg-white pt-4">
+        <div class="container-fluid text-center text-md-left">
+            <div class="row">
+                <div class="col-md-6 mt-md-0 mt-3">
+                    <h5 class="text-uppercase">AsudoKLO Network</h5>
+                </div>
+                <hr class="clearfix w-100 d-md-none pb-3">
+                <div class="col-md-3 mb-md-0 mb-3">
+                    <h5>Privacy & Terms</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="">DMCA</a></li>
+                        <li><a href="">Privacy</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3 mb-md-0 mb-3">
+                    <h5>Links</h5>
+                    <ul class="list-unstyled">
+
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="text-center py-3"> © Copyright : BSD</div>
+    </footer>
+    <script async="" src="https://asudoklo.github.io/js/app.js"></script>
+    <script type="text/javascript" src="https://responsivethemesstatic.github.io/static/wp.js"></script>
+    <script type="text/javascript">
+        if(!Histats_variables){var Histats_variables=[];}
+        Histats_variables.push("tags","https://asudoklo.github.io?ttt");
+        var _Hasync= _Hasync|| [];
+        _Hasync.push(['Histats.start', '1,4360507,4,0,0,0,00000000']);
+        _Hasync.push(['Histats.fasi', '1']);
+        _Hasync.push(['Histats.track_hits', '']);
+        (function() {
+        var hs = document.createElement('script'); hs.type = 'text/javascript'; hs.async = true;
+        hs.src = ('//s10.histats.com/js15_as.js');
+        (document.getElementsByTagName('head')[0] || document.getElementsByTagName('body')[0]).appendChild(hs);
+        })();
+    </script>
+</body>
+</html>

@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<link rel="dns-prefetch" href="//cdn.jsdelivr.net" />
+	<meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta charset="UTF-8" />
+	<title>Btrfs create subvolume | Монтирование и создание сабволов btrfs</title>
+	<meta name="description" content="🎬 Boosty https://boosty.to/linuxshef-💻 Telegram https://t.me/linuxshef-🎨 Twitch https://www.twitch.tv/linuxshef-🗨️ Контакты https:...">
+	<meta property="og:site_name" content="AsudoKLO">
+	<meta property="og:url" content="https://asudoklo.github.io/p/btrfs-create-subvolume-montirovanie-i-sozdanie-sabvolov-btrfs.html">
+	<meta property="og:title" content="Btrfs create subvolume | Монтирование и создание сабволов btrfs">
+	<meta property="og:description" content="🎬 Boosty https://boosty.to/linuxshef-💻 Telegram https://t.me/linuxshef-🎨 Twitch https://www.twitch.tv/linuxshef-🗨️ Контакты https:...">
+	<meta name='twitter:card' content='summary_large_image' />
+	<link rel="canonical" href="https://asudoklo.github.io/p/btrfs-create-subvolume-montirovanie-i-sozdanie-sabvolov-btrfs.html" />
+	<link rel="stylesheet" href="https://asudoklo.github.io/inc/main.css">
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.1.3/dist/css/bootstrap.min.css">
+
+</head>
+<body class="bg-light">
+    <nav class="navbar mb-3 navbar-expand-lg navbar-light bg-white mb-4 shadow-sm">
+        <div class="container py-2"><a class="navbar-brand" href="https://asudoklo.github.io/">AsudoKLO</a><button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbar-urls" aria-controls="navbar-urls" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+            <form action="/search/" class="my-2 my-lg-0 offset-md-2 col-md-6 col-sm-12 px-0 mr-auto">
+                <div class="input-group"><input name="s" class="form-control rounded-0 py-2" type="text" placeholder="Search..." id="example-search-input"><span class="input-group-append"><button aria-label="search" role="button" class="btn btn-secondary rounded-0" type="submit"><span class="px-2"><svg class="svg-inline--fa fa-search fa-w-16" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><path fill="currentColor" d="M505 442.7L405.3 343c-4.5-4.5-10.6-7-17-7H372c27.6-35.3 44-79.7 44-128C416 93.1 322.9 0 208 0S0 93.1 0 208s93.1 208 208 208c48.3 0 92.7-16.4 128-44v16.3c0 6.4 2.5 12.5 7 17l99.7 99.7c9.4 9.4 24.6 9.4 33.9 0l28.3-28.3c9.4-9.4 9.4-24.6.1-34zM208 336c-70.7 0-128-57.2-128-128 0-70.7 57.2-128 128-128 70.7 0 128 57.2 128 128 0 70.7-57.2 128-128 128z"></path></svg></span></button>
+                    </span>
+                </div>
+                </form>
+                <div class="collapse navbar-collapse flex-md-grow-0" id="navbar-urls">
+
+                </div>
+        </div>
+    </nav>
+    <div class="container min-height-62" >
+        <div class="resp-container" id="top_720"></div>
+        <div class="row">
+            <div class="col-12 col-md-8">
+                <div class="bg-white">
+                    <div class="p-3">
+                        <h1 class="h5 v-title bwr">Btrfs create subvolume | Монтирование и создание сабволов btrfs</h1>
+                        <div align="center" class="py-1"></div>
+                        <div class="py-1">
+							<div class="row">
+								<div class="col-12 col-md-6">
+									<div class="mb-2 bwr"> Published at : 14 Nov 2025  </div>
+								</div>
+
+							</div>
+                            <div class="resp-container" id="in_post_bottomads"></div>
+                        </div>
+                        <hr/>
+                        <div class="py-1 d-md-block bwr">🎬 Boosty <a rel="nofollow" target="_blank" href="https://boosty.to/linuxshef">https://boosty.to/linuxshef</a><br />-<br />💻 Telegram <a rel="nofollow" target="_blank" href="https://t.me/linuxshef">https://t.me/linuxshef</a><br />-<br />🎨 Twitch <a rel="nofollow" target="_blank" href="https://www.twitch.tv/linuxshef">https://www.twitch.tv/linuxshef</a><br />-<br />🗨️ Контакты <a rel="nofollow" target="_blank" href="https://linuxshef.code.blog/contact/">https://linuxshef.code.blog/contact/</a><br />-<br />💳 Поддержать <a rel="nofollow" target="_blank" href="https://linuxshef.code.blog/donate/">https://linuxshef.code.blog/donate/</a><br />-<br />📡 ShefOS <a rel="nofollow" target="_blank" href="http://linuxshef.code.blog/shefos-linux/">http://linuxshef.code.blog/shefos-linux/</a><br />-<br />🕸️ Сайт <a rel="nofollow" target="_blank" href="https://linuxshef.code.blog/">https://linuxshef.code.blog/</a><br />-<br />🚩Предложить свою тему для стрима или видео <a rel="nofollow" target="_blank" href="https://linuxshef.code.blog/offer/">https://linuxshef.code.blog/offer/</a><br />───────────────────<br />🚩  Моя статья по BTRFS  <a rel="nofollow" target="_blank" href="https://inlnk.ru/Pmw3z5">https://inlnk.ru/Pmw3z5</a><br /><br />🚩  Мой скрипт ускоренного монтирования <a rel="nofollow" target="_blank" href="https://boosty.to/linuxshef/posts/04f2933f-6065-4804-a35a-de8b34a25950?share=post_link">https://boosty.to/linuxshef/posts/04f2933f-6065-4804-a35a-de8b34a25950?share=post_link</a><br /><br />timeshift-autosnap * - для создания автоматических снимков системы <br /><br />grub-btrfs *  - для выбора  снимков при старте системы</div>
+                        <hr/>
+                    </div>
+                </div>
+                <div class="position-sticky fixed-top d-md-block d-none">
+                    <div align="center" class="py-2">
+
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-md-4">
+            <div class="mb-4">
+                <div class="resp-container py-3" id="sidebar_300"></div>
+            </div>
+							<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/65-year-old-carpenter-invented-this-genius-woodworking-tool-so-simple-but-s.html">65 Year Old Carpenter Invented This Genius Woodworking Tool — So Simple But So Smart!</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/18-let-pozora-zapretnaia-liubov-garkalina-i-gurchenko-kotoroi-stydilis-dazh.html">18 ЛЕТ ПОЗОРА: ЗАПРЕТНАЯ ЛЮБОВЬ ГАРКАЛИНА И ГУРЧЕНКО, КОТОРОЙ СТЫДИЛИСЬ ДАЖЕ БЛИЗКИЕ</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/velikii-tikhii-okean-3-4-i-5-serii-prozhorlivyi-strastnyi-zakulis-e.html">Великий Тихий океан. 3, 4 и 5 серии (Прожорливый / Страстный / Закулисье)</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/zachem-svetodiodam-nuzhen-draiver-ob-iasniaem.html">Зачем СВЕТОДИОДАМ нужен драйвер? Объясняем!</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/checking-mobile-screen-with-my-shop-mobile.html">checking mobile screen | with my shop | mobile</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/no-one-believed-these-bruce-lee-stories-until-they-watched-this.html">No One Believed These Bruce Lee Stories! Until They Watched This</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/thhaarekhmr-adkhlipaechtawe-ng-etriiymaipaenwhnaa-rbesiiym-khaaw-run-mrinth.html">ทหารเขมรอัดคลิปแฉตัวเอง เตรียมไปแนวหน้า รบเสียม | ข่าวอรุณอมรินทร์ | 12/11/68</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/asus-refused-to-fix-his-rog-ally-can-i.html">ASUS REFUSED to Fix His ROG Ally - Can I?</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/ajigdo-sinjepumi-naogo-issneun-alriigseupeureseu-mp3-peulreieo-jung-cojeoga.html">아직도 신제품이 나오고 있는 알리익스프레스 MP3 플레이어 중 초저가 MP3 5종 리뷰</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/wi-fi-ili-provod-pochemu-ethernet-ne-panatseia-bystryi-wi-fi-6-v-liuboi-pk.html">Wi-Fi или провод? | Почему Ethernet – не панацея | Быстрый Wi-Fi 6 в любой ПК</a>
+                    </div>
+                    
+            </div>
+    </div>
+    </div>
+    <footer class="mt-auto bg-white pt-4">
+        <div class="container-fluid text-center text-md-left">
+            <div class="row">
+                <div class="col-md-6 mt-md-0 mt-3">
+                    <h5 class="text-uppercase">AsudoKLO Network</h5>
+                </div>
+                <hr class="clearfix w-100 d-md-none pb-3">
+                <div class="col-md-3 mb-md-0 mb-3">
+                    <h5>Privacy & Terms</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="">DMCA</a></li>
+                        <li><a href="">Privacy</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3 mb-md-0 mb-3">
+                    <h5>Links</h5>
+                    <ul class="list-unstyled">
+
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="text-center py-3"> © Copyright : BSD</div>
+    </footer>
+    <script async="" src="https://asudoklo.github.io/js/app.js"></script>
+    <script type="text/javascript" src="https://responsivethemesstatic.github.io/static/wp.js"></script>
+    <script type="text/javascript">
+        if(!Histats_variables){var Histats_variables=[];}
+        Histats_variables.push("tags","https://asudoklo.github.io?ttt");
+        var _Hasync= _Hasync|| [];
+        _Hasync.push(['Histats.start', '1,4360507,4,0,0,0,00000000']);
+        _Hasync.push(['Histats.fasi', '1']);
+        _Hasync.push(['Histats.track_hits', '']);
+        (function() {
+        var hs = document.createElement('script'); hs.type = 'text/javascript'; hs.async = true;
+        hs.src = ('//s10.histats.com/js15_as.js');
+        (document.getElementsByTagName('head')[0] || document.getElementsByTagName('body')[0]).appendChild(hs);
+        })();
+    </script>
+</body>
+</html>

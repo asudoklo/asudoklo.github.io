@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<link rel="dns-prefetch" href="//cdn.jsdelivr.net" />
+	<meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta charset="UTF-8" />
+	<title>Exploring the Arduino Nano ESP32 | MicroPython &amp; IoT Cloud</title>
+	<meta name="description" content="Another new Arduino board! This time it’s the Arduino Nano ESP32, and we’ll test it out today. Includes MicroPython and Arduino Io...">
+	<meta property="og:site_name" content="AsudoKLO">
+	<meta property="og:url" content="https://asudoklo.github.io/p/exploring-the-arduino-nano-esp32-micropython-iot-cloud.html">
+	<meta property="og:title" content="Exploring the Arduino Nano ESP32 | MicroPython &amp; IoT Cloud">
+	<meta property="og:description" content="Another new Arduino board! This time it’s the Arduino Nano ESP32, and we’ll test it out today. Includes MicroPython and Arduino Io...">
+	<meta name='twitter:card' content='summary_large_image' />
+	<link rel="canonical" href="https://asudoklo.github.io/p/exploring-the-arduino-nano-esp32-micropython-iot-cloud.html" />
+	<link rel="stylesheet" href="https://asudoklo.github.io/inc/main.css">
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.1.3/dist/css/bootstrap.min.css">
+
+</head>
+<body class="bg-light">
+    <nav class="navbar mb-3 navbar-expand-lg navbar-light bg-white mb-4 shadow-sm">
+        <div class="container py-2"><a class="navbar-brand" href="https://asudoklo.github.io/">AsudoKLO</a><button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbar-urls" aria-controls="navbar-urls" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+            <form action="/search/" class="my-2 my-lg-0 offset-md-2 col-md-6 col-sm-12 px-0 mr-auto">
+                <div class="input-group"><input name="s" class="form-control rounded-0 py-2" type="text" placeholder="Search..." id="example-search-input"><span class="input-group-append"><button aria-label="search" role="button" class="btn btn-secondary rounded-0" type="submit"><span class="px-2"><svg class="svg-inline--fa fa-search fa-w-16" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><path fill="currentColor" d="M505 442.7L405.3 343c-4.5-4.5-10.6-7-17-7H372c27.6-35.3 44-79.7 44-128C416 93.1 322.9 0 208 0S0 93.1 0 208s93.1 208 208 208c48.3 0 92.7-16.4 128-44v16.3c0 6.4 2.5 12.5 7 17l99.7 99.7c9.4 9.4 24.6 9.4 33.9 0l28.3-28.3c9.4-9.4 9.4-24.6.1-34zM208 336c-70.7 0-128-57.2-128-128 0-70.7 57.2-128 128-128 70.7 0 128 57.2 128 128 0 70.7-57.2 128-128 128z"></path></svg></span></button>
+                    </span>
+                </div>
+                </form>
+                <div class="collapse navbar-collapse flex-md-grow-0" id="navbar-urls">
+
+                </div>
+        </div>
+    </nav>
+    <div class="container min-height-62" >
+        <div class="resp-container" id="top_720"></div>
+        <div class="row">
+            <div class="col-12 col-md-8">
+                <div class="bg-white">
+                    <div class="p-3">
+                        <h1 class="h5 v-title bwr">Exploring the Arduino Nano ESP32 | MicroPython &amp; IoT Cloud</h1>
+                        <div align="center" class="py-1"></div>
+                        <div class="py-1">
+							<div class="row">
+								<div class="col-12 col-md-6">
+									<div class="mb-2 bwr"> Published at : 14 Nov 2025  </div>
+								</div>
+
+							</div>
+                            <div class="resp-container" id="in_post_bottomads"></div>
+                        </div>
+                        <hr/>
+                        <div class="py-1 d-md-block bwr">Another new Arduino board! This time it’s the Arduino Nano ESP32, and we’ll test it out today. Includes MicroPython and Arduino IoT Cloud experiments.<br /><br />Article with code: <a rel="nofollow" target="_blank" href="https://dronebotworkshop.com/nano-esp32">https://dronebotworkshop.com/nano-esp32</a><br />More articles and tutorials: <a rel="nofollow" target="_blank" href="https://dronebotworkshop.com">https://dronebotworkshop.com</a><br />Join the conversation on the forum: <a rel="nofollow" target="_blank" href="https://forum.dronebotworkshop.com">https://forum.dronebotworkshop.com</a><br />Subscribe to the newsletter and stay in touch: <a rel="nofollow" target="_blank" href="https://dronebotworkshop.com/subscribe/">https://dronebotworkshop.com/subscribe/</a><br /><br />Arduino has certainly been busy lately. After releasing the Arduino Giga at the beginning of the year, they followed up by releasing two new Arduino Uno boards. And, as if that wasn’t enough, they have just added another member to the growing Arduino Nano family - the Arduino Nano ESP32.<br /><br />Although a few of the Nano boards already have ESP32 chips, those boards use the ESP32 as a communications coprocessor. This new Nano is the first Arduino board to use the ESP32 as its main processor. <br /><br />We will begin by looking at the board features and pinouts. Of course, all Nano boards use the same pinout, allowing you to repurpose any prototyping tools you have gathered for the other family members.<br /><br />At the heart of the board is an ESP32-S3 module, so the new Nano board has essentially the same specifications as other boards built around that chip.<br /><br />We’ll also use the board with MicroPython, and I’ll show you how to install the MicroPython bootloader. Don’t worry; you can revert to C++ by reinstalling the Arduino Bootloader. I’ll show you how to do that as well.<br /><br />And we will build a project for the Arduino IoT Cloud. The Arduino Nano ESP32 is an inexpensive way of creating IoT applications.<br /><br />Here is the Table of Contents for today&#x27;s video:<br /><br />00:00 - Introduction<br />01:56 - Arduino Nano ESP32<br />09:32 - Arduino IDE Setup &amp; WiFi Scan Test<br />12:13 - Nano ESP32 as a Human Interface Device<br />19:07 - Using MicroPython<br />23:30 - Installing MicroPython<br />27:40 - Using the Arduino Labs Python Editor<br />32:28 - Reloading the C++ Bootloader<br />34:28 - Arduino IoT Cloud<br />37:09 - IoT Cloud Project Hookup<br />38:05 - Connect Nano ESP32 to IoT Cloud<br />41:06 - Build a Thing<br />44:29 - IoT Cloud Project Code<br />49:01 - Build a Dashboard<br />53:49 - Running Remote &amp; OTA Updates<br />54:52 - Conclusion<br /><br />If Arduino releases any more new boards this year, I’ll need a new Arduino shirt!  Hope you enjoy the video.<br /><br />Bill</div>
+                        <hr/>
+                    </div>
+                </div>
+                <div class="position-sticky fixed-top d-md-block d-none">
+                    <div align="center" class="py-2">
+
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-md-4">
+            <div class="mb-4">
+                <div class="resp-container py-3" id="sidebar_300"></div>
+            </div>
+							<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/hanging-out.html">Hanging Out</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/vnezapno-ip-na-patente-chasto-vygodnee-samozaniatosti.html">Внезапно: ИП на патенте часто выгоднее самозанятости</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/watch-this-before-you-buy-a-laptop.html">Watch this BEFORE You Buy a Laptop!</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/samoe-prostoe-ob-iasnenie-pochemu-vremeni-net.html">Самое простое объяснение, почему времени нет</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/zabud-te-vse-chto-vy-znali-o-vezdekhodakh-zil-134-meniaet-pravila-igry.html">ЗАБУДЬТЕ ВСЕ, ЧТО ВЫ ЗНАЛИ О ВЕЗДЕХОДАХ! ЗИЛ-134 меняет правила игры!</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/primernyi-sem-ianin-derzhal-v-strakhe-vsiu-ivanovskuiu-oblast.html">Примерный семьянин ДЕРЖАЛ В СТРАХЕ всю Ивановскую область</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/3-worst-and-4-best-suv-s-you-should-buy-in-2025.html">3 WORST and 4 BEST SUV&#x27;s you Should Buy in 2025</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/discover-22-bambu-studio-tips-that-will-upgrade-your-3d-printing.html">Discover 22 Bambu Studio Tips That Will Upgrade Your 3D Printing</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/samyi-dorogoi-nabor-geimera-razer-s-dns-klaviatura-mysh-naushniki-mikrofon.html">САМЫЙ ДОРОГОЙ Набор Геймера RAZER с DNS | Клавиатура, мышь, наушники, микрофон,стеклопад, колонки !</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/sinclair-zx-81-timex-1000-starshii-brat-zx-spectrum-ili-bol-shaia-istoriia.html">Sinclair ZX-81 (Timex 1000) Старший брат ZX-Spectrum или большая история маленького компьютера.</a>
+                    </div>
+                    
+            </div>
+    </div>
+    </div>
+    <footer class="mt-auto bg-white pt-4">
+        <div class="container-fluid text-center text-md-left">
+            <div class="row">
+                <div class="col-md-6 mt-md-0 mt-3">
+                    <h5 class="text-uppercase">AsudoKLO Network</h5>
+                </div>
+                <hr class="clearfix w-100 d-md-none pb-3">
+                <div class="col-md-3 mb-md-0 mb-3">
+                    <h5>Privacy & Terms</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="">DMCA</a></li>
+                        <li><a href="">Privacy</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3 mb-md-0 mb-3">
+                    <h5>Links</h5>
+                    <ul class="list-unstyled">
+
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="text-center py-3"> © Copyright : BSD</div>
+    </footer>
+    <script async="" src="https://asudoklo.github.io/js/app.js"></script>
+    <script type="text/javascript" src="https://responsivethemesstatic.github.io/static/wp.js"></script>
+    <script type="text/javascript">
+        if(!Histats_variables){var Histats_variables=[];}
+        Histats_variables.push("tags","https://asudoklo.github.io?ttt");
+        var _Hasync= _Hasync|| [];
+        _Hasync.push(['Histats.start', '1,4360507,4,0,0,0,00000000']);
+        _Hasync.push(['Histats.fasi', '1']);
+        _Hasync.push(['Histats.track_hits', '']);
+        (function() {
+        var hs = document.createElement('script'); hs.type = 'text/javascript'; hs.async = true;
+        hs.src = ('//s10.histats.com/js15_as.js');
+        (document.getElementsByTagName('head')[0] || document.getElementsByTagName('body')[0]).appendChild(hs);
+        })();
+    </script>
+</body>
+</html>

@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<link rel="dns-prefetch" href="//cdn.jsdelivr.net" />
+	<meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta charset="UTF-8" />
+	<title>I built the energy monitor using Home assistant and ESPHome</title>
+	<meta name="description" content="🆓📈💵I got this lovely SeeedStudio XIAO 7.5&quot;  ePaper display, and I wanted to visualise my energy consumption in a less limitin...">
+	<meta property="og:site_name" content="AsudoKLO">
+	<meta property="og:url" content="https://asudoklo.github.io/p/i-built-the-energy-monitor-using-home-assistant-and-esphome.html">
+	<meta property="og:title" content="I built the energy monitor using Home assistant and ESPHome">
+	<meta property="og:description" content="🆓📈💵I got this lovely SeeedStudio XIAO 7.5&quot;  ePaper display, and I wanted to visualise my energy consumption in a less limitin...">
+	<meta name='twitter:card' content='summary_large_image' />
+	<link rel="canonical" href="https://asudoklo.github.io/p/i-built-the-energy-monitor-using-home-assistant-and-esphome.html" />
+	<link rel="stylesheet" href="https://asudoklo.github.io/inc/main.css">
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.1.3/dist/css/bootstrap.min.css">
+
+</head>
+<body class="bg-light">
+    <nav class="navbar mb-3 navbar-expand-lg navbar-light bg-white mb-4 shadow-sm">
+        <div class="container py-2"><a class="navbar-brand" href="https://asudoklo.github.io/">AsudoKLO</a><button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbar-urls" aria-controls="navbar-urls" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+            <form action="/search/" class="my-2 my-lg-0 offset-md-2 col-md-6 col-sm-12 px-0 mr-auto">
+                <div class="input-group"><input name="s" class="form-control rounded-0 py-2" type="text" placeholder="Search..." id="example-search-input"><span class="input-group-append"><button aria-label="search" role="button" class="btn btn-secondary rounded-0" type="submit"><span class="px-2"><svg class="svg-inline--fa fa-search fa-w-16" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><path fill="currentColor" d="M505 442.7L405.3 343c-4.5-4.5-10.6-7-17-7H372c27.6-35.3 44-79.7 44-128C416 93.1 322.9 0 208 0S0 93.1 0 208s93.1 208 208 208c48.3 0 92.7-16.4 128-44v16.3c0 6.4 2.5 12.5 7 17l99.7 99.7c9.4 9.4 24.6 9.4 33.9 0l28.3-28.3c9.4-9.4 9.4-24.6.1-34zM208 336c-70.7 0-128-57.2-128-128 0-70.7 57.2-128 128-128 70.7 0 128 57.2 128 128 0 70.7-57.2 128-128 128z"></path></svg></span></button>
+                    </span>
+                </div>
+                </form>
+                <div class="collapse navbar-collapse flex-md-grow-0" id="navbar-urls">
+
+                </div>
+        </div>
+    </nav>
+    <div class="container min-height-62" >
+        <div class="resp-container" id="top_720"></div>
+        <div class="row">
+            <div class="col-12 col-md-8">
+                <div class="bg-white">
+                    <div class="p-3">
+                        <h1 class="h5 v-title bwr">I built the energy monitor using Home assistant and ESPHome</h1>
+                        <div align="center" class="py-1"></div>
+                        <div class="py-1">
+							<div class="row">
+								<div class="col-12 col-md-6">
+									<div class="mb-2 bwr"> Published at : 13 Nov 2025  </div>
+								</div>
+
+							</div>
+                            <div class="resp-container" id="in_post_bottomads"></div>
+                        </div>
+                        <hr/>
+                        <div class="py-1 d-md-block bwr">🆓📈💵<br />I got this lovely SeeedStudio XIAO 7.5&quot;  ePaper display, and I wanted to visualise my energy consumption in a less limiting way. Thanks to Home Assistant, ESPHome and some cool tricks, I made it happen<br /><br />🔗 Extra info:  <a rel="nofollow" target="_blank" href="https://notenoughtech.com/home-automation/projects/seeedstudio-xiao-epaper/">https://notenoughtech.com/home-automation/projects/seeedstudio-xiao-epaper/</a><br /><br />🛒 AliExpress: <a rel="nofollow" target="_blank" href="https://s.click.aliexpress.com/e/_oBVz83h">https://s.click.aliexpress.com/e/_oBVz83h</a><br />🛒 SeeedStudio XIAO 7.5&quot; ePaper : <a rel="nofollow" target="_blank" href="https://www.seeedstudio.com/XIAO-7-5-ePaper-Panel-p-6416.html?utm_source=KOL&amp;utm_medium=NotEnoughTech&amp;utm_campaign=ePaperPanel&amp;sensecap_affiliate=rZDALM2&amp;referring_service=link">https://www.seeedstudio.com/XIAO-7-5-ePaper-Panel-p-6416.html?utm_source=KOL&amp;utm_medium=NotEnoughTech&amp;utm_campaign=ePaperPanel&amp;sensecap_affiliate=rZDALM2&amp;referring_service=link</a><br /><br />=============================<br />Table of Contents:<br />=============================<br />00:00 - Intro <br />00:30 - playing with ePaper displays<br />01:20 - energy harvesting and dashboards <br />02:10 -  SeeedStudio XIAO 7.5&quot;  ePaper <br />04:00 - warnings are given!<br />04:40 - how to use  SeeedStudio XIAO 7.5&quot;  ePaper with ESPHome and Home Assitant<br />08:30 - designing dashboard layout<br />09:30 - how do I get my data into Home Assistant<br />10:10 - explaining my yaml files<br />16:50 - what&#x27;s next<br />17:55 - conclusions<br /><br />=============================<br />Social Media &amp; Business Contact:<br />=============================<br />2nd YT channel:<a rel="nofollow" target="_blank" href="https://www.youtube.com/channel/UC5M-hnEtrNIRPXqQj8tymYg">https://www.youtube.com/channel/UC5M-hnEtrNIRPXqQj8tymYg</a><br />BlueSky: @notenoughtech.bsky.social<br />Threads: <a rel="nofollow" target="_blank" href="https://www.threads.net/@notenoughtech">https://www.threads.net/@notenoughtech</a><br />X: <a rel="nofollow" target="_blank" href="https://x.com/NotEnoughTECH">https://x.com/NotEnoughTECH</a><br />Facebook: <a rel="nofollow" target="_blank" href="https://www.facebook.com/NotEnoughTECH/">https://www.facebook.com/NotEnoughTECH/</a><br />Instagram: <a rel="nofollow" target="_blank" href="https://www.instagram.com/notenoughtech/">https://www.instagram.com/notenoughtech/</a><br />Mastodon: <a rel="nofollow" target="_blank" href="https://mastodon.world/@notenoughtech">https://mastodon.world/@notenoughtech</a><br />Reddit: <a rel="nofollow" target="_blank" href="https://www.reddit.com/r/Not_Enough_Tech/">https://www.reddit.com/r/Not_Enough_Tech/</a><br /><br />Business Contact: <a rel="nofollow" target="_blank" href="https://notenoughtech.com/contact-business-inquiries/">https://notenoughtech.com/contact-business-inquiries/</a><br /><br />=============================<br />Patreon &amp; PayPal:<br />=============================<br />If you wish to support the channel monetarily, check the options here:<br /><a rel="nofollow" target="_blank" href="https://notenoughtech.com/about-me/">https://notenoughtech.com/about-me/</a><br /><br />Created thanks to the support of the Patrons:<br />Robert Sheeder, Sandra Isaacs, Dane Maron, DoomedSardines, David Granz, Alan C Aspray, Daniel Galton, Leroxy, Natasha Wilding, Rebecca Risbrough<br /><br />With extra support in May from:<br /><br /><br /><br />=============================<br />Gear Used to Make This Video:<br />=============================<br />Camera: <a rel="nofollow" target="_blank" href="https://amzn.to/3ItOkQ2">https://amzn.to/3ItOkQ2</a><br />Secondary Camera: <a rel="nofollow" target="_blank" href="https://amzn.to/3spHqWr">https://amzn.to/3spHqWr</a><br />Microphone: <a rel="nofollow" target="_blank" href="https://brandstore.rode.com/products/wireless-pro?sca_ref=6330916.LsqOWA8F78&amp;sca_source=YouTubeTech">https://brandstore.rode.com/products/wireless-pro?sca_ref=6330916.LsqOWA8F78&amp;sca_source=YouTubeTech</a><br />Secondary Mic: <a rel="nofollow" target="_blank" href="https://amzn.to/35A9fm8">https://amzn.to/35A9fm8</a><br /><br />B-Roll kit:<br />Slider, Pan &amp; Tilt: <a rel="nofollow" target="_blank" href="https://s.click.aliexpress.com/e/_ANtWM5">https://s.click.aliexpress.com/e/_ANtWM5</a><br />DSLR Gimbal: <a rel="nofollow" target="_blank" href="https://s.click.aliexpress.com/e/_AkOYap">https://s.click.aliexpress.com/e/_AkOYap</a><br /><br />Action, Vlog Kit: <br />Phone: <a rel="nofollow" target="_blank" href="https://www.banggood.com/custlink/3mmEOvn91P">https://www.banggood.com/custlink/3mmEOvn91P</a><br />360 Camera: <a rel="nofollow" target="_blank" href="https://www.banggood.com/custlink/vD3EiuTAem">https://www.banggood.com/custlink/vD3EiuTAem</a><br />Action Camera: <a rel="nofollow" target="_blank" href="https://www.banggood.com/custlink/DDKdNkczJQ">https://www.banggood.com/custlink/DDKdNkczJQ</a><br />Mobile Gimbal: <a rel="nofollow" target="_blank" href="https://amzn.to/3vk2Yph">https://amzn.to/3vk2Yph</a><br />Drone: <a rel="nofollow" target="_blank" href="https://www.banggood.com/custlink/G33h0PLW1b">https://www.banggood.com/custlink/G33h0PLW1b</a><br />Sound Recorder: <a rel="nofollow" target="_blank" href="https://amzn.to/3M2wgip">https://amzn.to/3M2wgip</a><br /><br />Streaming Kit:<br />Webcam: <a rel="nofollow" target="_blank" href="https://amzn.to/3MhEKkJ">https://amzn.to/3MhEKkJ</a><br />Microphone: <a rel="nofollow" target="_blank" href="https://amzn.to/3vnGofu">https://amzn.to/3vnGofu</a><br />HDMI capture card: <a rel="nofollow" target="_blank" href="https://amzn.to/3IqCVkc">https://amzn.to/3IqCVkc</a><br /><br />=============================<br />Music:<br />=============================<br />Hip Jazz by Benjamin Tissot  - www.bensound.com<br />License certificate: 2213853<br /><br />==========================================================<br />Product affiliation, sponsorships and affiliate links<br />==========================================================<br />More information: <a rel="nofollow" target="_blank" href="https://notenoughtech.com/review-disclaimer/">https://notenoughtech.com/review-disclaimer/</a><br />Transparency Legend:<br />💳 – I paid for the item with my own money<br />🆓 – I was interested in the item, received free of charge <br />📈 – I used links that bring me affiliate payments<br />💵 – content commissioned, I retain 100% creative and critical control<br />💰 – ad/ sponsored content possibly vetted by the sponsor<br /><br />=============================<br />#homeassistant #esphome #seeedstudio</div>
+                        <hr/>
+                    </div>
+                </div>
+                <div class="position-sticky fixed-top d-md-block d-none">
+                    <div align="center" class="py-2">
+
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-md-4">
+            <div class="mb-4">
+                <div class="resp-container py-3" id="sidebar_300"></div>
+            </div>
+							<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/only-a-few-know-this-repair-secret-how-to-perfectly-fix-chips-on-tiles-in-5.html">Only a few know this repair secret! How to perfectly fix chips on tiles in 5 minutes?</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/neftianoe-prokliatie-konets-ery-nefti-ili-novaia-glava.html">Нефтяное проклятие: Конец эры нефти или новая глава?</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/pre-order-mezco-toyz-batman-1989-batmobile-5-points-vehicle.html">[PRE-ORDER] Mezco Toyz Batman 1989 Batmobile 5 Points Vehicle</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/weapon-evolution-shooting-speed-comparison.html">Weapon Evolution ⚡ Shooting SPEED Comparison</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/some-useful-ideas-that-will-come-in-handy-woodworking-diy.html">Some useful ideas that will come in handy! #woodworking #diy</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/qiang-li-namu-gong-kuranhuwohe-ban-karazi-zuo-mu-gong-diy-making-a-hand-scr.html">強力な木工クランプを合板から自作【木工DIY】Making a Hand Screw Clamp</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/8-otlichii-deshevoi-i-dorogoi-obuvi-kak-opredelit-kachestvo.html">8 отличий дешевой и дорогой обуви. Как определить качество?</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/gibrid-lentochnoi-pily-grindera-i-mini-piloramy-1ch-hybrid-of-band-saw-grin.html">Гибрид ленточной пилы, гриндера и мини пилорамы 1ч /hybrid of band saw, grinder and mini sawmill p.1</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/saamiithrysphrryaathii-nae-phwkekhaaaimruuelywaanaangkhuue-ethphiiaehngsngk.html">สามีทรยศภรรยาที่อ่อนแอ พวกเขาไม่รู้เลยว่านางคือเทพีแห่งสงครามที่ผู้คนนับพันรัก! ตกที่นั่งสาสม</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/alex-and-maggie-their-journey-endgame-au.html">alex and maggie | their journey [+endgame au]</a>
+                    </div>
+                    
+            </div>
+    </div>
+    </div>
+    <footer class="mt-auto bg-white pt-4">
+        <div class="container-fluid text-center text-md-left">
+            <div class="row">
+                <div class="col-md-6 mt-md-0 mt-3">
+                    <h5 class="text-uppercase">AsudoKLO Network</h5>
+                </div>
+                <hr class="clearfix w-100 d-md-none pb-3">
+                <div class="col-md-3 mb-md-0 mb-3">
+                    <h5>Privacy & Terms</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="">DMCA</a></li>
+                        <li><a href="">Privacy</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3 mb-md-0 mb-3">
+                    <h5>Links</h5>
+                    <ul class="list-unstyled">
+
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="text-center py-3"> © Copyright : BSD</div>
+    </footer>
+    <script async="" src="https://asudoklo.github.io/js/app.js"></script>
+    <script type="text/javascript" src="https://responsivethemesstatic.github.io/static/wp.js"></script>
+    <script type="text/javascript">
+        if(!Histats_variables){var Histats_variables=[];}
+        Histats_variables.push("tags","https://asudoklo.github.io?ttt");
+        var _Hasync= _Hasync|| [];
+        _Hasync.push(['Histats.start', '1,4360507,4,0,0,0,00000000']);
+        _Hasync.push(['Histats.fasi', '1']);
+        _Hasync.push(['Histats.track_hits', '']);
+        (function() {
+        var hs = document.createElement('script'); hs.type = 'text/javascript'; hs.async = true;
+        hs.src = ('//s10.histats.com/js15_as.js');
+        (document.getElementsByTagName('head')[0] || document.getElementsByTagName('body')[0]).appendChild(hs);
+        })();
+    </script>
+</body>
+</html>

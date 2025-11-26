@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<link rel="dns-prefetch" href="//cdn.jsdelivr.net" />
+	<meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta charset="UTF-8" />
+	<title>Как работает контроллер заряда TP4056 и стоит ли его использовать?</title>
+	<meta name="description" content="Как Устроен модуль HW-373 Контроллер Зарядки  на TP4056 для литиевых Аккумуляторов  li-ionОчень удобный и простой модуль HW-373 ко...">
+	<meta property="og:site_name" content="AsudoKLO">
+	<meta property="og:url" content="https://asudoklo.github.io/p/kak-rabotaet-kontroller-zariada-tp4056-i-stoit-li-ego-ispol-zovat.html">
+	<meta property="og:title" content="Как работает контроллер заряда TP4056 и стоит ли его использовать?">
+	<meta property="og:description" content="Как Устроен модуль HW-373 Контроллер Зарядки  на TP4056 для литиевых Аккумуляторов  li-ionОчень удобный и простой модуль HW-373 ко...">
+	<meta name='twitter:card' content='summary_large_image' />
+	<link rel="canonical" href="https://asudoklo.github.io/p/kak-rabotaet-kontroller-zariada-tp4056-i-stoit-li-ego-ispol-zovat.html" />
+	<link rel="stylesheet" href="https://asudoklo.github.io/inc/main.css">
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.1.3/dist/css/bootstrap.min.css">
+
+</head>
+<body class="bg-light">
+    <nav class="navbar mb-3 navbar-expand-lg navbar-light bg-white mb-4 shadow-sm">
+        <div class="container py-2"><a class="navbar-brand" href="https://asudoklo.github.io/">AsudoKLO</a><button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbar-urls" aria-controls="navbar-urls" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+            <form action="/search/" class="my-2 my-lg-0 offset-md-2 col-md-6 col-sm-12 px-0 mr-auto">
+                <div class="input-group"><input name="s" class="form-control rounded-0 py-2" type="text" placeholder="Search..." id="example-search-input"><span class="input-group-append"><button aria-label="search" role="button" class="btn btn-secondary rounded-0" type="submit"><span class="px-2"><svg class="svg-inline--fa fa-search fa-w-16" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><path fill="currentColor" d="M505 442.7L405.3 343c-4.5-4.5-10.6-7-17-7H372c27.6-35.3 44-79.7 44-128C416 93.1 322.9 0 208 0S0 93.1 0 208s93.1 208 208 208c48.3 0 92.7-16.4 128-44v16.3c0 6.4 2.5 12.5 7 17l99.7 99.7c9.4 9.4 24.6 9.4 33.9 0l28.3-28.3c9.4-9.4 9.4-24.6.1-34zM208 336c-70.7 0-128-57.2-128-128 0-70.7 57.2-128 128-128 70.7 0 128 57.2 128 128 0 70.7-57.2 128-128 128z"></path></svg></span></button>
+                    </span>
+                </div>
+                </form>
+                <div class="collapse navbar-collapse flex-md-grow-0" id="navbar-urls">
+
+                </div>
+        </div>
+    </nav>
+    <div class="container min-height-62" >
+        <div class="resp-container" id="top_720"></div>
+        <div class="row">
+            <div class="col-12 col-md-8">
+                <div class="bg-white">
+                    <div class="p-3">
+                        <h1 class="h5 v-title bwr">Как работает контроллер заряда TP4056 и стоит ли его использовать?</h1>
+                        <div align="center" class="py-1"></div>
+                        <div class="py-1">
+							<div class="row">
+								<div class="col-12 col-md-6">
+									<div class="mb-2 bwr"> Published at : 13 Nov 2025  </div>
+								</div>
+
+							</div>
+                            <div class="resp-container" id="in_post_bottomads"></div>
+                        </div>
+                        <hr/>
+                        <div class="py-1 d-md-block bwr">Как Устроен модуль HW-373 Контроллер Зарядки  на TP4056 для литиевых Аккумуляторов  li-ion<br />Очень удобный и простой модуль HW-373 который часто применяют для зарядки литиевых аккумуляторов  li-ion. Собран он на микросхеме контроллере заряда tp4056. И прежде чем использовать эти модули я предлагаю разобраться в работе этого устройства.<br /><br />Тем более что контроллер очень прост и выполняет все свои функции полностью автоматически. И практически не требуют никакого вмешательства. Хотя есть и скрытые функции возможности о которых также нужно знать и может быть кто-то захочет их использовать.<br /><br />Также есть возможность изменить некоторые уже заложенные производителем возможностей этого модуля такие например как ток заряда аккумулятора.<br /><br />Но обо всём подробно в этом видео<br />Получил 20 модулей TP4056 контроля зарядки аккумуляторов плюс защита для своих очередных проектов. <br />Ссылки где я брал модули TP4056 по довольно дешёвой цене И тем более с бесплатной доставкой  :   <br />Модули TP4056   <a rel="nofollow" target="_blank" href="https://alii.pub/73otbw">https://alii.pub/73otbw</a><br />Дублирующая ссылка если первая не открывается:  <a rel="nofollow" target="_blank" href="https://s.click.aliexpress.com/e/_oEZh0sQ">https://s.click.aliexpress.com/e/_oEZh0sQ</a><br />А так же<br />Повышающий модуль MT3608 DC-DC повышающий преобразователь 2A   <a rel="nofollow" target="_blank" href="https://alii.pub/73w3je">https://alii.pub/73w3je</a><br /><br />Отличные Светодиодная матрица на 48 Светодиодов с бесплатной доставкой  <a rel="nofollow" target="_blank" href="https://alii.pub/73xuou">https://alii.pub/73xuou</a><br /><br />Как получить дополнительную ссылку которая может уменьшить цену практически в два раза я рассказывал в отдельном своём видео:   <a rel="nofollow" target="_blank" href="https://youtu.be/OmOjoIfFNRE">https://youtu.be/OmOjoIfFNRE</a><br /><br />☑️ Загляните на мой Телеграмм КАНАЛ Азбука РадиоСхем   <a rel="nofollow" target="_blank" href="https://t.me/+CNazvgf5-tkwMjZi">https://t.me/+CNazvgf5-tkwMjZi</a><br />Отличный выбор цифровых вольтметров амперметров К тому же с бесплатной доставкой   <br />+ + +   <a rel="nofollow" target="_blank" href="https://alii.pub/73iq73">https://alii.pub/73iq73</a><br />+ + +   <a rel="nofollow" target="_blank" href="https://alii.pub/73bqjq">https://alii.pub/73bqjq</a><br /><br />Различные схемы подключения этого устройства<br />Подключение к источнику питания постоянного тока<br />Для измерения параметров постоянного тока устройство подключается параллельно к источнику питания для измерения напряжения и последовательно с нагрузкой для измерения тока.<br />Использование в составе лабораторного блока питания<br />Вольтметр-амперметр можно встроить в лабораторный блок питания, что позволит оперативно контролировать его выходные параметры.<br />Подключение в автомобиле<br />При подключении в автомобиле устройство может быть установлено на панель приборов и подключено к сети автомобиля для постоянного мониторинга бортового напряжения и силы тока.<br />Измерение потребляемой мощности устройства<br />Подключив вольтметр-амперметр между источником питания и устройством-потребителем, можно определить, сколько энергии оно потребляет.<br />Ниже представлены несколько ссылок где я периодически докупаю расходные материалы. Перейдя по ссылке Вы можете выбрать различные варианты.<br />☑️ Здесь представлены различные силиконовые коврики для пайки   <a rel="nofollow" target="_blank" href="https://alii.pub/71y64j">https://alii.pub/71y64j</a><br />☑️ Также  паяльные пасты разных объёмов   <a rel="nofollow" target="_blank" href="https://alii.pub/71ypof">https://alii.pub/71ypof</a><br />☑️ И без свинцовые низкотемпературные  припой также различных объёмов и толщины   <a rel="nofollow" target="_blank" href="https://alii.pub/71yrgs">https://alii.pub/71yrgs</a><br /><br />Полезные вещи в вашу мастерскую<br />Цифровой Мультиметр    <a rel="nofollow" target="_blank" href="https://alii.pub/71y5cq">https://alii.pub/71y5cq</a><br />Цифровой Мультиметр    <a rel="nofollow" target="_blank" href="https://alii.pub/71y5he">https://alii.pub/71y5he</a><br /><br />Ниже представлены несколько ссылок где я периодически докупаю расходные материалы. Перейдя по ссылке Вы можете выбрать различные варианты.<br />☑️ Здесь представлены различные силиконовые коврики для пайки   <a rel="nofollow" target="_blank" href="https://alii.pub/71y64j">https://alii.pub/71y64j</a><br />☑️ Также  паяльные пасты разных объёмов   <a rel="nofollow" target="_blank" href="https://alii.pub/71ypof">https://alii.pub/71ypof</a><br />☑️ И без свинцовые низкотемпературные  припой также различных объёмов и толщины   <a rel="nofollow" target="_blank" href="https://alii.pub/71yrgs">https://alii.pub/71yrgs</a><br /><br />Купить Силиконовый КОВРИК для Пайки - отличная вещь для радиолюбителя на рабочий стол. И по хорошей цене  <a rel="nofollow" target="_blank" href="https://alii.pub/71y65i">https://alii.pub/71y65i</a><br /><br />☑️ youtube Азбука РС  ---    <a rel="nofollow" target="_blank" href="https://www.youtube.com/@azbuka_radioshem">https://www.youtube.com/@azbuka_radioshem</a><br />☑️ youtube @sergst  -------   <a rel="nofollow" target="_blank" href="https://www.youtube.com/@SergSt">https://www.youtube.com/@SergSt</a><br />☑️ Мой Сайт   -------------      <a rel="nofollow" target="_blank" href="http://schip.com.ua/">http://schip.com.ua/</a><br />☑️ Facebook ----   <a rel="nofollow" target="_blank" href="https://www.facebook.com/groups/449508743868980">https://www.facebook.com/groups/449508743868980</a><br />☑️ Telegram Канал   ----  <a rel="nofollow" target="_blank" href="https://t.me/azbuka_radioshem">https://t.me/azbuka_radioshem</a><br />☑️ Telegram Чат  ----     <a rel="nofollow" target="_blank" href="https://t.me/+EVLK2AqtqXw0ZTNi">https://t.me/+EVLK2AqtqXw0ZTNi</a><br />☑️ Мой Инстаграм ---------------  <a rel="nofollow" target="_blank" href="https://www.instagram.com/sergsv1/">https://www.instagram.com/sergsv1/</a><br />☑️ Мой Тик Ток -----------------  <a rel="nofollow" target="_blank" href="https://www.tiktok.com/@azbuka_radioshem">https://www.tiktok.com/@azbuka_radioshem</a><br />☑️ youtube Своими Руками  ---    <a rel="nofollow" target="_blank" href="https://www.youtube.com/channel/UCD6G22zZF7ytBtKfzLwl6OQ">https://www.youtube.com/channel/UCD6G22zZF7ytBtKfzLwl6OQ</a><br /><br />Нов</div>
+                        <hr/>
+                    </div>
+                </div>
+                <div class="position-sticky fixed-top d-md-block d-none">
+                    <div align="center" class="py-2">
+
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-md-4">
+            <div class="mb-4">
+                <div class="resp-container py-3" id="sidebar_300"></div>
+            </div>
+							<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/this-is-what-happens-when-you-reply-to-spam-email-james-veitch-ted.html">This Is What Happens When You Reply to Spam Email | James Veitch | TED</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/ss-chnnphathth-ekbtawainbaan-cchabtaahwng-30-wan-hlangthuuk-ppng-yuedthraph.html">&quot;สส.ชนนพัฒฐ์&quot; เก็บตัวในบ้าน-จับตาห้วง 30 วัน หลังถูก ปปง.ยึดทรัพย์ | Thai PBS News</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/tom-jones-engelbert-elvis-sinatra-paul-anka-carpenters-golden-oldies-50s-60.html">Tom Jones, Engelbert, Elvis, Sinatra, Paul Anka, Carpenters 🎶 Golden Oldies 50s 60s 70s Love Songs</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/qo-100-the-ultimate-dx.html">QO-100 the Ultimate DX?</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/pererobka-pet-pliashok-v-filament-dlia-3d-printera.html">Переробка PET пляшок в філамент для 3D принтера</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/tsink-prinimaiu-tsink-5-let-rezul-tat-formy-tsinka-luchshaia-dobavka-dlia-m.html">ЦИНК | ПРИНИМАЮ ЦИНК 5 ЛЕТ- РЕЗУЛЬТАТ.. | ФОРМЫ ЦИНКА | Лучшая добавка для МУЖЧИН🅰</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/i-built-another-ssd-storage-server.html">I built another SSD storage server…</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/iphone-12-pro-panic-full-ans2.html">iPhone 12 Pro panic_full ANS2 </a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/our-girls-made-us-tie-shorts.html">OUR GIRLS MADE US TIE 😡 #shorts</a>
+                    </div>
+                    				<div class="mb-4">
+                        <a href="https://asudoklo.github.io/p/naiden-istochnik-vechnoi-energii-poezdka-v-zakrytyi-gorod-zheleznogorsk.html">Найден источник вечной энергии? Поездка в закрытый город Железногорск</a>
+                    </div>
+                    
+            </div>
+    </div>
+    </div>
+    <footer class="mt-auto bg-white pt-4">
+        <div class="container-fluid text-center text-md-left">
+            <div class="row">
+                <div class="col-md-6 mt-md-0 mt-3">
+                    <h5 class="text-uppercase">AsudoKLO Network</h5>
+                </div>
+                <hr class="clearfix w-100 d-md-none pb-3">
+                <div class="col-md-3 mb-md-0 mb-3">
+                    <h5>Privacy & Terms</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="">DMCA</a></li>
+                        <li><a href="">Privacy</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3 mb-md-0 mb-3">
+                    <h5>Links</h5>
+                    <ul class="list-unstyled">
+
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="text-center py-3"> © Copyright : BSD</div>
+    </footer>
+    <script async="" src="https://asudoklo.github.io/js/app.js"></script>
+    <script type="text/javascript" src="https://responsivethemesstatic.github.io/static/wp.js"></script>
+    <script type="text/javascript">
+        if(!Histats_variables){var Histats_variables=[];}
+        Histats_variables.push("tags","https://asudoklo.github.io?ttt");
+        var _Hasync= _Hasync|| [];
+        _Hasync.push(['Histats.start', '1,4360507,4,0,0,0,00000000']);
+        _Hasync.push(['Histats.fasi', '1']);
+        _Hasync.push(['Histats.track_hits', '']);
+        (function() {
+        var hs = document.createElement('script'); hs.type = 'text/javascript'; hs.async = true;
+        hs.src = ('//s10.histats.com/js15_as.js');
+        (document.getElementsByTagName('head')[0] || document.getElementsByTagName('body')[0]).appendChild(hs);
+        })();
+    </script>
+</body>
+</html>
